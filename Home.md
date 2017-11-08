@@ -19,25 +19,6 @@ O FormDin inciou em 2004, a versão 4 é baseada nas idéias do [Adianti Framewo
 
 O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versão atual está praticamente congelada em 2012. O Adianti continou evoluindo e tem muito mais recursos. Programadores menos experientes o FormDin pode ser melhor que o Adianti por ser mais simples exigindo um curva menor de aprendizagem.
 
-
-## Sobre as branchs
-* Master - tem as modificações e novidades
-* copyLEB - copia de versão original, congelada e sem alterações. Conforme Luís Eugênio Barbosa
-* UTF-8 - Um tentativa para deixar o projeto com o formato UTF-8. 
-* ANSI - Uma copia do master
-
-## Informações
-
-* arquivos do projeto
-    * ANSI
-    * retorno do carro formato Windows
-* PHP 5.4.x ou superior
-
-### Bibliotecas utilizadas
-* fPDF 1.81
-* Ckeditor 3
-* JQuery 1.6
-
 ## Instalação.
 
 [Wiki com informações completas e detalhadas](https://github.com/bjverde/formDin/wiki)
@@ -50,13 +31,6 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 [Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
 
-### O que tem em cada pasta
-* appexemplo_form_alone - exemplo de uma pagina sem sistema.
-* appexemplo_v1.0 - Exemplos simples de quase todos os recurso possíveis.
-* appexemplo_v2.0 - Exemplo de uma sistema conectando no mysql com telas totalmente funcionais. EM CONSTRUÇÃO
-* appexemplo_v2.5 - Mesmo sistema que a versão 2.0 só que com o todo controle de acesso e segurança. EM CONSTRUÇÃO
-* base - é o local onde toda a magica acontece. Aquim tem o FormDin propriamente dito.
-* documents - Documentos e informações.
-* modelo_banco_exemplos - todos os scripts do MySQL para funcionar os exemplos 2.0 e 2.5
+## [[Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
 ## [[Versões e versionamento | Versões-e-versionamento]]
