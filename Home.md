@@ -23,17 +23,7 @@ O FormDin iniciou em 2004, a versão 4 é baseada nas ideias do [Adianti Framewo
 
 O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versão atual está praticamente congelada em 2012. O Adianti continuou evoluindo e tem muito mais recursos. Programadores menos experientes o FormDin pode ser melhor que o Adianti por ser mais simples exigindo um curva menor de aprendizagem.
 
-## Instalação.
-
-[Wiki com informações completas e detalhadas](https://github.com/bjverde/formDin/wiki)
-
-**Visão geral da instalação**
-1. Tenho um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP), recomendável xDebug para ambiente de desenvolvimento.
-2. Descompactar o projeto em um pasta.
-3. Rodar os script SQL da pasta modelo_banco_exemplos
-4. Acessar as pastas appexemplo_v para ver os exemplos.
-
-[Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
+## [[Instalação e Exemplos | Instalação-e-Exemplos]]
 
 ## [[Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
