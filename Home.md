@@ -28,7 +28,7 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 [Wiki com informações completas e detalhadas](https://github.com/bjverde/formDin/wiki)
 
 **Visão geral da instalação**
-1. Tenho um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP), recomendavel xDebug para ambiente de desenvolvimeto.
+1. Tenho um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP), recomendável xDebug para ambiente de desenvolvimento.
 2. Descompactar o projeto em um pasta.
 3. Rodar os script SQL da pasta modelo_banco_exemplos
 4. Acessar as pastas appexemplo_v para ver os exemplos.
