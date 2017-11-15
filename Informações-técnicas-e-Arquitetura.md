@@ -3,8 +3,8 @@
 ## Sobre as branchs
 * Master - tem as modificações e novidades
 * copyLEB - copia de versão original, congelada e sem alterações. Conforme Luís Eugênio Barbosa
-* UTF-8 - Um tentativa para deixar o projeto com o formato UTF-8. 
-* ANSI - Uma copia do master
+* PHP7 - Branch temporária, Tornar compatível com PHP7 
+* JQUERY19- Branch temporária, Migração para JQuery 1.9 
 
 ## Informações
 
