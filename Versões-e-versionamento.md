@@ -2,7 +2,11 @@
 
 ## Versionamento
 
-O formDin usa o sistema de [Versionamento Semântico 2.0.0](http://semver.org/lang/pt-BR/) 
+O formDin usa:
+* Sistema de [Versionamento Semântico 2.0.0](http://semver.org/lang/pt-BR/) 
+* [Guia de estilos de mensagens](https://github.com/bjverde/formDin/blob/master/CONTRIBUTING.md)
+
+
 
 ## Versões
 * [4.1.3 - 10/11/2017 tag v4.1.3](https://github.com/bjverde/formDin/releases/tag/v4.1.3)
