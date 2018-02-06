@@ -3,7 +3,6 @@
 ## Sobre as branchs
 * Master - tem as modificações e novidades
 * copyLEB - copia de versão original, congelada e sem alterações. Conforme Luís Eugênio Barbosa
-* PHP7 - Branch temporária, Tornar compatível com PHP7 
 * JQUERY19- Branch temporária, Migração para JQuery 1.9 
 
 ## Informações
@@ -11,7 +10,7 @@
 * arquivos do projeto
     * ANSI
     * retorno do carro formato Windows
-* PHP 5.4.x ou superior
+* PHP 5.4.x ou superior (compatível como 7.1.19)
 
 ### Bibliotecas utilizadas
 * fPDF 1.81
