@@ -1,12 +1,10 @@
 # Instalação.
 
-[Wiki com informações completas e detalhadas](https://github.com/bjverde/formDin/wiki)
+## Uma Visão geral da instalação
 
-**Visão geral da instalação**
-1. Tenho um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP), recomendável xDebug para ambiente de desenvolvimento.
+1. Instalar um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP).
 2. Descompactar o projeto em um pasta.
-3. Rodar os script SQL da pasta modelo_banco_exemplos
-4. Acessar as pastas appexemplo_v para ver os exemplos.
+3. Acessar via navegador a pasta appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
 [Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
 
@@ -20,3 +18,36 @@
 * base - é o local onde toda a magica acontece. Aquim tem o FormDin propriamente dito.
 * documents - Documentos e informações.
 * modelo_banco_exemplos - todos os scripts do MySQL para funcionar os exemplos 2.0 e 2.5
+
+
+## ambiente Win 7 + PHP 7 + Drive para SQL Server
+
+    Instalar um servidor 32 Bits. Recomendo o wampserver3.1.0_php5.6.30_x86.exe (Link 01) por ter o xdebug já instalado. Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" veja como link 2.
+    Alterar a versão do PHP. Click esquerdo no wamp > PHP > versão > escolher 7.0.23 ou 7.1.9
+    Fechar o Wamp
+    Instalar wampserver3_x86_x64_update3.1.1.exe (Link 01) para atualizar a versão do wamp
+    Instalar wampserver3_x86_addon_php7.2.2.exe (Link 01) para ter a ultima versão do PHP 7.2.2
+    Instalar wampserver3_x86_update_xdebug_2.6.0.exe (Link 01) para o xdebug funcionar corretamente com php 7.0.23 e 7.1.9
+    Instalar o Driver 4.3 da Microsoft.
+        Para PHP 7.0.23. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
+            php_pdo_sqlsrv_7_ts_x86.dll
+            php_sqlsrv_7_ts_x86.dll 
+        Para PHP 7.1.19. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
+            php_pdo_sqlsrv_71_ts_x86.dll
+            php_sqlsrv_71_ts_x86.dll 
+    Alterar o arquivo PHP.INI.
+        Para PHP 7.0.23. Click esquerdo no wamp > php 7.0.23 > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.0.23, não irá funcionar para php-web somente para php-cli
+            extension=php_pdo_sqlsrv_7_ts_x86.dll
+            extension=php_sqlsrv_7_ts_x86.dll 
+        Para PHP 7.1.19.Click esquerdo no wamp > php 7.1.19 > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.1.19, não irá funcionar para php-web somente para php-cli
+            extension=php_pdo_sqlsrv_71_ts_x86.dll
+            extension=php_sqlsrv_71_ts_x86.dll 
+    Instalar msodbcsql.msi ou baixar o Microsoft ODBC Driver 11 for SQL Server page veja link em Driver de banco de dados para PHP
+    Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
+    Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
+
+Atenção por padrão o WAMP não é um servidor com acesso liberado a todos. Para liberar veja PHP > Liberar acesso na Rede local
+
+
+Link 01 : wampserver.aviatechno.net
+Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
