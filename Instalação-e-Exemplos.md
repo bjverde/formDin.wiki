@@ -20,15 +20,20 @@
 * modelo_banco_exemplos - todos os scripts do MySQL para funcionar os exemplos 2.0 e 2.5
 
 
-## ambiente Win 7 + PHP 7 + Drive para SQL Server
+## Ambiente Win 7 + Apache + PHP 7 + MySQL 5.7
 
-    Instalar um servidor 32 Bits. Recomendo o wampserver3.1.0_php5.6.30_x86.exe (Link 01) por ter o xdebug já instalado. Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" veja como link 2.
-    Alterar a versão do PHP. Click esquerdo no wamp > PHP > versão > escolher 7.0.23 ou 7.1.9
-    Fechar o Wamp
-    Instalar wampserver3_x86_x64_update3.1.1.exe (Link 01) para atualizar a versão do wamp
-    Instalar wampserver3_x86_addon_php7.2.2.exe (Link 01) para ter a ultima versão do PHP 7.2.2
-    Instalar wampserver3_x86_update_xdebug_2.6.0.exe (Link 01) para o xdebug funcionar corretamente com php 7.0.23 e 7.1.9
-    Instalar o Driver 4.3 da Microsoft.
+Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o **WAMP** mostrou ser uma escolha mais interessante por já vir com o xDebug instalado por padrão. 
+
+* Instalar [wampserver3.1.0_php5.6.30_x86.exe](http://wampserver.aviatechno.net/). Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" veja a dica [Stackoverflow](https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error)
+* Alterar a versão do PHP. Click esquerdo no wamp > PHP > versão > escolher 7.0.23 ou 7.1.9
+* Fechar o Wamp
+* Instalar [wampserver3_x86_x64_update3.1.1.exe](http://wampserver.aviatechno.net/) para atualizar a versão do wamp
+* Instalar [wampserver3_x86_addon_php7.2.2.exe](http://wampserver.aviatechno.net/) para ter a ultima versão do PHP 7.2.2
+* Instalar [wampserver3_x86_update_xdebug_2.6.0.exe](http://wampserver.aviatechno.net/) para o xdebug funcionar corretamente com php 7.0.23 e 7.1.9
+
+
+
+### Instalar o Driver 4.3 da Microsoft.
         Para PHP 7.0.23. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
             php_pdo_sqlsrv_7_ts_x86.dll
             php_sqlsrv_7_ts_x86.dll 
