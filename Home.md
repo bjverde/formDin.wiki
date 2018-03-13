@@ -25,6 +25,8 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 ## [[Instalação e Exemplos | Instalação-e-Exemplos]]
 
+## [[Ambiente de Desenvolvimento | Ambiente-de-Desenvolvimento]]
+
 ## [[Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
 ## [[Versões e versionamento | Versões-e-versionamento]]
