@@ -2,13 +2,14 @@
 
 ## Sobre as branchs
 * Master - tem as modificações e novidades
-* copyLEB - copia de versão original, congelada e sem alterações. Conforme Luís Eugênio Barbosa
-* JQUERY19- Branch temporária, Migração para JQuery 1.9 
+* copyLEB - copia de versão original, congelada e sem alterações. Conforme fornecida por Luís Eugênio Barbosa em setembro de 2017.
+* JQUERY19- Branch temporária, Migração para JQuery 1.9
+* UTF8 - Outra Branch temporária, foi utilizada para migrar o FormDin para UTF8. Agora ser para outros testes.
 
 ## Informações
 
 * arquivos do projeto
-    * ANSI
+    * UTF8 sem BOM
     * retorno do carro formato Windows
 * PHP 5.4.x ou superior (compatível como 7.1.19)
 
@@ -28,3 +29,17 @@ A classe TPDOConnection (model) é a responsável em recuperar e gravar as infor
 ![Diagrama da Arquitetura Utilizada pelo FormDin](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/arquitetura.png)
 
 ![Fluxo](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo.png)
+
+## Estrutura do Projeto
+Toda aplicação criada com o FormDin, necessita do arquivo index.php e de três diretórios/pasta obrigatórias para o funcionamento da aplicação, sendo: 
+* ../base/  - é onde fica o framework e seus arquivos não devem ser alterados, sob pena de em uma nova versão sobrescrever as suas alterações. Recomendável que fique fora da pasta da aplicação;
+* includes/ - é onde deverá ficar o arquivo de configuração da conexão com o banco de dados, devendo ser também utilizado para outros arquivos de apoio, comuns a toda a aplicação;
+* modulos/  - é onde deve ser criada toda a estrutura de formulários da aplicação, podendo ser organizado também em subdiretórios.
+
+Para manter a organização dos arquivos da aplicação, é aconselhável criar os seguintes diretórios
+quando necessário:
+
+* imagens/ para armazenamento das imagens;
+* css/ para armazenamento das folhas de estilos e;
+* js/ para armazenamento de arquivos de códigos javascripts que forem necessários para o
+funcionamento e customização da aplicação.
