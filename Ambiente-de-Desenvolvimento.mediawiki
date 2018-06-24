@@ -1,0 +1,37 @@
+= Editor de código =
+
+Existem diversos editores. Entre os gratuitos e/ou open source Recomendo [Eclipse com PDT](https://www.eclipse.org/pdt/) ou [Visual Studio Code](https://code.visualstudio.com/)
+
+Características comuns: 
+* funcionam em windows, linux e mac.
+* Syntax Highlighting 
+* autocomplete de funções nativas e do formDin
+* validação durante a digitação
+* integração com git.
+* integração com xDebug
+* facilidade para rodar testes do PHPUnit
+
+= Ambiente por SO =
+
+== Windows==
+* [Instale WampServer 3.1.3 ou superior + xdebug](http://wampserver.aviatechno.net/)
+* Configure o xdebug
+
+= Config Xdebug = 
+
+<pre>
+[xdebug]
+zend_extension ="D:/wamp/bin/php/php7.1.16/zend_ext/php_xdebug-2.6.0-7.1-vc14.dll"
+
+xdebug.remote_enable=On
+xdebug.remote_autostart = on
+xdebug.remote_host="localhost"
+xdebug.remote_port=9000
+xdebug.remote_handler="dbgp"
+
+xdebug.profiler_enable = off
+xdebug.profiler_enable_trigger = Off
+xdebug.profiler_output_name = cachegrind.out.%t.%p
+xdebug.profiler_output_dir ="D:/wamp/tmp"
+xdebug.show_local_vars=0
+</pre>
