@@ -9,6 +9,28 @@ O formDin usa:
 
 
 ## Versões
+[View the full list of versions](https://github.com/bjverde/formDin/releases)
+
+* [4.2.4 - 2018/06/17 tag v4.2.4](https://github.com/bjverde/formDin/releases/tag/v4.2.4)
+   * :hammer: Work with Postgres SQL 10.4
+   * :white_check_mark: 145 PHPUnit tests
+   * :bug: Greater compatibility with php 7.2.4
+
+* [4.2.3 - 2018/06/14 tag v4.2.3](https://github.com/bjverde/formDin/releases/tag/v4.2.3)
+   * :hammer: Connect on more than database
+   * :bug: Bug strtolower
+
+* [4.2.2 - 2018/04/03 tag v4.2.2](https://github.com/bjverde/formDin/releases/tag/v4.2.2)
+   * :hammer: novo metodo para trabalhar com data
+   * :hammer: [consulta pagina aceitando Zero.](https://github.com/bjverde/formDin/commit/fb05317219c28e8b25aa9ee8f768989e2c44c86d)
+   * :bug: 3 correções
+   * :memo: melhoria na documentação interna
+
+* [4.2.1 - 2018/03/03 tag v4.2.1](https://github.com/bjverde/formDin/releases/tag/v4.2.1)
+   * :hammer: **SPECIAL VERSION** alterações feitas para trabalhar com o [SysGen (um gerador de sistema para formDin)](https://github.com/bjverde/sysgen)
+   * :bug: diversas correções de bugs
+   * :memo: melhoria na documentação
+
 * [4.2.0 - 2018/03/08 tag v4.2.0](https://github.com/bjverde/formDin/releases/tag/v4.2.0)
    * :hammer: files in UTF8 format.
    * :hammer: code generator of the CRUD screen of a database entity.
