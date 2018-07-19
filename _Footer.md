@@ -1,1 +1,0 @@
-[[Veja a Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
