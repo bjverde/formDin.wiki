@@ -1,6 +1,6 @@
 = Editor de código =
 
-Existem diversos editores. Entre os gratuitos e/ou open source Recomendo [Eclipse com PDT](https://www.eclipse.org/pdt/) ou [Visual Studio Code](https://code.visualstudio.com/)
+Existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://www.eclipse.org/pdt/ Eclipse com PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
 
 Características comuns: 
 * funcionam em windows, linux e mac.
@@ -10,6 +10,8 @@ Características comuns:
 * integração com git.
 * integração com xDebug
 * facilidade para rodar testes do PHPUnit
+
+Obs: em junho de 2018 o Eclipse PDT parecer funcionar um pouco melhor que o Visual Studio Code
 
 = Ambiente por SO =
 
