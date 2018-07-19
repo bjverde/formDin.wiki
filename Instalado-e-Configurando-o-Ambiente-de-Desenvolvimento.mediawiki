@@ -22,10 +22,7 @@ Características comuns:
 
 Obs: em junho de 2018 o Eclipse PDT parecer funcionar um pouco melhor que o Visual Studio Code
 
-= Ambiente por Sistema Operacional =
-
-== Windows==
-Configurado o Ambiente Win 7 + Apache + PHP 7 + MySQL 5.7
+= Ambiente Win 7 + Apache + PHP 7 + MySQL 5.7 =
 
 Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o **WAMP** mostrou ser uma escolha mais interessante por já vir com o xDebug instalado por padrão. 
 
