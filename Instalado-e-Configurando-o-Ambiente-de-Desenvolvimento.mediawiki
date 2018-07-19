@@ -1,3 +1,12 @@
+= Uma Visão geral da instalação = 
+
+# Instalar um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP).
+# Descompactar o projeto em um pasta.
+# Acessar via navegador a pasta appexemplo_v1.0 para ver exemplos dos possíveis componentes
+
+[https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf Manual antigo para instalação]
+
+
 = Editor de código =
 
 Existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://www.eclipse.org/pdt/ Eclipse com PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
@@ -13,7 +22,7 @@ Características comuns:
 
 Obs: em junho de 2018 o Eclipse PDT parecer funcionar um pouco melhor que o Visual Studio Code
 
-= Ambiente por SO =
+= Ambiente por Sistema Operacional =
 
 == Windows==
 * [Instale WampServer 3.1.3 ou superior + xdebug](http://wampserver.aviatechno.net/)
@@ -40,15 +49,8 @@ xdebug.show_local_vars=0
 
 # Instalação.
 
-## Uma Visão geral da instalação
 
-1. Instalar um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP).
-2. Descompactar o projeto em um pasta.
-3. Acessar via navegador a pasta appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
-[Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
-
-# Exemplos
 
 
 
