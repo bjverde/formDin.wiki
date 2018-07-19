@@ -23,7 +23,7 @@ O FormDin iniciou em 2004, a versão 4 é baseada nas ideias do [Adianti Framewo
 
 O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versão atual está praticamente congelada em 2012. O Adianti continuou evoluindo e tem muito mais recursos. Programadores menos experientes o FormDin pode ser melhor que o Adianti por ser mais simples exigindo um curva menor de aprendizagem.
 
-## [[Instalação e Exemplos | Instalação-e-Exemplos]]
+## [[0 - Baixando o formDin | Baixando-o-formDin]]
 
 ## [[Ambiente de Desenvolvimento | Ambiente-de-Desenvolvimento]]
 
