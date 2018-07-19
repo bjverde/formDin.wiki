@@ -1,3 +1,10 @@
+# Baixando.
+
+O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP.
+
+Para fazer o download do Zip. Siga o que está na imagem
+![Download do formDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen01.png)
+
 # Instalação.
 
 ## Uma Visão geral da instalação
