@@ -97,4 +97,4 @@ xdebug.show_local_vars=0
 
 
 = Próxima etapa ? =
-[[2 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
+[[Informações-técnicas-e-Arquitetura | 2 - Informações técnicas e Arquitetura]]
