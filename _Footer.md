@@ -1,0 +1,4 @@
+Conheça os projetos relacionados ao formDin
+* [FormDin 4.2.24](https://github.com/bjverde/formDin/releases/latest) - ultima versão estável 
+* [SysGen](https://github.com/bjverde/sysgen) - Gerador de código para formDin
+* [formDocker](https://github.com/bjverde/formDocker) - Ambiente para o formDin em Docker
