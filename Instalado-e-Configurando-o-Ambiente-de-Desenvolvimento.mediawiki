@@ -62,22 +62,3 @@ Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o
 * Instalar msodbcsql.msi ou baixar o Microsoft ODBC Driver 11 for SQL Server page veja link em Driver de banco de dados para PHP
 * Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
 * Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
-
-== Config Xdebug == 
-
-<pre>
-[xdebug]
-zend_extension ="D:/wamp/bin/php/php7.1.16/zend_ext/php_xdebug-2.6.0-7.1-vc14.dll"
-
-xdebug.remote_enable=On
-xdebug.remote_autostart = on
-xdebug.remote_host="localhost"
-xdebug.remote_port=9000
-xdebug.remote_handler="dbgp"
-
-xdebug.profiler_enable = off
-xdebug.profiler_enable_trigger = Off
-xdebug.profiler_output_name = cachegrind.out.%t.%p
-xdebug.profiler_output_dir ="D:/wamp/tmp"
-xdebug.show_local_vars=0
-</pre>
