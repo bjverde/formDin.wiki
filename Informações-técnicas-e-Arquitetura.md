@@ -37,6 +37,11 @@ Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais
 
 # Arquitetura
 O FormDin compõe-se por um conjunto de componentes de software, que proveem uma arquitetura básica para o desenvolvimento de aplicações web baseadas em um menu principal,  formulários de entrada de dados e relatórios.
+
+* [Tela exemplo formDin 4.1.5 App01](https://raw.githubusercontent.com/bjverde/formDin/utf8/documents/img/screenshot-2018-2-4_APPEV1_01.png)
+* [Tela exemplo formDin 4.1.5 App02](https://raw.githubusercontent.com/bjverde/formDin/utf8/documents/img/screenshot-2018-2-4_APPEV2_01.png)
+
+
 A estrutura da aplicação utilizada pelo FormDin é composta por três classes a saber: TApplication, TForm e TPDOConnection. Elas são responsáveis pela implementação do padrão MVC ( Model, View e Controller).
 
 A classe TApplication (controller) é a responsável por receber as requisições e executar as ações pertinentes.
