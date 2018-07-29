@@ -27,6 +27,6 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 ## [[1 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
 
-## [[Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
+## [[2 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
-## [[Versões e versionamento | Versões-e-versionamento]]
+## [[3 - Versões e versionamento | Versões-e-versionamento]]
