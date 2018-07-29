@@ -62,7 +62,7 @@ Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o
 * Instalar msodbcsql.msi ou baixar o Microsoft ODBC Driver 11 for SQL Server page veja link em Driver de banco de dados para PHP
 * Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
 * Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
-* Atenção por padrão o WAMP não é um servidor com acesso liberado a todos. Para liberar veja PHP > Liberar acesso na Rede local
+* Atenção por padrão o WAMP não é um servidor com acesso liberado a todos. Veja [[Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Liberar_acesso_na_Rede_local | Liberar acesso na Rede local]]
 Link 01 : wampserver.aviatechno.net
 Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
 == Config Xdebug == 
