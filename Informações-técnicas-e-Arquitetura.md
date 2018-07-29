@@ -1,10 +1,10 @@
 # Informações técnicas
 
 ## Sobre as branchs
-* Master - tem as modificações e novidades
-* copyLEB - copia de versão original, congelada e sem alterações. Conforme fornecida por Luís Eugênio Barbosa em setembro de 2017.
+* [Master](https://github.com/bjverde/formDin) - tem as modificações e novidades
+* [copyLEB](https://github.com/bjverde/formDin/tree/copyLEB) - copia de versão original, congelada e sem alterações. Conforme copia fornecida por Luís Eugênio Barbosa em setembro de 2017.
 * JQUERY19- Branch temporária, Migração para JQuery 1.9
-* UTF8 - Outra Branch temporária, foi utilizada para migrar o FormDin para UTF8. Agora ser para outros testes.
+* UTF8 - Outra Branch temporária, foi utilizada para migrar o FormDin para UTF8. Agora é utilizada para outros testes
 
 ## Informações
 
@@ -12,6 +12,17 @@
     * UTF8 sem BOM
     * retorno do carro formato Windows
 * PHP 5.6.x ou superior (compatível como 7.2.0)
+
+### Banco de Dados
+Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais.
+
+* SQLite
+* MySQL
+* Microsoft SQL Server
+* PostgreSQL
+* MongoBD - NoSQL via [mongo-php-library](https://github.com/mongodb/mongo-php-library)
+* Oracle
+* MsAcess
 
 ### Bibliotecas utilizadas
 * fPDF 1.81
