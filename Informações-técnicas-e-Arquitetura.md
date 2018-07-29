@@ -69,5 +69,9 @@ quando necessário:
 * js/ - para armazenamento de arquivos de códigos javascripts que forem necessários para o
 funcionamento e customização da aplicação.
 
+Veja a estrutura de pastas de arquivos das aplicações de exemplo
+* [App 1](https://github.com/bjverde/formDin/tree/master/appexemplo_v1.0)
+* [App 2](https://github.com/bjverde/formDin/tree/master/appexemplo_v2.0)
+
 # Próxima etapa ?
 [[3 - Primeira Aplicação | Primeira-Aplicação]]
