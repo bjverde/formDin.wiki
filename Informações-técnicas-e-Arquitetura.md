@@ -61,11 +61,13 @@ Toda aplicação criada com o FormDin, necessita do arquivo index.php e de três
 Para manter a organização dos arquivos da aplicação, é aconselhável criar os seguintes diretórios
 quando necessário:
 
-* imagens/ para armazenamento das imagens;
-* css/ para armazenamento das folhas de estilos e;
-* js/ para armazenamento de arquivos de códigos javascripts que forem necessários para o
+* ajuda/ - arquivos de ajuda, change log e arquivos diversos;
+* classes/ - aqui podem ficar suas classes de regras de negocio;
+* css/ - para armazenamento das folhas de estilos e;
+* dao/ - classes DAO e VO;
+* imagens/ - para armazenamento das imagens;
+* js/ - para armazenamento de arquivos de códigos javascripts que forem necessários para o
 funcionamento e customização da aplicação.
-
 
 # Próxima etapa ?
 [[3 - Primeira Aplicação | Primeira-Aplicação]]
