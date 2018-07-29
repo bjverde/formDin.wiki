@@ -1,10 +1,10 @@
-= Uma Visão geral da instalação = 
+= Visão geral da instalação = 
 
 # Instalar um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP).
-# Descompactar o projeto em um pasta.
-# Acessar via navegador a pasta appexemplo_v1.0 para ver exemplos dos possíveis componentes
+# Descompactar o projeto na pasta formDin do servidor xAMP
+# Acessar via navegador a pasta http://localhost/formDin/appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
-[https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf Manual antigo para instalação]
+O [https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf Manual antigo para instalação]
 
 
 = Editor de código =
@@ -22,7 +22,14 @@ Características comuns:
 
 Obs: em junho de 2018 o Eclipse PDT parecer funcionar um pouco melhor que o Visual Studio Code
 
-= Ambiente Win 7 + Apache + PHP 7 + MySQL 5.7 =
+= Docker Debian + Apache + PHP 7.1 =
+O formDocker é um projeto com o objetivo de criar em Docker Compose todo o ambiente de desenvolvimento para o FormDin
+https://github.com/bjverde/formDocker
+
+= Ambiente Ubuntu 18.04 + Apache + PHP 7.2 + MySQL =
+[https://www.digitalocean.com/community/tutorials/como-instalar-a-pilha-linux-apache-mysql-php-lamp-no-ubuntu-18-04-pt Tutorial da DigitalOcean de LAMP]
+
+= Ambiente Win 7 + Apache + PHP 7 + MySQL 5.6 =
 
 Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o **WAMP** mostrou ser uma escolha mais interessante por já vir com o xDebug instalado por padrão. 
 
@@ -55,7 +62,7 @@ Link 01 : wampserver.aviatechno.net
 Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
 
 
-= Config Xdebug = 
+== Config Xdebug == 
 
 <pre>
 [xdebug]
