@@ -95,16 +95,16 @@ DE:
 </pre>
  
 Para
-<code>
-  <VirtualHost *:80>
-    ServerName localhost
-    DocumentRoot D:/wamp/www
-  <Directory  "D:/wamp/www/">
-     Options +Indexes +FollowSymLinks +MultiViews
-     AllowOverride All
-     Require all granted
-  </Directory>
-  </VirtualHost>
-</code>
+<pre>
+<VirtualHost *:80>
+	ServerName localhost
+	DocumentRoot D:/wamp/www
+	<Directory  "D:/wamp/www/">
+		Options +Indexes +FollowSymLinks +MultiViews
+		AllowOverride All
+		Require all granted
+	</Directory>
+</VirtualHost>
+</pre>
 = Próxima etapa ? =
 [[Informações-técnicas-e-Arquitetura | 2 - Informações técnicas e Arquitetura]]
