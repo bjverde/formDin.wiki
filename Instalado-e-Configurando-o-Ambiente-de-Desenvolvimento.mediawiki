@@ -103,7 +103,7 @@ DE:
 </pre>
  
 Para
-<pre>
+<code>
   <VirtualHost *:80>
     ServerName localhost
     DocumentRoot D:/wamp/www
@@ -113,7 +113,7 @@ Para
      Require all granted
   </Directory>
   </VirtualHost>
-</pre>
+</code>
 
 
 = Próxima etapa ? =
