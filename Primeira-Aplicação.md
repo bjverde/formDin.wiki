@@ -8,4 +8,4 @@ Existe também a possibilidade de utilizar o diretório base/, único, para toda
 Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
 
 # Próxima etapa ?
-[[3 - Versões e versionamento | Versões-e-versionamento]]
+[[4 - Versões e versionamento | Versões-e-versionamento]]
