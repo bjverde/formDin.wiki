@@ -85,36 +85,3 @@ xdebug.profiler_output_name = cachegrind.out.%t.%p
 xdebug.profiler_output_dir ="D:/wamp/tmp"
 xdebug.show_local_vars=0
 </pre>
-
-== Liberar acesso na Rede local == 
-
-Por padrão o Wamp vem configurado para não permitir o acesso na rede local. Altere o arquivo httpd-vhosts.conf
-
-DE:
-<code>
-
-   <VirtualHost *:80>
-   ServerName localhost
-   DocumentRoot D:/wamp/www
-   <Directory  "D:/wamp/www/">
-       Options +Indexes +FollowSymLinks +MultiViews
-       AllowOverride All
-       Require local
-   </Directory>
-
-</code>
- 
-Para
-<code>
-
-  <VirtualHost *:80>
-    ServerName localhost
-    DocumentRoot D:/wamp/www
-  <Directory  "D:/wamp/www/">
-     Options +Indexes +FollowSymLinks +MultiViews
-     AllowOverride All
-     Require all granted
-  </Directory>
-  </VirtualHost>
-
-</code>
