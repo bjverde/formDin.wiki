@@ -11,12 +11,18 @@
 * arquivos do projeto
     * UTF8 sem BOM
     * retorno do carro formato Windows
-* PHP 5.4.x ou superior (compatível como 7.1.19)
+* PHP 5.6.x ou superior (compatível como 7.2.0)
 
 ### Bibliotecas utilizadas
 * fPDF 1.81
-* Ckeditor 3
+* PHPUnit
+* CaptchaSecurityImages 
 * JQuery 1.6
+* [jQuery UI Layout Plug-in](http://layout.jquery-dev.com/demos.cfm)
+* Ckeditor 3.6
+* TinyMCE 3.3.4 (2010-04-27)
+* [Font Awesome Icons 5.0.6](https://fontawesome.com/icons?d=gallery) 
+
 
 # Arquitetura
 O FormDin compõe-se por um conjunto de componentes de software, que proveem uma arquitetura básica para o desenvolvimento de aplicações web baseadas em um menu principal,  formulários de entrada de dados e relatórios.
