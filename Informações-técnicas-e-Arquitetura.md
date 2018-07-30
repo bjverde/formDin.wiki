@@ -26,13 +26,14 @@ Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais
 
 ### Bibliotecas utilizadas
 * fPDF 1.81
-* PHPUnit
 * CaptchaSecurityImages 
 * JQuery 1.6
 * [jQuery UI Layout Plug-in](http://layout.jquery-dev.com/demos.cfm)
 * Ckeditor 3.6
 * TinyMCE 3.3.4 (2010-04-27)
 * [Font Awesome Icons 5.0.6](https://fontawesome.com/icons?d=gallery) 
+* PHPUnit - para o testes unitários
+* Composer - para gerenciamento de dependências. Veja mais detalhes abaixo
 
 
 # Arquitetura
@@ -72,6 +73,30 @@ funcionamento e customização da aplicação.
 Veja a estrutura de pastas de arquivos das aplicações de exemplo
 * [App 1](https://github.com/bjverde/formDin/tree/master/appexemplo_v1.0)
 * [App 2](https://github.com/bjverde/formDin/tree/master/appexemplo_v2.0)
+
+# Composer - 0 Gerenciamento de dependências
+Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
+
+Informações sobre o composer
+* https://getcomposer.org/
+* https://tableless.com.br/composer-para-iniciantes/
+* http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
+* http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
+
+
+## Composer - comandos básicos
+
+install
+` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
+
+
+Update
+`D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
+
+
+pronto para a Produção
+` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar dump-autoload --optimize`
+
 
 # Próxima etapa ?
 [[3 - Primeira Aplicação | Primeira-Aplicação]]
