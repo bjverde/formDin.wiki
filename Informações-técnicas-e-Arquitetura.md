@@ -74,7 +74,7 @@ Veja a estrutura de pastas de arquivos das aplicações de exemplo
 * [App 1](https://github.com/bjverde/formDin/tree/master/appexemplo_v1.0)
 * [App 2](https://github.com/bjverde/formDin/tree/master/appexemplo_v2.0)
 
-# Composer - 0 Gerenciamento de dependências
+# Composer - O Gerenciamento de dependências
 Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
 
 Informações sobre o composer
