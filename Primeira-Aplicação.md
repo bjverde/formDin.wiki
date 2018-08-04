@@ -7,5 +7,31 @@ Existe também a possibilidade de utilizar o diretório base/, único, para toda
 
 Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
 
+# Automatizando a criação de aplicação
+
+Gerador de sistemas em [FormDin](https://github.com/bjverde/formDin).
+
+**Escreve menos, faça mais. Mas "Falar é fácil. Me mostre o código"!** 
+
+O gerador de sistemas le um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqueleto do sistema. O codigo gerado é de facil manutenção e modificação utilizando o como framework [FormDin](https://github.com/bjverde/formDin) para o novo sistema.
+
+* Reconhece o tipo de campo do banco é cria o campo equivalente no formDin
+* obrigatoriedade ou não
+* chaves estrangeiras já traz como select field
+* todos os campos podem ser utilizados como parâmetro de busca
+
+Veja o tutorial [Do Zero até Rodar](https://github.com/bjverde/sysgen/wiki/Do-Zero-at%C3%A9-Rodar) que irá te ajudar com o sysGen
+
+![Esquema do SysGen](https://raw.githubusercontent.com/bjverde/sysgen/master/images/2-code-gen-database-first.png)
+
+## Funciona com o bancos
+* SQLlite
+* MySQL
+* SQL Server
+* PostGres
+
+
+https://github.com/bjverde/sysgen/wiki/Do-Zero-at%C3%A9-Rodar
+
 # Próxima etapa ?
 [[4 - Versões e versionamento | Versões-e-versionamento]]
