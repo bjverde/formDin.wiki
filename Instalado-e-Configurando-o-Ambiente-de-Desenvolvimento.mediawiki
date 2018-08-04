@@ -1,6 +1,6 @@
 = Aprendendo PHP =
 
-Se chegou até aqui provavelmente já sabe PHP se não sabe recomendo os links abaixo.
+Se chegou até aqui provavelmente já sabe PHP. Se não sabe recomendo os links abaixo.
 
 *[https://www.youtube.com/watch?v=F7KzJ7e6EAc&list=PLHz_AreHm4dm4beCCCmW4xwpmLf6EHY9k Curso em Vídeo no Youtube do Gustavo Guanabara - PHP para iniciantes] 
 *[https://www.youtube.com/watch?v=KlIL63MeyMY&list=PLHz_AreHm4dmGuLII3tsvryMMD7VgcT7x Curso em Vídeo no Youtube do Gustavo Guanabara - POO com PHP]
