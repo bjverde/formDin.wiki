@@ -1,9 +1,17 @@
-Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados sem acesso a banco de dados, somente a título de demonstração.
-Crie um diretório chamado appteste/ no seu servidor web. O endereço de acesso pelo browser será: http://localhost/appteste/. 
+[Baixe o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin) e descompacte na pasta formDin_exemplo dentro do seu servidor web.
 
-Lembrando que esta aplicação é um novo diretório, fora do diretório minha_aplicacao/ que foi criado para explicar a estrutura de diretórios no tópico anterior. Não confundir.
-Descompacte o arquivo do FormDin ou baixe do SVN dentro deste diretório appteste/ ficando com a seguinte estrutura: appteste/base/. Se você já tiver baixado o zip ou já tiver o diretório base do exemplo inicial “minha_aplicacao/” não precisa fazer novamente, basta copiá-lo para dentro do diretório appteste/.
-Existe também a possibilidade de utilizar o diretório base/, único, para todas as aplicações.
+Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados sem acesso a banco de dados, somente a título de demonstração.
+Crie um diretório chamado appteste/ dentro da pasta formDin_exemplo.
+
+O endereço de acesso pelo browser será: http://localhost/formDin_exemplo/appteste/. 
+
+A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá appteste.
+
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
+
+Nessa estrutura de pasta teremos uma pasta base única para varias aplicações. É possível ter uma pasta base por aplicação isso é uma escolha individual para resolver seu problema.
+
+**TUTORIAL NÃO ESTÁ COMPLETO**
 
 Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
 
