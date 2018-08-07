@@ -18,14 +18,27 @@ Crie as pastas
 Crie o arquivo `includes/menu.php` com o conteúdo baixo. É só copiar e colar, no futuro vamos detalhar.
 
 ```php
-   <?php
-   $menu = new TMenuDhtmlx();
-   $menu->add('1', null, 'Menu', null, null, 'menu-alt-512.png');
-   $menu->add('11', '1', 'Pessoa', 'view/pessoa.php', null, 'user916.gif'); 
-   $menu->getXml();
-   ?>
+<?php
+$menu = new TMenuDhtmlx();
+$menu->add('1', null, 'Hello', 'modulos/hello.php');
+$menu->getXml();
+?>
 ```
 
+Crie o arquivo `index.php` na raiz do projeto. É só copiar e colar, no futuro vamos detalhar.
+```php
+<?php
+include ('../base/classes/webform/TApplication.class.php');
+
+$app = new TApplication();
+$app->setTitle('Hello');
+$app->setSigla('hw');
+$app->setVersionSystem('0.0.0');
+$app->setLoginInfo('Bem-vindo');
+$app->setMainMenuFile('includes/menu.php');
+$app->run();
+?>
+```
 
 **TUTORIAL NÃO ESTÁ COMPLETO**
 
