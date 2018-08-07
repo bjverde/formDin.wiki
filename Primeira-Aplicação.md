@@ -11,6 +11,22 @@ A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá
 
 Nessa estrutura de pasta teremos uma pasta base única para varias aplicações. É possível ter uma pasta base por aplicação isso é uma escolha individual para resolver seu problema.
 
+Crie as pastas
+* includes
+* modulos
+
+Crie o arquivo `includes/menu.php` com o conteúdo baixo. É só copiar e colar, no futuro vamos detalhar.
+
+```php
+   <?php
+   $menu = new TMenuDhtmlx();
+   $menu->add('1', null, 'Menu', null, null, 'menu-alt-512.png');
+   $menu->add('11', '1', 'Pessoa', 'view/pessoa.php', null, 'user916.gif'); 
+   $menu->getXml();
+   ?>
+```
+
+
 **TUTORIAL NÃO ESTÁ COMPLETO**
 
 Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
