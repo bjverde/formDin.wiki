@@ -40,6 +40,25 @@ $app->run();
 ?>
 ```
 
+Crie o arquivo `modulos/hello.php` na pasta modulos. É só copiar e colar, no futuro vamos detalhar.
+```php
+<?php
+$primaryKey = 'COD_MUNICIPIO';
+$frm = new TForm('Cadastro de Municípios',600);
+$frm->setFlat(true);
+$frm->setMaximize(true);
+$frm->addHiddenField( $primaryKey ); // coluna chave da tabela
+$frm->addHiddenField( 'whereGrid');
+$dadosUf = UfDAO::selectAll('NOM_UF');
+$frm->addSelectField('COD_UF','Estado:',true,$dadosUf,null,null,null,null,null,null,'-- selecione um item --',0);
+$frm->addTextField('NOM_MUNICIPIO', 'Nome município:', 50, true);
+$frm->addSelectField('SIT_ATIVO', 'Ativo:', true, 'S=Sim,N=Não', true,null,null,null,null,null,'-- selecione um item --',0);
+$frm->addButton('Salvar', null, 'Salvar', null, null, false, false);
+$frm->addButton('Limpar', null, 'Limpar', null, null, false, false);
+$frm->show();
+?>
+```
+
 **TUTORIAL NÃO ESTÁ COMPLETO**
 
 Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
