@@ -22,6 +22,3 @@ Veja o tutorial [Do Zero até Rodar](https://github.com/bjverde/sysgen/wiki/Do-Z
 * MySQL
 * SQL Server
 * PostGresSQL
-
-# Próxima etapa ?
-[[4 - Versões e versionamento | Versões-e-versionamento]]
