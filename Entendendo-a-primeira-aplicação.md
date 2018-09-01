@@ -1,3 +1,5 @@
+# Index.php
+
 Tudo na vida começa do inicio, então vamos fazer assim. Toda aplicação feita com formDin inicia no `index.php` na raiz do projeto. Esse arquivo irá carregar o framework, o menu e por consequência seus módulos.
 
 ```php
@@ -14,19 +16,19 @@ $app->run();
 ?>
 ```
 
-# O BASE
+## O BASE
 
 Na primeira linha temos o include para Core do formDin FrameWork na pasta base. É nessa pasta que tudo acontece. Para felicidade da maior parte dos desenvolvedores nem precisam saber como tudo funciona.
 ```php
 include ('../base/classes/webform/TApplication.class.php');
 ```
-## Um base único ou um para cada projeto.
+### Um base único ou um para cada projeto.
 A pasta base tem aproximadamente 35 MB, ter uma única pasta base para todos o projeto terá como vantagem imediata a economia de espaço em disco. Como vantagem adicionar é ter um único ponto para atualizar todos os sistemas. 
 
 Ter uma pasta base por projeto dará a flexibilidade de utilizar mais de uma versão do formDin, inclusive utilizar uma versão customizada. O recomendável é não customizar o formDin, assim será mais fácil receber as atualizações.
 
 
-# Nasce uma nova aplicação
+## Nasce uma nova aplicação
 
 Na linha abaixo nasce uma nova aplicação. 
 ```php
