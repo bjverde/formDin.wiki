@@ -23,25 +23,28 @@ O FormDin iniciou em 2004, a versão 4 é baseada nas ideias do [Adianti Framewo
 
 O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versão atual está praticamente congelada em 2012. O Adianti continuou evoluindo e tem muito mais recursos. Programadores menos experientes o FormDin pode ser melhor que o Adianti por ser mais simples exigindo um curva menor de aprendizagem.
 
-## [[0 - Baixando o formDin | Baixando-o-formDin]]
 
-## [[1 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
+# Aprendendo formDin em etapas
 
-## [[2 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
+## [[1 - Baixando o formDin | Baixando-o-formDin]]
 
-## [[3 - Primeira Aplicação | Primeira-Aplicação]]
+## [[2 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
 
-## [[4 - Entendendo a primeira aplicação | Primeira-Aplicação]]
+## [[3 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
-## 5 - Conectando com um Banco de Dados
+## [[4 - Primeira Aplicação | Primeira-Aplicação]]
 
-## 6 - Explorando os componentes
+## [[5 - Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
 
-## 7 - Usando DAO e VO
+## 6 - Conectando com um Banco de Dados
 
-## 8 - Grid Avançado
+## 7 - Explorando os componentes
 
-## [[9 - Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
+## 8 - Usando DAO e VO
 
-## [[10 - Versões e versionamento | Versões-e-versionamento]]
+## 9 - Grid Avançado
+
+## [[10 - Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
+
+## [[11 - Versões e versionamento | Versões-e-versionamento]]
 
