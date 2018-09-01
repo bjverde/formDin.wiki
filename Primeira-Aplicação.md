@@ -59,10 +59,6 @@ $frm->show();
 ?>
 ```
 
-**TUTORIAL NÃO ESTÁ COMPLETO**
-
-Basta criá-lo no mesmo nível da(s) aplicação(ções) e alterar a referência no(s) includes do index.php adicinando “../” no caminho do diretório base/, veja o exemplo de como ficaria organizada a estrutura de diretórios para várias aplicações com a mesma base/:
-
 
 # Próxima etapa ?
-[[4 - Versões e versionamento | Versões-e-versionamento]]
+[[5 - Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
