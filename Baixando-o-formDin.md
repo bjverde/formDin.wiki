@@ -1,9 +1,26 @@
-# Baixando.
+# Visão Geral
+O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP. A primeira forma está relacionada ao controle de versão e permissões. A Segunda é um zip normal.
 
-O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP.
+# Clonando.
 
-Para fazer o download do Zip. Siga o que está na imagem
+Para clonar de forma rápida e direta basta usar o comando abaixo.
+
+`git clone https://github.com/bjverde/formDin.git`
+
+Usar o clone é semelhante a frase do Tio Ben "Com grandes poderes, vem grandes responsabilidades". É possível contribuir com o projeto (se tiver permissão), receber as ultimas atualizações e muito mais. Para isso é necessário conhecimento sobre o git, recomendo o [Livro do Git](https://git-scm.com/book/pt-br/v1/Git-Essencial-Obtendo-um-Reposit%C3%B3rio-Git) 
+
+
+# Baixando o Zip.
+O download do Zip, é uma forma mais simples direita para obter uma copia.
+
+Siga o que está na imagem para obter a ultima versão ALFA.
 ![Download do formDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen01.png)
+
+Para obter uma versão fechada
+1. Clique em releases
+1. Escolha uma versão, clicando na tag da versão na coluna da esquerda.
+1. Depois é só seguir o que está na imagem
+
 
 # O que é cada pasta e arquivo ?
 
