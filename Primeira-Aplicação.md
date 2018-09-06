@@ -43,18 +43,15 @@ $app->run();
 Crie o arquivo `modulos/hello.php` na pasta modulos. É só copiar e colar, no futuro vamos detalhar.
 ```php
 <?php
-$primaryKey = 'COD_MUNICIPIO';
-$frm = new TForm('Cadastro de Municípios',600);
+
+$frm = new TForm('Hello, World!');
 $frm->setFlat(true);
 $frm->setMaximize(true);
-$frm->addHiddenField( $primaryKey ); // coluna chave da tabela
-$frm->addHiddenField( 'whereGrid');
-$dadosUf = UfDAO::selectAll('NOM_UF');
-$frm->addSelectField('COD_UF','Estado:',true,$dadosUf,null,null,null,null,null,null,'-- selecione um item --',0);
-$frm->addTextField('NOM_MUNICIPIO', 'Nome município:', 50, true);
+
+$frm->addTextField('NOME', 'Seu nome:', 50, true);
 $frm->addSelectField('SIT_ATIVO', 'Ativo:', true, 'S=Sim,N=Não', true,null,null,null,null,null,'-- selecione um item --',0);
-$frm->addButton('Salvar', null, 'Salvar', null, null, false, false);
-$frm->addButton('Limpar', null, 'Limpar', null, null, false, false);
+$frm->addButton('Salvar');
+$frm->addButton('Limpar');
 $frm->show();
 ?>
 ```
