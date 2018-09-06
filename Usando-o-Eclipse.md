@@ -1,0 +1,1 @@
+Esse capitulo serve apenas para ajudar quem pretende utilizar o Eclipse PDT para desenvolver.
