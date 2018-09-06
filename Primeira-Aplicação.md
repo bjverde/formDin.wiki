@@ -3,8 +3,6 @@
 Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados sem acesso a banco de dados, somente a título de demonstração.
 Crie um diretório chamado appteste/ dentro da pasta formDin_exemplo.
 
-O endereço de acesso pelo browser será: http://localhost/formDin_exemplo/appteste/. 
-
 A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá appteste.
 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
@@ -55,6 +53,12 @@ $frm->addButton('Limpar');
 $frm->show();
 ?>
 ```
+# Vendo o resultado
+
+1. Suba seu servidor 
+1. Acesse pelo browser a url: http://localhost/formDin_exemplo/appteste/. 
+
+![Screen Shot Appteste](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela00.png)
 
 
 # Próxima etapa ?
