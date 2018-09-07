@@ -38,4 +38,4 @@ Para obter uma versão fechada
 * README.md - Leia-me com uma visão geral
 
 # Próxima etapa ?
-[[1 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
+[[2 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
