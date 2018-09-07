@@ -21,6 +21,7 @@ xdebug.show_local_vars=0
 # Links de referencia 
 * [1] Instalando e configurando o Xdebug no Wamp Server - https://www.devmedia.com.br/instalando-e-configurando-o-xdebug-no-wamp-server/28378
 * [2] PHP Do Jeito Certo, Xdebug - http://br.phptherightway.com/#xdebug
+* http://www.diogomatheus.com.br/blog/php/depuracao-de-aplicacoes-php-com-xdebug/
 
 # Próxima etapa ?
 [[4 - Informações técnicas | Informações-técnicas]]
