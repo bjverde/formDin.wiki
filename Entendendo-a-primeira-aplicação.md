@@ -30,7 +30,8 @@ Ter uma pasta base por projeto dará a flexibilidade de utilizar mais de uma ver
 
 ## Nasce uma nova aplicação
 
-Na linha abaixo nasce uma nova aplicação. É criado um objeto do tipo TApplication na variável $app
+Na linha abaixo nasce uma nova aplicação. É criado um objeto do tipo TApplication na variável $app. Existem diversos outros parâmetros que serão mais abordados no futuro. O construtor do objeto e seus métodos SET tem a documentação.
+
 ```php
 $app = new TApplication();
 ```
@@ -52,4 +53,49 @@ O numero da versão, irá te ajudar saber qual versão do sistema está rodando.
 
 ```php
 $app->setVersionSystem('0.0.0');
+```
+
+Nesse esse exemplo será mostrada a mensagem de "Bem-vindo" no lugar do login. Esse linha não é obrigatória ela pode ser removida. Contudo ela será bem útil quando aplicação tem autenticação, trataremos melhor disso no capitulo [[Autenticando-o-usuário]].
+```php
+$app->setLoginInfo('Bem-vindo');
+```
+
+Na linha abaixo é definido o caminho do Menu. É recomendado seguir o padrão abaixo, porém não é algo obrigatório. No próximo capitulo será detalhado o funcionamento do menu.
+```php
+$app->setMainMenuFile('includes/menu.php');
+```
+
+Nesse ponto é gerada aplicação, mostrando o sistema.
+```php
+$app->run();
+```
+
+# O arquivo de Menu - menu.php
+É criado um objeto do tipo Menu, que foi acionado um elemento. Na posição 1, que não tem um pai, que irá aparecer o nome "Hello", que caminha da tela está em 'modulos/hello.php'. Existem diversos outros parâmetros que serão mais abordados no futuro. O construtor do objeto e seus métodos SET tem a documentação. Maiores detalhes no próximo capitulo.
+ 
+```php
+<?php
+$menu = new TMenuDhtmlx();
+$menu->add('1', null, 'Hello', 'modulos/hello.php');
+$menu->getXml();
+?>
+```
+
+# A primeira tela - modulos/hello.php
+
+Nas podemos ver que segue o mesmo padrão e principio. É criado um objeto do tipo Formulário, com o titulo "Hello, World", será do estilo FLAT e permite maximizar. Existem diversos outros parâmetros que serão mais abordados no futuro. O construtor do objeto e seus métodos SET tem a documentação.
+
+```php
+$frm = new TForm('Hello, World!');
+$frm->setFlat(true);
+$frm->setMaximize(true);
+```
+
+
+```php
+$frm->addTextField('NOME', 'Seu nome:', 50, true);
+$frm->addSelectField('SIT_ATIVO', 'Ativo:', true, 'S=Sim,N=Não', true,null,null,null,null,null,'-- selecione um item --',0);
+$frm->addButton('Salvar');
+$frm->addButton('Limpar');
+$frm->show();
 ```
