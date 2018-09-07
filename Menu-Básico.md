@@ -65,14 +65,20 @@ Abaixo copia da documentação do construtor do método.
 
 # Entendendo a relação pai e filho dos menus
 
+Vamos pegar o exemplo os primeiros itens do menu campo > Campo texto > Campo Texto Simples.
+
+* O primeiro parâmetro é um ID do menu
+* o segundo parâmetro é um ID do pai.
+
+O ID pode ser um numero inteiro ou separado por ponto como nos exemplo abaixo. **O importante é nunca ter dois menus com mesmo ID**. Uma dia é usar os números inteiros simples para os menus raiz, depois em cada filho ir colocando separado por ponto.
+
 ````php
-$menu->add('17', '1', 'Campo Arquivo ou Blob');
-    $menu->add('171', '17', 'Campo Blob');
-        $menu->add('1171', '171', 'Campo Blob Salvo no Banco', 'view/fields/exe_fwShowBlob.php');
-        $menu->add('1172', '171', 'Campo Blob Salvo no Disco', 'view/fields/exe_fwShowBlobDisco.php');
-    $menu->add('172', '17', 'Campo Arquivo simples');
-       $menu->add('1721', '172', 'Assincrono', 'view/fields/exe_FileAsync.php');
-       $menu->add('1722', '172', 'Normal', 'view/fields/exe_TFile.php');
-       $menu->add('1723', '172', 'TAssincrono', 'view/fields/exe_TFileAsync.php');
-    $menu->add('173', '17', 'Cadastro Arquivo Postgres', 'pdo/exe_pdo_4.php', 'Exemplo de Upload de imagem que mostra o arquivo antes de finalizar');
+$menu =  new TMenuDhtmlx();
+$menu->add('1', null, 'Campos', null, null, 'user916.gif');
+$menu->add('11', '1', 'Campo Texto', null, 'Declaração de texto');
+	$menu->add('11.1', '11', 'Campo Texto Simples');
+    	     $menu->add('11.1.1', '11.1', 'Campo Texto', 'view/fields/exe_TextField.php')->setJsonParams("{'p1':'parametro_1','p2':'parametro_2'}");
+    	     $menu->add('11.1.2', '11.1', 'Entrada com Máscara', 'view/fields/exe_maskField.php');
+    	     $menu->add('11.2.3', '11.1', 'Campo Memo', 'view/fields/exe_TMemo.php');
+	$menu->add('11.2', '11', 'Campo Texto Richo');
 ````
