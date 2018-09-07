@@ -12,4 +12,5 @@ Aprendendo formDin em etapas
 1. [[Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
 1. [[Versões e versionamento | Versões-e-versionamento]]
 1. [[Usando o Eclipse | Usando-o-Eclipse]]
+1. [[Arquitetura do FormDin | Arquitetura-do-formDin]]
 
