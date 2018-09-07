@@ -30,22 +30,23 @@ Características comuns:
 No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Usando o Eclipse] tem varias dicas de como configurar e usar. 
 
 = Ambiente Docker  =
+Para montar um ambiente Docker com :
 Debian + Apache + PHP 7.1 + PDO diversos bancos + Banco MySQL ou PostGres
 
-O formDocker é um projeto com o objetivo de criar em Docker Compose todo o ambiente de desenvolvimento para o FormDin
-https://github.com/bjverde/formDocker
+Pode usar o formDocker que é um projeto com o objetivo de criar em Docker Compose todo o ambiente de desenvolvimento para o FormDin https://github.com/bjverde/formDocker
 
 = Ambiente Ubuntu 18.04 =
-Apache + PHP 7.2 + MySQL
+Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode seguir o 
 [https://www.digitalocean.com/community/tutorials/como-instalar-a-pilha-linux-apache-mysql-php-lamp-no-ubuntu-18-04-pt Tutorial da DigitalOcean de LAMP]
 
 = Ambiente Win 7 =
-
+Para montar o um ambiente com Windows 7 com 
 Apache + PHP 7 + MySQL 5.6 + Drive SQL Server
 
 Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o **WAMP** mostrou ser uma escolha mais interessante por já vir com o xDebug instalado por padrão. 
 
-# Instalar [http://wampserver.aviatechno.net/  WampServer 3.1.3]. Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" veja a dica [https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error Stackoverflow]
+# Baixe o [http://wampserver.aviatechno.net/  WampServer 3.1.3]
+# Instale. Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" baixe o Visual C++ na pagina WampServer. (Dica [https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error Stackoverflow])
 # Alterar a versão do PHP. Click esquerdo no wamp > PHP > versão > escolher 7.1.9
 # É altamente recomendável verificar se o XDebug está ligado.
 
