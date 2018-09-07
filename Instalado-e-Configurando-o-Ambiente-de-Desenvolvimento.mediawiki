@@ -8,16 +8,15 @@ Se chegou até aqui provavelmente já sabe PHP. Se não sabe recomendo os links 
 
 = Visão geral da instalação = 
 
-# Instalar um Servidor xAMP (x = sistema operacional, A = Apache, M = MySQL, P = PHP).
-# Descompactar o projeto na pasta formDin do servidor xAMP
+# Instalar um Servidor web para PHP. (o mais famoso é Apache + PHP).
+# Coloque a copia do formDin na pasta www do servidor web.
 # Acessar via navegador a pasta http://localhost/formDin/appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
 O [https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf Manual antigo para instalação]
 
 
 = Editor de código =
-
-Existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://www.eclipse.org/pdt/ Eclipse com PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
+Escolha um editor de código, existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://www.eclipse.org/pdt/ Eclipse com PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
 
 Características comuns: 
 * funcionam em windows, linux e mac.
@@ -28,7 +27,7 @@ Características comuns:
 * integração com xDebug
 * facilidade para rodar testes do PHPUnit
 
-Obs: em junho de 2018 o Eclipse PDT parecer funcionar um pouco melhor que o Visual Studio Code
+No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Usando o Eclipse] tem varias dicas de como configurar e usar. 
 
 = Ambiente Docker  =
 Debian + Apache + PHP 7.1 + PDO diversos bancos + Banco MySQL ou PostGres
