@@ -1,4 +1,4 @@
-Esse capitulo serve apenas para ajudar quem pretende utilizar o Eclipse PDT para desenvolver.
+Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](https://www.eclipse.org/pdt/) para desenvolver. Em junho de 2018 foi disponibilizado para [Download Eclipse PDT Photon](https://www.eclipse.org/pdt/).
 
 # Criando o Projeto
 1. Vc já clonou o formDin na pasta www do servidor web.
