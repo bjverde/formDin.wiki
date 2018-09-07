@@ -16,7 +16,7 @@ O [https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_Fo
 
 
 = Editor de código =
-Escolha um editor de código, existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://www.eclipse.org/pdt/ Eclipse com PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
+Escolha um editor de código, existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Eclipse PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
 
 Características comuns: 
 * funcionam em windows, linux e mac.
