@@ -1,19 +1,19 @@
-# Informações técnicas
+Esse capitulo apresenta algumas informações técnicas básica sobre o formDin. Se você é um desenvolver mais experiente ou deseja se aprofundar no funcionamento do formDin recomendo o capítulo  [[ Arquitetura do formDin | Arquitetura-do-formDin]]
 
-## Sobre as branchs
+# Sobre as branchs
 * [Master](https://github.com/bjverde/formDin) - tem as modificações e novidades
 * [copyLEB](https://github.com/bjverde/formDin/tree/copyLEB) - copia de versão original, congelada e sem alterações. Conforme copia fornecida por Luís Eugênio Barbosa em setembro de 2017.
 * JQUERY19- Branch temporária, Migração para JQuery 1.9
 * UTF8 - Outra Branch temporária, foi utilizada para migrar o FormDin para UTF8. Agora é utilizada para outros testes
 
-## Informações
+# Informações
 
 * arquivos do projeto
     * UTF8 sem BOM
     * retorno do carro formato Windows
 * PHP 5.6.x ou superior (compatível como 7.2.0)
 
-### Banco de Dados
+## Banco de Dados
 Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais.
 
 * SQLite
@@ -24,7 +24,7 @@ Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais
 * Oracle
 * MsAcess
 
-### Bibliotecas utilizadas
+## Bibliotecas utilizadas
 * fPDF 1.81
 * CaptchaSecurityImages 
 * JQuery 1.6
