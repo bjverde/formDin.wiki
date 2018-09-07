@@ -30,16 +30,26 @@ Ter uma pasta base por projeto dará a flexibilidade de utilizar mais de uma ver
 
 ## Nasce uma nova aplicação
 
-Na linha abaixo nasce uma nova aplicação. 
+Na linha abaixo nasce uma nova aplicação. É criado um objeto do tipo TApplication na variável $app
 ```php
 $app = new TApplication();
 ```
 
-Logo Depois temos o titulo principal da aplicação, a sigla, o numero da versão e informações sobre o Login
+Logo depois vamos setar o titulo principal da aplicação
 
 ```php
 $app->setTitle('Hello');
+```
+
+
+A sigla da aplicação. Esse é um elemento importante caso deseje ter mais uma aplicação em formDin. A sigla irá ajudar separar as SESSION das aplicações, o numero da versão e informações sobre o Login
+
+```php
 $app->setSigla('hw');
+```
+
+O numero da versão, irá te ajudar saber qual versão do sistema está rodando. O texto sobre [Versionamento Semântico](https://semver.org/lang/pt-BR/) poderá te ajudar entender melhor essa questão caso não saiba.
+
+```php
 $app->setVersionSystem('0.0.0');
-$app->setLoginInfo('Bem-vindo');
 ```
