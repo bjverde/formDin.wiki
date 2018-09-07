@@ -1,4 +1,4 @@
-Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](https://www.eclipse.org/pdt/) para desenvolver. Em junho de 2018 foi disponibilizado para [Download Eclipse PDT Photon](https://www.eclipse.org/pdt/).
+Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](https://www.eclipse.org/pdt/) para desenvolver. Em junho de 2018 foi disponibilizado para [Download Eclipse PDT Photon](https://www.eclipse.org/pdt/), todas as dicas e procedimentos são para essa versão do Eclipse. Provavelmente deve funcionar com versões mais antigas
 
 # Criando o Projeto
 1. Vc já clonou o formDin na pasta www do servidor web.
@@ -8,3 +8,27 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 1. No campo  Project Name informa formDin e clicar Next, depois finesh
 1. Com o projeto criado, no titulo clicar com botão direito Propriedades ( ou alt+enter)
 1. Clicar em Resoucer, na caixa Text File encoding escolha UTF-8
+
+
+# Configurando PHP e XDebug
+1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
+1. Clicar em Add, se tiver apenas uma versão do PHP (maioria dos casos). Clicar em Search, se tiver mais de uma. Aponta para o diretório que tem executável.
+1. Recomendo selecionar a versão mais nova CGI
+1. Clicar duas vezes, ir na aba Debugger
+1. Escolher XDebug
+1. Clicar OK
+1. Clicar na linha Debug, na lista a esquerda
+1. Desmarcar "Break at Frist Line", isso vai deixar sua vida um pouco menos chata.
+1. Clicar Apply e Close
+
+
+# Como usar o XDebug modo básico 
+1. Abra o arquivo que deseja debugar
+1. Na Lateral esquerda ao lado do numero basta clicar 2x até para uma bolinha
+1. Vá ao navegador e rode o que deseja debugar
+1. Nesse instante o Eclipse deverá 
+
+
+Everton Silva na iMaster, http://imasters.com.br/artigo/9446/php/xdebug_instalacao_configuracao_e_utilizacao_com_wamp_server/
+    http://blog.diovani.com/2008/08/10/configurando-eclipse-pdt-xdebug/
+    http://www.htmlstaff.org/ver.php?id=18427 
