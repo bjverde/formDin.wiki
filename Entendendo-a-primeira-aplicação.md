@@ -85,17 +85,37 @@ $menu->getXml();
 
 Nas podemos ver que segue o mesmo padrão e principio. É criado um objeto do tipo Formulário, com o titulo "Hello, World", será do estilo FLAT e permite maximizar. Existem diversos outros parâmetros que serão mais abordados no futuro. O construtor do objeto e seus métodos SET tem a documentação.
 
+Recomendo comentar as linhas do setFlat e setMaximze e veja o que acontece.
+
 ```php
 $frm = new TForm('Hello, World!');
 $frm->setFlat(true);
 $frm->setMaximize(true);
 ```
 
+Nesse ponto são adicionados os campos que irão aparecer do formulário. São dois campos
+
+1. Nome, do tipo text field, obrigatório 
+1. Ativo, do tipo select, obrigatório
+
+Nossa quantos parâmetros no campo select Field ?? No futuro vamos detalhar cada elemento. Resumindo muito quando você adiciona um campo. Na verdade está criando um objeto do tipo de campo, que será incluído no objeto formulário. 
 
 ```php
 $frm->addTextField('NOME', 'Seu nome:', 50, true);
 $frm->addSelectField('SIT_ATIVO', 'Ativo:', true, 'S=Sim,N=Não', true,null,null,null,null,null,'-- selecione um item --',0);
+```
+
+Abaixo adicionamos dois botões
+
+```php
 $frm->addButton('Salvar');
 $frm->addButton('Limpar');
+```
+
+Como aconteceu na Aplicação e no Menu, a linha abaixo serve para mostrar a tela ou formulário. 
+```php
 $frm->show();
 ```
+
+# Próxima etapa ?
+[[7 - Criando Menu Básico | Menu-Básico]]
