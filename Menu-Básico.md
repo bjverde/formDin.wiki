@@ -3,6 +3,7 @@ Nesse capitulo vamos entender o funcionamento básico do menu.
 Vamos utilizar o arquivo `appexemplo_v1.0/includes/menu.php` que é o menu da Aplicação de Exemplo 1.
 ![Menu Appev1 ](https://raw.githubusercontent.com/bjverde/formDin/8ec088e2bc4ed527c9bd7d772cefadbe91859bdc/documents/img/appv1_menu.png)
 
+Abaixo o exemplo somente da parte "Campos" 
 
 ````php
 $menu =  new TMenuDhtmlx();
@@ -30,6 +31,41 @@ $menu->add('13', '1', 'Campo Coord GMS');
 $menu->add('14', '1', 'Campo Select', 'view/fields/exe_SelectField.php');
 $menu->add('15', '1', 'Campo Radio', 'view/fields/exe_RadioField.php');
 $menu->add('16', '1', 'Campo Check', 'view/fields/exe_CheckField.php');
+$menu->add('17', '1', 'Campo Arquivo ou Blob');
+    $menu->add('171', '17', 'Campo Blob');
+        $menu->add('1171', '171', 'Campo Blob Salvo no Banco', 'view/fields/exe_fwShowBlob.php');
+        $menu->add('1172', '171', 'Campo Blob Salvo no Disco', 'view/fields/exe_fwShowBlobDisco.php');
+    $menu->add('172', '17', 'Campo Arquivo simples');
+       $menu->add('1721', '172', 'Assincrono', 'view/fields/exe_FileAsync.php');
+       $menu->add('1722', '172', 'Normal', 'view/fields/exe_TFile.php');
+       $menu->add('1723', '172', 'TAssincrono', 'view/fields/exe_TFileAsync.php');
+    $menu->add('173', '17', 'Cadastro Arquivo Postgres', 'pdo/exe_pdo_4.php', 'Exemplo de Upload de imagem que mostra o arquivo antes de finalizar');
+````
+
+
+# Explicando cada parâmetro 
+Abaixo copia da documentação do construtor do método.
+````php
+    /**
+    * Método para adicionar itens de menu
+    *
+    * @param string $strId          - 1: id do Menu
+    * @param string $strIdParent    - 2: id do Item pai.
+    * @param string $strText        - 3: Texto que irá aparecer para o usuário
+    * @param string $strUrl         - 4: Caminho do módulos
+    * @param string $strToolTip     - 5: uma explicação maior sobre o item
+    * @param string $strImg         - 6: imagem será utilizada como ícone
+    * @param string $strImgDisabled - 7: imagem para o menu desabilitado
+    * @param boolean $boolDisabled  - 8: Menu desabilitado
+    * @param string $strHotKey
+    * @param boolean $boolSeparator
+    * @return TMenuDhtmlx
+    */
+````
+
+# Entendendo a relação pai e filho dos menus
+
+````php
 $menu->add('17', '1', 'Campo Arquivo ou Blob');
     $menu->add('171', '17', 'Campo Blob');
         $menu->add('1171', '171', 'Campo Blob Salvo no Banco', 'view/fields/exe_fwShowBlob.php');
