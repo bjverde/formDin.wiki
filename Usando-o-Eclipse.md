@@ -29,6 +29,8 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 1. Nesse instante o Eclipse deverá 
 
 
-Everton Silva na iMaster, http://imasters.com.br/artigo/9446/php/xdebug_instalacao_configuracao_e_utilizacao_com_wamp_server/
-    http://blog.diovani.com/2008/08/10/configurando-eclipse-pdt-xdebug/
-    http://www.htmlstaff.org/ver.php?id=18427 
+
+# Links de referencia 
+* https://imasters.com.br/back-end/xdebug-instalacao-configuracao-e-utilizacao-com-wamp-server
+* https://imasters.com.br/back-end/xdebug-debugger-para-php-rodando-100
+* https://www.vivaolinux.com.br/artigo/Debugando-aplicacoes-PHP-com-Xdebug-e-Eclipse-PDT/
