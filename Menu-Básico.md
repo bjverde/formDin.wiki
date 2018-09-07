@@ -1,1 +1,42 @@
-Menu Básico
+Nesse capitulo vamos entender o funcionamento básico do menu.
+
+Vamos utilizar o arquivo `appexemplo_v1.0/includes/menu.php` que é o menu da Aplicação de Exemplo 1.
+![Menu Appev1 ](https://raw.githubusercontent.com/bjverde/formDin/8ec088e2bc4ed527c9bd7d772cefadbe91859bdc/documents/img/appv1_menu.png)
+
+
+````php
+$menu =  new TMenuDhtmlx();
+$menu->add('1', null, 'Campos', null, null, 'user916.gif');
+$menu->add('11', '1', 'Campo Texto', null, 'Declaração de texto');
+	$menu->add('11.1', '11', 'Campo Texto Simples');
+    	$menu->add('11.1.1', '11.1', 'Campo Texto', 'view/fields/exe_TextField.php')->setJsonParams("{'p1':'parametro_1','p2':'parametro_2'}");
+    	$menu->add('11.1.2', '11.1', 'Entrada com Máscara', 'view/fields/exe_maskField.php');
+    	$menu->add('11.2.3', '11.1', 'Campo Memo', 'view/fields/exe_TMemo.php');
+	$menu->add('11.2', '11', 'Campo Texto Richo');
+    	$menu->add('11.2.1', '11.2', 'Campo Memo com tinyMCE', 'view/fields/exe_Ttinymce.php');
+    	$menu->add('11.2.2', '11.2', 'Campo Editor com CkEditor', 'view/fields/exe_TTextEditor.php');
+	$menu->add('11.3', '11', 'Campo Texto funções');
+    	$menu->add('11.3.1', '11.3', 'Autocompletar', 'view/fields/exe_autocomplete.php');
+    	$menu->add('11.3.2', '11.3', 'Autocompletar II', 'view/fields/exe_autocomplete2.php');
+    	$menu->add('11.3.3', '11.3', 'Consulta On-line', 'view/fields/exe_onlinesearch.php');
+    	$menu->add('11.3.4', '11.3', 'Consulta On-line I (ERRO)', 'view/fields/exe_onlinesearch1.php');
+    	$menu->add('11.3.5', '11.3', 'Autocompletar 3 + Consulta On-line', 'view/fields/exe_autocomplete3.php');
+$menu->add('12', '1', 'Campo HTML');
+    $menu->add('12.1', '12', 'Campo HTML', 'view/fields/exe_HtmlField.php');
+    $menu->add('12.2', '12', 'Campo HTML com iFrame', 'modulos/iframe_phpinfo/ambiente_phpinfo.php');
+$menu->add('13', '1', 'Campo Coord GMS');
+    $menu->add('13.1', '13', 'Campo Coord GMS', 'view/fields/exe_CoordGmsField.php');
+    $menu->add('13.2', '13', 'Campo Coord GMS 02', 'view/fields/exe_CoordGmsField02.php');
+$menu->add('14', '1', 'Campo Select', 'view/fields/exe_SelectField.php');
+$menu->add('15', '1', 'Campo Radio', 'view/fields/exe_RadioField.php');
+$menu->add('16', '1', 'Campo Check', 'view/fields/exe_CheckField.php');
+$menu->add('17', '1', 'Campo Arquivo ou Blob');
+    $menu->add('171', '17', 'Campo Blob');
+        $menu->add('1171', '171', 'Campo Blob Salvo no Banco', 'view/fields/exe_fwShowBlob.php');
+        $menu->add('1172', '171', 'Campo Blob Salvo no Disco', 'view/fields/exe_fwShowBlobDisco.php');
+    $menu->add('172', '17', 'Campo Arquivo simples');
+       $menu->add('1721', '172', 'Assincrono', 'view/fields/exe_FileAsync.php');
+       $menu->add('1722', '172', 'Normal', 'view/fields/exe_TFile.php');
+       $menu->add('1723', '172', 'TAssincrono', 'view/fields/exe_TFileAsync.php');
+    $menu->add('173', '17', 'Cadastro Arquivo Postgres', 'pdo/exe_pdo_4.php', 'Exemplo de Upload de imagem que mostra o arquivo antes de finalizar');
+````
