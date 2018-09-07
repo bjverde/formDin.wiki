@@ -32,7 +32,7 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 ## [[3 - Usando XDebug | Usando-XDebug]]
 
-## [[4 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
+## [[4 - Informações técnicas e Arquitetura | Informações-técnicas]]
 
 ## [[5 - Primeira Aplicação | Primeira-Aplicação]]
 
