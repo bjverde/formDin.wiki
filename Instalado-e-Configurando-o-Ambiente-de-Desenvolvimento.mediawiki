@@ -68,22 +68,6 @@ Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
 Link 01 : wampserver.aviatechno.net
 Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
 
-
-== Config Xdebug == 
-<pre>
-[xdebug]
-zend_extension ="D:/wamp/bin/php/php7.1.16/zend_ext/php_xdebug-2.6.0-7.1-vc14.dll"
-xdebug.remote_enable=On
-xdebug.remote_autostart = on
-xdebug.remote_host="localhost"
-xdebug.remote_port=9000
-xdebug.remote_handler="dbgp"
-xdebug.profiler_enable = off
-xdebug.profiler_enable_trigger = Off
-xdebug.profiler_output_name = cachegrind.out.%t.%p
-xdebug.profiler_output_dir ="D:/wamp/tmp"
-xdebug.show_local_vars=0
-</pre>
 == Liberar acesso na Rede local == 
 Por padrão o Wamp vem configurado para não permitir o acesso na rede local. Altere o arquivo httpd-vhosts.conf
 DE:
