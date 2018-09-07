@@ -1,4 +1,4 @@
-Se você chegou até aqui seguindo toda a sequencia deve estar se perguntando **POR QUE ?????**. A resposta é simples a automatização apenas irá facilitar a criação da aplicação, contudo você deverá ter o conhecimento do funcionamento básico.
+Se você chegou até aqui seguindo toda a sequencia deve estar se perguntando **POR QUE, SÓ agora me fala isso ?????**. A resposta é simples a automatização apenas irá facilitar a criação da aplicação, contudo você deverá ter o conhecimento do funcionamento básico.
 
 # Automatizando a criação de aplicação
 
