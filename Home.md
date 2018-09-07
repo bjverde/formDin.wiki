@@ -30,23 +30,25 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 ## [[2 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
 
-## [[3 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
+## [[3 - Usando XDebug | Usando-XDebug]]
 
-## [[4 - Primeira Aplicação | Primeira-Aplicação]]
+## [[4 - Informações técnicas e Arquitetura | Informações-técnicas-e-Arquitetura]]
 
-## [[5 - Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
+## [[5 - Primeira Aplicação | Primeira-Aplicação]]
 
-## 6 - Conectando com um Banco de Dados
+## [[6 - Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
 
-## 7 - Explorando os componentes
+## 8 - Conectando com um Banco de Dados
 
-## 8 - Usando DAO e VO
+## 9 - Explorando os componentes
 
-## 9 - Grid Avançado
+## 10 - Usando DAO e VO
 
-## [[10 - Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
+## 11 - Grid Avançado
 
-## [[11 - Versões e versionamento | Versões-e-versionamento]]
+## [[12 - Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
 
-## [[12 - Usando o Eclipse | Usando-o-Eclipse]]
+## [[13 - Versões e versionamento | Versões-e-versionamento]]
+
+## [[14 - Usando o Eclipse | Usando-o-Eclipse]]
 
