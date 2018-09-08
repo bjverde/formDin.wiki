@@ -1,4 +1,4 @@
-Esse capitulo explica um dos componentes mais importantes do formDin.
+Esse capitulo explica um dos componentes mais importantes do formDin. 
 
 O Grid é utilizado para mostra os resultados de uma determinada consulta. O Grid básico tem como características 
 
@@ -9,16 +9,35 @@ O Grid é utilizado para mostra os resultados de uma determinada consulta. O Gri
 
 ![Grid](https://raw.githubusercontent.com/bjverde/formDin/be94cd60e0934cc0f9c34a3d00d65e03453873e8/documents/img/appteste_grid.png)
 
+# Explicando cada parâmetro da classe TGrid
+
+Abaixo copia da documentação do construtor da classe `TGrid`
+
 ````php
-     * @param string $strName          - 1: ID do campo
-     * @param string $strTitle         - 2: Titulo do campo
-     * @param array $mixData           - 3: Array Data
-     * @param mixed $strHeight         - 4: Altura 
-     * @param mixed $strWidth          - 5: Largura
-     * @param mixed $strKeyField       - 6: Chave primaria
-     * @param array $mixUpdateFields   - 7: Campos do form origem que serão atualizados ao selecionar o item desejado. Separados por virgulas seguindo o padrão <campo_tabela> | <campo_formulario> , <campo_tabela> | <campo_formulario>
-     * @param mixed $intMaxRows        - 8: Qtd Max de linhas
-     * @param mixed $strRequestUrl     - 9: Url request do form
+/**
+ * @param string $strName          - 1: ID do campo
+ * @param string $strTitle         - 2: Titulo do campo
+ * @param array $mixData           - 3: Array Data
+ * @param mixed $strHeight         - 4: Altura 
+ * @param mixed $strWidth          - 5: Largura
+ * @param mixed $strKeyField       - 6: Chave primaria
+ * @param array $mixUpdateFields   - 7: Campos do form origem que serão atualizados ao selecionar o item desejado. Separados por virgulas seguindo o padrão <campo_tabela> | <campo_formulario> , <campo_tabela> | <campo_formulario>
+ * @param mixed $intMaxRows        - 8: Qtd Max de linhas
+ * @param mixed $strRequestUrl     - 9: Url request do form
+ **/
+````
+
+# Explicando o método addColumn
+
+````php
+    /**
+     * Coluna normal para o grid
+     * @param string $strFieldName 1: ID da coluna = Nome da coluna da tabela
+     * @param string $strValue     2: Nome do Label que irá aparecer 
+     * @param integer $strWidth    3: tamanho da coluna
+     * @param string $strTextAlign 4: Alinhamento do texto left|right|center|justify
+     * @return TGridColumn
+     */
 ````
 
 # Incrementando a Primeira Aplicação
