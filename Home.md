@@ -41,29 +41,23 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 # Aprendendo formDin em etapas
 
-## [[1 - Baixando o formDin | Baixando-o-formDin]]
-
-## [[2 - Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
-
-## [[3 - Usando XDebug | Usando-XDebug]]
-
-## [[4 - Informações técnicas | Informações-técnicas]]
-
-## [[5 - Primeira Aplicação | Primeira-Aplicação]]
-
-## [[6 - Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
-
-## 8 - Conectando com um Banco de Dados
-
-## 9 - Explorando os componentes
-
-## 10 - Usando DAO e VO
-
-## 11 - Grid Avançado
-
-## [[12 - Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
-
-## [[13 - Versões e versionamento | Versões-e-versionamento]]
-
-## [[14 - Usando o Eclipse | Usando-o-Eclipse]]
-
+1. [Baixando o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin)
+1. [[Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
+1. [[Usando XDebug | Usando-XDebug]]
+1. [[Informações técnicas | Informações-técnicas]]
+1. [[Primeira Aplicação | Primeira-Aplicação]]
+1. [[Entendendo a primeira aplicação | Entendendo-a-primeira-aplicação]]
+1. [[Criando Menu Básico | Menu-Básico]]
+1. [[Conectando com um Banco de Dados | Conectando-no-Banco-de-Dados]]
+1. [[Usando DAO e VO | Usando-DAO-e-VO]]
+1. [[Componentes Básicos | Componentes-Básicos]]
+1. [[Grid Básico | Grid-Básico]]
+1. [[Autenticando o usuário | Autenticando o usuário]]
+1. Relatórios em PDF
+1. Componentes Avançado
+1. Perfis de acesso
+1. Grid Avançado
+1. [[Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
+1. [[Arquitetura do FormDin | Arquitetura-do-formDin]]
+1. [[Versões e versionamento | Versões-e-versionamento]]
+1. [[Usando o Eclipse | Usando-o-Eclipse]]
