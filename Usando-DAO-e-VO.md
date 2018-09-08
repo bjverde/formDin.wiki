@@ -15,7 +15,7 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 
 * Todo os arquivos de DAO e VO devem ficar na pasta `dao` da sua aplicação
 * Todos os arquivos de DAO devem terminar com `DAO.class.php`
-* Os arquivo DAO geralmente são apenas atributos e métodos get e set
+* Os arquivo DAO geralmente tem os métodos para acesso ao banco de dados. O exemplo padrão é o CRUD (Insert, SELECT, UPDATE, DELETE ) e outras operações necessárias. 
 * Todos os arquivos de VO devem terminar com `VO.class.php`
 * Os arquivo VO geralmente são apenas atributos e métodos get e set
 
@@ -81,6 +81,78 @@ class Tb_pedidoVO
     function getForma_pagamento()
     {
         return $this->forma_pagamento;
+    }
+    //--------------------------------------------------------------------------------
+}
+````
+
+
+## Criando a DAO
+Edite o arquivo `Tb_pedidoDAO.class.php`, cole o conteúdo abaixo
+
+````php
+<?php
+class Tb_pedidoDAO extends TPDOConnection
+{
+    
+    public static function insert(Tb_pedidoVO $objVo)
+    {
+
+        if ($objVo->getId_pedido() != 'Novo') {
+            return self::update($objVo);
+        }
+        $values = array( $objVo->getData_pedido()
+                        , $objVo->getNome_comprador()
+                        , $objVo->getForma_pagamento()
+                        );
+        self::executeSql('insert into tb_pedido(
+								 data_pedido
+								,nome_comprador
+								,forma_pagamento
+								) values (?,?,?)', $values);
+        return  self::executeSql('select last_insert_rowid() as ID_PEDIDO');
+    }
+    //--------------------------------------------------------------------------------
+    public static function delete($id)
+    {
+        $values = array($id);
+        return self::executeSql('delete from tb_pedido where id_pedido = ?', $values);
+    }
+    //--------------------------------------------------------------------------------
+    public static function select($id)
+    {
+        $values = array($id);
+        return self::executeSql('select
+								 id_pedido
+								,data_pedido
+								,nome_comprador
+								,forma_pagamento
+								from tb_pedido where id_pedido = ?', $values);
+    }
+    //--------------------------------------------------------------------------------
+    public static function selectAll($orderBy = null, $where = null)
+    {
+        return self::executeSql('select
+								 id_pedido
+								,data_pedido
+								,nome_comprador
+								,forma_pagamento
+								from tb_pedido'.
+        ( ($where)? ' where '.$where:'').
+        ( ($orderBy) ? ' order by '.$orderBy:''));
+    }
+    //--------------------------------------------------------------------------------
+    public static function update(Tb_pedidoVO $objVo)
+    {
+        $values = array( $objVo->getData_pedido()
+                        ,$objVo->getnome_comprador()
+                        ,$objVo->getForma_pagamento()
+                        ,$objVo->getId_pedido() );
+        return self::executeSql('update tb_pedido set
+								 data_pedido = ?
+								,nome_comprador = ?
+								,forma_pagamento = ?
+								where id_pedido = ?', $values);
     }
     //--------------------------------------------------------------------------------
 }
