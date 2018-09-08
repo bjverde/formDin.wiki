@@ -82,3 +82,19 @@ $menu->add('11', '1', 'Campo Texto', null, 'Declaração de texto');
     	     $menu->add('11.2.3', '11.1', 'Campo Memo', 'view/fields/exe_TMemo.php');
 	$menu->add('11.2', '11', 'Campo Texto Richo');
 ````
+
+# Incrementando a Primeira Aplicação
+
+Vamos criar uma nova entrada no menu. Essa entrada será utilizada no futuro. 
+
+Repare
+1. a tela será o arquivo pedido.php, que será buscada dentro da pasta modulo
+1. terá o icone do formulário.
+
+````php
+$menu->add('2', null, 'Telas',null);
+$menu->add('2.1', '2', 'Cadastro do Pedido','pedido.php', '../../base/imagens/fill_form-512.png');
+````
+
+# Próxima etapa ?
+[[8 - Criando Menu Básico | Menu-Básico]]
