@@ -98,4 +98,4 @@ $menu->add('2.1', '2', 'Cadastro do Pedido','pedido.php', '../../base/imagens/fi
 ````
 
 # Próxima etapa ?
-[[8 - Criando Menu Básico | Menu-Básico]]
+[[8 - Conectando com um Banco de Dados | Conectando-no-Banco-de-Dados]]
