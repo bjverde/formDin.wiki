@@ -15,27 +15,6 @@ A estrutura da aplicação utilizada pelo FormDin é composta por três classes 
 
 ![Fluxo](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo.png)
 
-## Estrutura da uma aplicação feita com formDin
-Toda aplicação criada com o FormDin, necessita do arquivo index.php e de três diretórios/pasta obrigatórias para o funcionamento da aplicação, sendo: 
-* ../base/  - é onde fica o framework e seus arquivos não devem ser alterados, sob pena de em uma nova versão sobrescrever as suas alterações. Recomendável que fique fora da pasta da aplicação;
-* includes/ - é onde deverá ficar o arquivo de configuração da conexão com o banco de dados, devendo ser também utilizado para outros arquivos de apoio, comuns a toda a aplicação;
-* modulos/  - é onde deve ser criada toda a estrutura de formulários da aplicação, podendo ser organizado também em subdiretórios.
-
-Para manter a organização dos arquivos da aplicação, é aconselhável criar os seguintes diretórios
-quando necessário:
-
-* ajuda/ - arquivos de ajuda, change log e arquivos diversos;
-* classes/ - aqui podem ficar suas classes de regras de negocio;
-* css/ - para armazenamento das folhas de estilos e;
-* dao/ - classes DAO e VO;
-* imagens/ - para armazenamento das imagens;
-* js/ - para armazenamento de arquivos de códigos javascripts que forem necessários para o
-funcionamento e customização da aplicação.
-
-Veja a estrutura de pastas de arquivos das aplicações de exemplo
-* [App 1](https://github.com/bjverde/formDin/tree/master/appexemplo_v1.0)
-* [App 2](https://github.com/bjverde/formDin/tree/master/appexemplo_v2.0)
-
 # Composer - O Gerenciamento de dependências
 Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
 
@@ -45,8 +24,17 @@ Informações sobre o composer
 * http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
 * http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
 
+# Estrutura de pastas por tamanho
+A lista abaixo foi feita com base nos dados do formDin 4.2.6-alpha. A lista mostra apenas algumas pasta
 
-## Composer - comandos básicos
+* base/js  13,3 MB
+* base/js/ckeditor 6,1 MB
+* base/js/jquery 3,6 MB
+* base/js/OpenLayers 1,0 MB
+* base/classes 2,3 MB
+* base/vendor 2,0 MB
+
+# Composer - comandos básicos
 
 install
 ` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
