@@ -1,4 +1,6 @@
-A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php` com o conteúdo abaixo para conectar no MySQL
+A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php` com o conteúdo abaixo para conectar no MySQL.
+
+**Todas as conexões do formDin são feitas via PDO**
 
 ````php
 <?php
@@ -21,3 +23,18 @@ Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webfo
 # É possível conectar em mais de SGBD ao mesmo tempo ?
 
 SIM !! é possível no futuro isso será colocado.
+
+# Incrementando a Primeira Aplicação
+
+Vamos conectar uma base SQLite. Os requisitos são
+1. PDO e Drive para SQLite
+1. Crie o arquivo `include/config_conexao.php`
+1. Edite o arquivo e cole o conteúdo abaixo 
+
+````php
+<?php
+define('BANCO', 'SQLITE');
+define('DATABASE', '../appexemplo_v1.0/bancos_locais/bdApoio.s3db');
+define('UTF8_DECODE', 0);
+?>
+````
