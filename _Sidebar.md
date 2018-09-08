@@ -8,8 +8,8 @@ Aprendendo formDin em etapas
 1. [[Criando Menu Básico | Menu-Básico]]
 1. [[Conectando com um Banco de Dados | Conectando-no-Banco-de-Dados]]
 1. [[Usando DAO e VO | Usando-DAO-e-VO]]
-1. [[Componentes Básicos | Componentes-Básicos]]
 1. [[Grid Básico | Grid-Básico]]
+1. [[Componentes Básicos | Componentes-Básicos]]
 1. [[Autenticando o usuário | Autenticando o usuário]]
 1. Relatórios em PDF
 1. Componentes Avançado
