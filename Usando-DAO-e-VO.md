@@ -13,13 +13,16 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 
 # Padrão formDin
 
-* Todo os arquivos de DAO e VO devem ficar na pasta `dao` da sua aplicação
-* Todos os arquivos de DAO devem terminar com `DAO.class.php`
-* Os arquivo DAO geralmente tem os métodos para acesso ao banco de dados. O exemplo padrão é o CRUD (Insert, SELECT, UPDATE, DELETE ) e outras operações necessárias. 
-* Todos os arquivos de VO devem terminar com `VO.class.php`
-* Os arquivo VO geralmente são apenas atributos e métodos get e set
+**O formDin não utiliza ferramentas para ORM, tudo é feito via PDO com SQL na classe DAO.** Em um capitulo futuro terá uma breve explicação dos motivos de não usar ORM.
 
-**O formDin não utiliza ferramentas para ORM, tudo é feito via PDO com SQL na classe DAO.**
+* Todos os arquivos de DAO e VO devem ficar na pasta `dao` da sua aplicação
+* Todos os arquivos de DAO devem terminar com `DAO.class.php` e estendem **TPDOConnection**
+* Os arquivo DAO tem os métodos para acesso ao banco de dados. Usando scritps SQL no modelo PDO.  O exemplo padrão é ter os métodos para o CRUD (Insert, SELECT, UPDATE, DELETE ) e outras operações necessárias. 
+* Nos arquivos DAO o método **self::executeSql** irá abstrair tudo relativo a classe PDO.
+* Todos os arquivos de VO devem terminar com `VO.class.php`
+* Os arquivo VO geralmente tem apenas atributos e métodos get e set
+
+
 
 # Incrementando a Primeira Aplicação
 
@@ -88,7 +91,8 @@ class Tb_pedidoVO
 
 
 ## Criando a DAO
-Edite o arquivo `Tb_pedidoDAO.class.php`, cole o conteúdo abaixo
+Edite o arquivo `Tb_pedidoDAO.class.php`, cole o conteúdo abaixo.
+Reparei que os scripts SQL usam o modelo PDO, a passagem de parâmetros pode ser feita pela variável $values que é um array 
 
 ````php
 <?php
@@ -105,41 +109,45 @@ class Tb_pedidoDAO extends TPDOConnection
                         , $objVo->getNome_comprador()
                         , $objVo->getForma_pagamento()
                         );
-        self::executeSql('insert into tb_pedido(
+        $sql = 'insert into tb_pedido(
 								 data_pedido
 								,nome_comprador
 								,forma_pagamento
-								) values (?,?,?)', $values);
+								) values (?,?,?)';
+        self::executeSql($sql, $values);
         return  self::executeSql('select last_insert_rowid() as ID_PEDIDO');
     }
     //--------------------------------------------------------------------------------
     public static function delete($id)
     {
         $values = array($id);
-        return self::executeSql('delete from tb_pedido where id_pedido = ?', $values);
+        $sql = 'delete from tb_pedido where id_pedido = ?';
+        return self::executeSql($sql, $values);
     }
     //--------------------------------------------------------------------------------
-    public static function select($id)
+    public static function selectById($id)
     {
         $values = array($id);
-        return self::executeSql('select
-								 id_pedido
-								,data_pedido
-								,nome_comprador
-								,forma_pagamento
-								from tb_pedido where id_pedido = ?', $values);
+        $sql = 'select
+					 id_pedido
+					,data_pedido
+					,nome_comprador
+					,forma_pagamento
+					from tb_pedido where id_pedido = ?';
+        return self::executeSql($sql, $values);
     }
     //--------------------------------------------------------------------------------
     public static function selectAll($orderBy = null, $where = null)
     {
-        return self::executeSql('select
-								 id_pedido
-								,data_pedido
-								,nome_comprador
-								,forma_pagamento
-								from tb_pedido'.
-        ( ($where)? ' where '.$where:'').
-        ( ($orderBy) ? ' order by '.$orderBy:''));
+        $sql = 'select
+					 id_pedido
+					,data_pedido
+					,nome_comprador
+					,forma_pagamento
+					from tb_pedido'.
+					( ($where)? ' where '.$where:'').
+					( ($orderBy) ? ' order by '.$orderBy:'');
+        return self::executeSql($sql);
     }
     //--------------------------------------------------------------------------------
     public static function update(Tb_pedidoVO $objVo)
@@ -148,12 +156,15 @@ class Tb_pedidoDAO extends TPDOConnection
                         ,$objVo->getnome_comprador()
                         ,$objVo->getForma_pagamento()
                         ,$objVo->getId_pedido() );
-        return self::executeSql('update tb_pedido set
-								 data_pedido = ?
-								,nome_comprador = ?
-								,forma_pagamento = ?
-								where id_pedido = ?', $values);
+        $sql = 'update tb_pedido set
+						 data_pedido = ?
+						,nome_comprador = ?
+						,forma_pagamento = ?
+						where id_pedido = ?';
+        return self::executeSql( $sql, $values);
     }
-    //--------------------------------------------------------------------------------
 }
 ````
+
+# Próxima etapa ?
+[[10 - Grid Básico | Grid-Básico]]
