@@ -1,4 +1,4 @@
-Esse capítulo depende da conexão com banco de dados. 
+Esse capítulo depende do capitulo de conexão com banco de dados. 
 
 # O que é DAO ?
 Objeto de acesso a dados (ou simplesmente DAO, acrônimo de Data Access Object), é um padrão para persistência de dados que permite separar regras de negócio das regras de acesso a banco de dados. Numa aplicação que utilize a arquitetura MVC, todas as funcionalidades de bancos de dados, tais como obter as conexões, mapear objetos com relacional (tipos de dados SQL) ou executar comandos SQL, devem ser feitas por classes DAO. 
@@ -19,6 +19,8 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 * Todos os arquivos de VO devem terminar com `VO.class.php`
 * Os arquivo VO geralmente são apenas atributos e métodos get e set
 
+**O formDin não utiliza ferramentas para ORM, tudo é feito via PDO com SQL na classe DAO.**
+
 # Incrementando a Primeira Aplicação
 
 Vamos incrementar a primeira aplicação. 
@@ -26,6 +28,8 @@ Vamos incrementar a primeira aplicação.
 1. Crie os arquivos `Tb_pedidoDAO.class.php` e `Tb_pedidoVO.class.php`
 
 ## Criando a VO
+Edite o arquivo `Tb_pedidoVO.class.php`, cole o conteúdo abaixo
+
 
 ````php
 <?php
