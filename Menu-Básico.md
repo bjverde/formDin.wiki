@@ -90,6 +90,7 @@ Vamos criar uma nova entrada no menu. Essa entrada será utilizada no futuro.
 Repare
 1. a tela será o arquivo pedido.php, que será buscada dentro da pasta modulo
 1. terá o icone do formulário.
+1. a ultima deve ser $menu->getXml();
 
 ````php
 $menu->add('2', null, 'Telas',null);
