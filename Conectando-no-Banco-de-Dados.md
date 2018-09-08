@@ -12,7 +12,12 @@ define('SENHA','root');<br><br>";
 ?>
 ````
 
-# Para outros bancos 
+# Para outros SGBDs
 De forma geral altera apenas o SGBD ou BANCO. Veja lista completa em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
 
 Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webform/TPDOConnection.class.php`
+
+
+# É possível conectar em mais de SGBD ao mesmo tempo ?
+
+SIM !! é possível no futuro isso será colocado.
