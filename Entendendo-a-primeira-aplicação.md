@@ -117,5 +117,7 @@ Como aconteceu na Aplicação e no Menu, a linha abaixo serve para mostrar a tel
 $frm->show();
 ```
 
+Nos próximos capítulos vamos continuar a primeira aplicação. Incrementando o menu, conexão no banco, tela com vários componentes.
+
 # Próxima etapa ?
 [[7 - Criando Menu Básico | Menu-Básico]]
