@@ -1,4 +1,4 @@
-Esse capitulo explica como fazer a conexão com banco de dados.
+Esse capitulo explica como fazer a conexão com banco de dados. O próximo capitulo irá explicar como acessar os dados.
 
 A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php` com o conteúdo abaixo para conectar no MySQL.
 
