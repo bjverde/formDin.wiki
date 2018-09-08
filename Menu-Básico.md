@@ -94,8 +94,11 @@ Repare
 
 ````php
 $menu->add('2', null, 'Telas',null);
-$menu->add('2.1', '2', 'Cadastro do Pedido','pedido.php', '../../base/imagens/fill_form-512.png');
+$menu->add('2.1', '2', 'Cadastro do Pedido','pedido.php', 'Um texto longo para Cadastro de produtos', '../../base/imagens/fill_form-512.png');
 ````
+O Resultado deve parece com a imagem abaixo.
+![Menu Novo](https://raw.githubusercontent.com/bjverde/formDin/194c131420625abe2bafce11672f50b6f3102164/documents/img/appteste_menu.png)
+
 
 # Próxima etapa ?
 [[8 - Conectando com um Banco de Dados | Conectando-no-Banco-de-Dados]]
