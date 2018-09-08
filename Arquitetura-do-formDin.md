@@ -34,6 +34,17 @@ A lista abaixo foi feita com base nos dados do formDin 4.2.6-alpha. A lista most
 * base/classes 2,3 MB
 * base/vendor 2,0 MB
 
+# Principais classes PHP do formDin, por tamanho
+A lista abaixo mostra as principais classes do formDin por tamanho.
+
+* base/classes/webform/TForm.class.php 333,7 KB
+* base/classes/webform/TGrid.class.php 142,1 KB
+* base/classes/webform/TDAO.class.php 78,1 KB
+* base/classes/webform/TApplication.class.php 54,4 KB
+* base/classes/webform/TPDOConnection.class.php 46,9 KB
+* base/classes/webform/TLayout.class.php 39,3 KB
+* base/classes/webform/TElement.class.php 36,4 KB
+
 # Composer - comandos básicos
 
 install
