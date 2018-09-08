@@ -1,3 +1,5 @@
+Esse capitulo explica como fazer a conexão com banco de dados.
+
 A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php` com o conteúdo abaixo para conectar no MySQL.
 
 **Todas as conexões do formDin são feitas via PDO**
@@ -38,3 +40,6 @@ define('DATABASE', '../appexemplo_v1.0/bancos_locais/bdApoio.s3db');
 define('UTF8_DECODE', 0);
 ?>
 ````
+
+# Próxima etapa ?
+[[9 - Usando DAO e VO | Usando-DAO-e-VO]]
