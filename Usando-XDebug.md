@@ -39,6 +39,7 @@ xdebug.show_local_vars=0
 ````
 Depois é preciso configurar sua IDE ou editor de código.
 *  [[Usando o Eclipse | Usando-o-Eclipse]]
+*  [[Usando o VS Code | Usando-o-VS-Code]]
 
 # Links de referencia 
 * [1] Instalando e configurando o Xdebug no Wamp Server - https://www.devmedia.com.br/instalando-e-configurando-o-xdebug-no-wamp-server/28378
