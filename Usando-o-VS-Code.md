@@ -1,7 +1,7 @@
 Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para desenvolver. Em outubro de 2018 foi disponibilizado para Download o VS Code 1.28.1, todas as dicas e procedimentos são para essa versão. Provavelmente deve funcionar com versões mais antigas.
 
 # Configurando XDebug
-**pré-requisito ter o XDebug instalado e configurado.**
+**[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
 
 No VS Code:
 1. Instalar a extensão PHP Extension Pack (Felix Becker), que contém o IntelliSense e o Debugger. Reiniciar o VS Code.
