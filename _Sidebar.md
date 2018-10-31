@@ -11,10 +11,11 @@ Aprendendo formDin em etapas
 1. [[Grid Básico | Grid-Básico]]
 1. [[Componentes Básicos | Componentes-Básicos]]
 1. [[Autenticando o usuário | Autenticando o usuário]]
-1. Relatórios em PDF
+1. [[Relatórios em PDF | Relatórios-em-PDF]]
 1. Componentes Avançado
 1. Perfis de acesso
-1. Grid Avançado
+1. [[Grid Avançado | Grid-Avançado]]
+1. [[Conectando com mais um Banco de Dados ao mesmo tempo | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo]]
 1. [[Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
 1. [[Arquitetura do FormDin | Arquitetura-do-formDin]]
 1. [[Versões e versionamento | Versões-e-versionamento]]
