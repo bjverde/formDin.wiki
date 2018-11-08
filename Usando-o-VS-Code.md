@@ -11,6 +11,46 @@ No VS Code:
 
 Dica by José Barbosa de Macedo Junior
 
+**Exemplo do arquivo JSON**
+````json
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Listen for XDebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9000,
+            "log": true,
+            "pathMappings": {
+                "/var/www/html": "${workspaceRoot}/src"
+            },
+        },
+        {
+            "name": "Launch currently open script",
+            "type": "php",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "port": 9000
+        }
+    ]
+}
+````
+
+## Explicando alguns parâmetros 
+
+* log : true - irá mostrar no console tudo que está acontecendo.
+* pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker
+
+### Links de referencia 
+* https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
+* https://github.com/felixfbecker/vscode-php-debug/issues/240
+* https://tsayao.com.br/735/docker-mysql-nginx-php-com-debug-visual-studio-code-e-intellij-idea-php-storm/
+* https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug
+
+
 # Como usar o XDebug
 
 1. Em um código PHP, clicar ao lado do número de qualquer linha para adicionar o breakpoint.
