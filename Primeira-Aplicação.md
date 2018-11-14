@@ -9,7 +9,7 @@ Esse capitulo irá te ajudar criar uma aplicação do zero, passando por cada et
 [Baixe o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin) e descompacte na pasta formDin_exemplo dentro do seu servidor web.
 
 Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados sem acesso a banco de dados, somente a título de demonstração.
-Crie um diretório chamado appteste/ dentro da pasta formDin_exemplo.
+Crie um diretório chamado `appteste/` dentro da pasta `formDin`.
 
 A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá appteste.
 
