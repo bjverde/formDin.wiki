@@ -1,8 +1,6 @@
 Esse capitulo explica como fazer a conexão com banco de dados. O próximo capitulo irá explicar como acessar os dados.
 
-A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php` com o conteúdo abaixo para conectar no MySQL.
-
-**Todas as conexões do formDin são feitas via PDO**
+A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php`. O exemplo abaixo mostra como conectar no MySQL. **Todas as conexões do formDin são feitas via PDO**, então é possível conectar em diversos SGBDs relacionais.
 
 ````php
 <?php
@@ -24,7 +22,7 @@ Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webfo
 
 # É possível conectar em mais de SGBD ao mesmo tempo ?
 
-SIM !! é possível no futuro isso será colocado.
+SIM !! é possível. Porém isso será melhor abordado no futuro, o veja o capitulo [[Conectando com mais um Banco de Dados ao mesmo tempo | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo]]
 
 # Incrementando a Primeira Aplicação
 
