@@ -111,8 +111,10 @@ Vamos criar uma nova entrada no menu. Essa entrada será utilizada no futuro.
 Repare
 1. a tela será o arquivo pedido.php, que será buscada dentro da pasta modulo
 1. terá o icone do formulário.
-1. a ultima deve ser $menu->getXml();
+1. a ultima linha do arquivo menu deve ser $menu->getXml();
+1. recarregue a aplicação (F5 ou clicando no reload)
 
+Exemplo do que deve ser incluído no arquivo menu
 ````php
 $menu->add('2', null, 'Telas',null);
 $menu->add('2.1', '2', 'Cadastro do Pedido','pedido.php', 'Um texto longo para Cadastro de produtos', '../../base/imagens/fill_form-512.png');
