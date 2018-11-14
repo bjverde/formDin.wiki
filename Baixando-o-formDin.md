@@ -1,4 +1,4 @@
-O [https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf Manual antigo para instalação]
+[Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
 
 # Visão Geral
 O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP. A primeira forma está relacionada ao controle de versão e permissões. A Segunda é um zip normal.
