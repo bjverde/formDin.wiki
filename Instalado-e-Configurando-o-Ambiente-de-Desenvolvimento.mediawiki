@@ -29,6 +29,9 @@ Características comuns:
 
 No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Usando o Eclipse] tem varias dicas de como configurar e usar. 
 
+No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-VS-Code Usando o VS Code] tem varias dicas de como configurar e usar. 
+
+
 = Ambiente Docker  =
 Para montar um ambiente Docker com :
 Debian + Apache + PHP 7.1 + PDO diversos bancos + Banco MySQL ou PostGres
