@@ -8,8 +8,10 @@ Esse capitulo irá te ajudar criar uma aplicação do zero, passando por cada et
 # Criando a Primeira Aplicação
 [Baixe o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin) e descompacte na pasta formDin_exemplo dentro do seu servidor web.
 
-Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados sem acesso a banco de dados, somente a título de demonstração.
+Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados, somente a título de demonstração.
 Crie um diretório chamado `appteste/` dentro da pasta `formDin`.
+
+**ATENÇÃO**: Arquivos e pastas devem ser criados com mesma estrutura de caracteres maiúsculos e minúsculos. Esse cuidado evitará problemas com servidores Linux / Unix / Mac
 
 A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá appteste.
 
