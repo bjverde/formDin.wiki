@@ -1,4 +1,4 @@
-Esse capitulo irá te ajudar criar uma aplicação do zero, passando por cada etapa. Existem 4 aplicações de exemplos já feitas. Você olhar diretamente cada aplicação
+Esse capitulo irá te ajudar criar uma aplicação do zero, passando por cada etapa. Existem 4 aplicações de exemplos já feitas. Você pode olhar diretamente cada aplicação.
 
 * appexemplo_form_alone - exemplo de uma pagina sem sistema.
 * appexemplo_v1.0 - Exemplos simples de quase todos os recurso possíveis.
