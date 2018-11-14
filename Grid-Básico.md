@@ -9,6 +9,39 @@ O Grid é utilizado para mostra os resultados de uma determinada consulta. O Gri
 
 ![Grid](https://raw.githubusercontent.com/bjverde/formDin/be94cd60e0934cc0f9c34a3d00d65e03453873e8/documents/img/appteste_grid.png)
 
+# Incrementando a Primeira Aplicação
+Edite o arquivo `modulos/pedido.php` e cole o conteúdo. As 4 primeiras linhas serão explicadas com detalhes em outro capitulo. No momento só precisa entender que serva para criar o formulário. 
+
+````php
+<?php
+
+d($_REQUEST);
+$frm = new TForm('Cadastro de Pedidos');
+$frm->setFlat(true);
+$frm->setMaximize(true);
+
+
+$dados = Tb_pedidoDAO::selectAll();
+$PK = 'ID_PEDIDO';
+$gride = new TGrid('gdTeste' // id do gride
+                  ,'Lista de Pedidos' // titulo do gride
+                  , $dados   // array de dados
+                  , null     // altura do gride
+                  , null     // largura do gride
+                  , $PK);    // chave primaria
+        
+$gride->addColumn($PK, 'id Pedido');
+$gride->addColumn('NOME_COMPRADOR','Nome do Comprodor');
+$gride->addColumn('DATA_PEDIDO', 'Data');
+$gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
+
+$frm->addHtmlField('gride', $gride);
+    
+
+$frm->show();
+?>
+````
+
 # Explicando cada parâmetro da classe TGrid
 
 Abaixo copia da documentação do construtor da classe `TGrid`
@@ -40,38 +73,7 @@ Abaixo copia da documentação do construtor da classe `TGrid`
      */
 ````
 
-# Incrementando a Primeira Aplicação
-`modulos/pedido.php`
 
-````php
-<?php
-
-d($_REQUEST);
-$frm = new TForm('Cadastro de Pedidos');
-$frm->setFlat(true);
-$frm->setMaximize(true);
-
-
-$dados = Tb_pedidoDAO::selectAll();
-$PK = 'ID_PEDIDO';
-$gride = new TGrid('gdTeste' // id do gride
-                  ,'Lista de Pedidos' // titulo do gride
-                  , $dados   // array de dados
-                  , null     // altura do gride
-                  , null     // largura do gride
-                  , $PK);    // chave primaria
-        
-$gride->addColumn($PK, 'id Pedido');
-$gride->addColumn('NOME_COMPRADOR','Nome do Comprodor');
-$gride->addColumn('DATA_PEDIDO', 'Data');
-$gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
-
-$frm->addHtmlField('gride', $gride);
-    
-
-$frm->show();
-?>
-````
 
 
 # Próxima etapa ?
