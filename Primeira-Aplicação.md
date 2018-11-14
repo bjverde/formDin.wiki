@@ -64,7 +64,8 @@ $frm->show();
 # Vendo o resultado
 
 1. Suba seu servidor 
-1. Acesse pelo browser a url: http://localhost/formDin_exemplo/appteste/. 
+1. Acesse pelo browser a url: http://localhost/formDin/appteste/. 
+1. Devera aparecer algo semelhante a imagem abaixo
 
 ![Screen Shot Appteste](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela00.png)
 
