@@ -83,6 +83,27 @@ $menu->add('11', '1', 'Campo Texto', null, 'Declaração de texto');
 	$menu->add('11.2', '11', 'Campo Texto Richo');
 ````
 
+# O quarto parâmetro strUrl
+
+Por padrão o formDin irá buscar o arquivo da tela dentro da pasta módulos, isso ser for informado apenas o nome do arquivo PHP. Se for informado o caminho completo iniciado na raiz da aplicação. 
+
+## Exemplo 01
+Ainda usando a Aplicação de Exemplo 1, no menu `Mensagens e Ajuda` no item Hints / Tooltips. O código informa apenas o nome do modulo, assim o formDin irá buscar dentro da pasta módulos.
+````php
+$menu->add('4', null, 'Mensagens e Ajuda', null, null, '../../base/imagens/feedback-512.png');
+    $menu->add('40', '4', 'Hints / Tooltips', 'exe_hint.php');
+````
+
+## Exemplo 02
+Ainda usando a Aplicação de Exemplo 1, no menu `Formulário `no item `Form 01 - Normal`. O código informa todo caminho relativo do modulo, assim o formDin irá buscar dentro no caminho informado.
+````php
+$menu->add('10', null, 'Formulário', null, null, '../../base/imagens/fill_form-512.png');
+    $menu->add('10.1', '10', 'Form 01 - Normal', 'view/form/exe_TForm.php');
+````
+
+
+
+
 # Incrementando a Primeira Aplicação
 
 Vamos criar uma nova entrada no menu. Essa entrada será utilizada no futuro. 
