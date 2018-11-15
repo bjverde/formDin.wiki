@@ -43,12 +43,37 @@ Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 ![Screen Shot Appteste pedido](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela01.png)
 
 # Explicando os campos
-
+Lembrando esse tutorial não aborda todas as possibilidades de cada componente. Apenas as mais básicas 
 ## Campo Texto
+
+```php
+    /**
+     * Adicionar campo entrada de dados texto livre
+     *
+     * @param string $strName       - 1: id do campo
+     * @param string $strLabel      - 2: Label do campo
+     * @param integer $intMaxLength - 3: tamanho máximo de caracteres
+     * @param boolean $boolRequired - 4: obrigatório ou não
+     * @param integer $intSize      - 5: quantidade de caracteres visíveis
+     * @param string $strValue      - 6: texto preenchido
+     * @param boolean $boolNewLine  - 7: Nova linha
+     * @param string $strHint
+     * @param string $strExampleText - 9: Texto de exemplo
+     * @param boolean $boolLabelAbove - 10: Label sobre
+     * @param boolean $boolNoWrapLabel
+     * @return TEdit
+     */
+```
 
 ## Campo Data
 
+```php
+```
+
 ## Campo Select
+
+```php
+```
 
 ## Outros campos
 Na Aplicação de Exemplo 1 http://localhost/formDin/appexemplo_v1.0/
