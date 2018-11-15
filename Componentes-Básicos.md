@@ -45,9 +45,11 @@ Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 # Explicando os campos
 Lembrando esse tutorial não aborda todas as possibilidades de cada componente. Apenas as funções mais básicas. Os componentes são criados utilizando Orientação Objeto logo o construtor de cada componente não mostra todas as funções. 
 
-As funções abaixo são exemplos que não estão listas nos componentes porém estão presentes em quase todos.
+As funções / métodos abaixo são exemplos que não estão listas nos componentes porém estão presentes em quase todos.
 * setEnabled - Habilitado SIM ou NÃO
 * setReadOnly - Apenas Leitura SIM ou NÃO
+
+A escolha de um bom [[Editor de código ou IDE de desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] poderá facilitar muito para descobrir as outras funções / métodos de cada componente. O Autocomplete do [[Eclipse PDT ou Visual Studio Code  | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] irá listar tudo que pode ser feito.
 
 ## Campo Texto
 Na linha abaixo, tem a criação de um campo do tipo texto simples.
