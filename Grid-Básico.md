@@ -69,6 +69,18 @@ $gride->addColumn('DATA_PEDIDO', 'Data');
 $gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
 ````
 
+
+Serve para criar um campo HTML que será preenchido com o conteúdo HTML do grid.
+````php
+$frm->addHtmlField('gride', $gride);
+````
+
+
+Serve para mostrar o formulário 
+````php
+$frm->show();
+````
+
 # Explicando cada parâmetro da classe TGrid
 
 Abaixo copia da documentação do construtor da classe `TGrid`
