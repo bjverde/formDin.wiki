@@ -42,6 +42,17 @@ Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 
 ![Screen Shot Appteste pedido](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela01.png)
 
+# Explicando os campos
+
+##Campo Texto
+
+##Campo Data
+
+##Campo Select
+
+##Outros campos
+
+
 
 # Próxima etapa ?
 [[12 - O Formulário | O-Formulário]]
