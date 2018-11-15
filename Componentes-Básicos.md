@@ -124,45 +124,46 @@ Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDi
 ## Campo Select
 Na linha abaixo, tem a criação de um campo do tipo select.
 ```php
-$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento');
+$listPagamento = array(1=>'Dinheiro',2=>'Cheque',3=>'Cartão');
+$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento',false,$listPagamento);
 ```
 Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_SelectField.php
 ```php
-           /**
-            * Adicionar campo tipo combobox ou menu select
-            *
-            * $mixOptions = array no formato "key=>value", nome do pacote oracle e da função a ser executada, comando sql ou tabela|condicao
-            * $strKeyColumn = nome da coluna que será utilizada para preencher os valores das opções
-            * $strDisplayColumn = nome da coluna que será utilizada para preencher as opções que serão exibidas para o usuário
-            * $strDataColumns = informações extras do banco de dados que deverão ser adicionadas na tag option do campo select
-            *
-            * <code>
-            * 	// exemplos
-            * 	$frm->addSelectField('tipo','Tipo:',false,'1=Tipo 1,2=Tipo 2');
-            * 	$frm->addSelectField('tipo','Tipo:',false,'tipo');
-            * 	$frm->addSelectField('tipo','Tipo:',false,'select * from tipo order by descricao');
-            * 	$frm->addSelectField('tipo','Tipo:',false,'tipo|descricao like "F%"');
-            *
-            *  //Exemplo espcial - Campo obrigatorio e sem senhum elemento pre selecionado.
-            *  $frm->addSelectField('tipo','Tipo',true,$tiposDocumentos,null,null,null,null,null,null,' ','');
-            * </code>
-            *
-            * @param string  $strName        - 1: ID do campo
-            * @param string  $strLabel       - 2: Label do campo
-            * @param boolean $boolRequired   - 3: Obrigatorio
-            * @param mixed   $mixOptions     - 4: array no formato "key=>value", nome do pacote oracle e da função a ser executada, comando sql ou tabela|condicao
-            * @param boolean $boolNewLine    - 5: Default TRUE = cria nova linha , FALSE = fica depois do campo anterior
-            * @param boolean $boolLabelAbove - 6: Label acima
-            * @param mixed   $mixValue       - 7:
-            * @param boolean $boolMultiSelect- 8: True = MultiSelect , False = SingleSelect
-            * @param integer $intSize        - 9:
-            * @param integer $intWidth       -10:
-            * @param string  $strFirstOptionText - 11: First Key in Display
-            * @param string  $strFirstOptionValue- 12: Frist Valeu in Display, use value NULL for required
-            * @param string  $strKeyField
-            * @param string  $strDisplayField
-            * @return TSelect
-            */
+/**
+* Adicionar campo tipo combobox ou menu select
+*
+* $mixOptions = array no formato "key=>value", nome do pacote oracle e da função a ser executada, comando sql ou tabela|condicao
+* $strKeyColumn = nome da coluna que será utilizada para preencher os valores das opções
+* $strDisplayColumn = nome da coluna que será utilizada para preencher as opções que serão exibidas para o usuário
+* $strDataColumns = informações extras do banco de dados que deverão ser adicionadas na tag option do campo select
+*
+* <code>
+* 	// exemplos
+* 	$frm->addSelectField('tipo','Tipo:',false,'1=Tipo 1,2=Tipo 2');
+* 	$frm->addSelectField('tipo','Tipo:',false,'tipo');
+* 	$frm->addSelectField('tipo','Tipo:',false,'select * from tipo order by descricao');
+* 	$frm->addSelectField('tipo','Tipo:',false,'tipo|descricao like "F%"');
+*
+*  //Exemplo espcial - Campo obrigatorio e sem senhum elemento pre selecionado.
+*  $frm->addSelectField('tipo','Tipo',true,$tiposDocumentos,null,null,null,null,null,null,' ','');
+* </code>
+*
+* @param string  $strName        - 1: ID do campo
+* @param string  $strLabel       - 2: Label do campo
+* @param boolean $boolRequired   - 3: Obrigatorio
+* @param mixed   $mixOptions     - 4: array no formato "key=>value", nome do pacote oracle e da função a ser executada, comando sql ou tabela|condicao
+* @param boolean $boolNewLine    - 5: Default TRUE = cria nova linha , FALSE = fica depois do campo anterior
+* @param boolean $boolLabelAbove - 6: Label acima
+* @param mixed   $mixValue       - 7:
+* @param boolean $boolMultiSelect- 8: True = MultiSelect , False = SingleSelect
+* @param integer $intSize        - 9:
+* @param integer $intWidth       -10:
+* @param string  $strFirstOptionText - 11: First Key in Display
+* @param string  $strFirstOptionValue- 12: Frist Valeu in Display, use value NULL for required
+* @param string  $strKeyField
+* @param string  $strDisplayField
+* @return TSelect
+*/
 ```
 
 ## Outros campos
