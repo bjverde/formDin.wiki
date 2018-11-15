@@ -56,6 +56,8 @@ As funções / métodos abaixo são exemplos que não estão listas nos componen
 A escolha de um bom [[Editor de código ou IDE de desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] poderá facilitar muito para descobrir as outras funções / métodos de cada componente. O Autocomplete do [[Eclipse PDT ou Visual Studio Code  | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] irá listar tudo que pode ser feito.
 
 ## Campo Oculto 
+O Campo oculto é muito utilizado para armazenar valores que não serão listados para o utilizador do formulário ou sistema.
+
 ```php
 $frm->addHiddenField($primaryKey);
 ```
