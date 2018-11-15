@@ -116,4 +116,4 @@ Abaixo copia da documentação do construtor da classe `TGrid`
 
 
 # Próxima etapa ?
-[[11 - O Formulário | O-Formulário]]
+[[11 - Componentes Básicos | Componentes-Básicos]]
