@@ -42,6 +42,33 @@ $frm->show();
 ?>
 ````
 
+O trecho abaixo retorna os dados que serão mostrados no grid.
+````php
+$dados = Tb_pedidoDAO::selectAll();
+````
+
+Logo depois é criado o grid.
+````php
+$PK = 'ID_PEDIDO';
+$gride = new TGrid('gdTeste' // id do gride
+                  ,'Lista de Pedidos' // titulo do gride
+                  , $dados   // array de dados
+                  , null     // altura do gride
+                  , null     // largura do gride
+                  , $PK);    // chave primaria
+````
+
+
+
+
+Para cada coluna que deseja mostrar deve fazer uma relação entre a chave do array e nome que deseja mostrar.
+````php
+$gride->addColumn($PK, 'id Pedido');
+$gride->addColumn('NOME_COMPRADOR','Nome do Comprodor');
+$gride->addColumn('DATA_PEDIDO', 'Data');
+$gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
+````
+
 # Explicando cada parâmetro da classe TGrid
 
 Abaixo copia da documentação do construtor da classe `TGrid`
