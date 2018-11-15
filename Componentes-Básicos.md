@@ -43,13 +43,18 @@ Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 ![Screen Shot Appteste pedido](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela01.png)
 
 # Explicando os campos
-Lembrando esse tutorial não aborda todas as possibilidades de cada componente. Apenas as mais básicas 
+Lembrando esse tutorial não aborda todas as possibilidades de cada componente. Apenas as funções mais básicas. Os componentes são criados utilizando Orientação Objeto logo o construtor de cada componente não mostra todas as funções. 
+
+As funções abaixo são exemplos que não estão listas nos componentes porém estão presentes em quase todos.
+* setEnabled - Habilitado SIM ou NÃO
+* setReadOnly - Apenas Leitura SIM ou NÃO
+
 ## Campo Texto
 Na linha abaixo, tem a criação de um campo do tipo texto simples.
 ```php
 $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
 ```
-
+Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_TextField.php
 ```php
     /**
      * Adicionar campo entrada de dados texto livre
@@ -71,6 +76,11 @@ $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
 
 ## Campo Data
 
+Na linha abaixo, tem a criação de um campo do tipo data.
+```php
+$frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
+```
+Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_DateField.php
 ```php
     /**
      * Adicona um campo data ou mes/ano ou dia/mes de acordo com o parametro strMaxType
@@ -91,7 +101,11 @@ $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
 ```
 
 ## Campo Select
-
+Na linha abaixo, tem a criação de um campo do tipo select.
+```php
+$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento');
+```
+Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_SelectField.php
 ```php
            /**
             * Adicionar campo tipo combobox ou menu select
@@ -129,8 +143,6 @@ $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
             * @return TSelect
             */
 ```
-
-Veja mais exemplos em http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_SelectField.php
 
 ## Outros campos
 Na Aplicação de Exemplo 1 http://localhost/formDin/appexemplo_v1.0/
