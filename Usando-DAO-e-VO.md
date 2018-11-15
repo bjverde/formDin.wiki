@@ -166,5 +166,17 @@ class Tb_pedidoDAO extends TPDOConnection
 }
 ````
 
+# O Array FormDin
+
+O Resultado dos select feitos com 
+````php
+$dados = self::executeSql( $sql, $values);
+````
+
+Irão aparecer em formato de array PHP com o formato
+````php
+$dados = array(
+ID_PEDIDO 
+````
 # Próxima etapa ?
 [[10 - Grid Básico | Grid-Básico]]
