@@ -15,7 +15,8 @@ $frm->setMaximize(true);
 $frm->addHiddenField($primaryKey); // campo oculto
 $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
 $frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
-$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento');
+$listPagamento = array(1=>'Dinheiro',2=>'Cheque',3=>'Cartão');
+$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento',false,$listPagamento);
 
 
 $dados = Tb_pedidoDAO::selectAll();
