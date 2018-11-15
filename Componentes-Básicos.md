@@ -45,6 +45,10 @@ Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 # Explicando os campos
 Lembrando esse tutorial não aborda todas as possibilidades de cada componente. Apenas as mais básicas 
 ## Campo Texto
+Na linha abaixo, tem a criação de um campo do tipo texto simples.
+```php
+$frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
+```
 
 ```php
     /**
@@ -68,6 +72,22 @@ Lembrando esse tutorial não aborda todas as possibilidades de cada componente. 
 ## Campo Data
 
 ```php
+    /**
+     * Adicona um campo data ou mes/ano ou dia/mes de acordo com o parametro strMaxType
+     * Tipo de máscara: DMY, DM, MY
+     *
+     * @param string  $strName      - 1: Id do Campo
+     * @param string  $strLabel     - 2: Label do Campo
+     * @param string  $strValue     - 3: Valor inicial
+     * @param boolean $boolRequired - 4: obrigatório ou não
+     * @param boolean $boolNewLine  - 5: Em nova linha
+     * @param string  $strMinValue
+     * @param string  $strMaxValue
+     * @param string  $strMaskType
+     * @param boolean $boolButtonVisible
+     * @param boolean $boolLabelAbove - 10: Label sobre
+     * @return object TDate
+     */
 ```
 
 ## Campo Select
