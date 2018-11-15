@@ -11,6 +11,87 @@ http://localhost/formDin/appteste/index.php?modulo=pedido
 
 Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na criação do menu. Veja mais detalhes em [[O quarto parâmetro strUrl | Menu-Básico#o-quarto-parâmetro-strurl]]
 
+# Melhorando aplicação
+
+Edite o arquivo pedido.php, substitua o conteúdo pelo que está logo abaixo.
+
+```php
+<?php
+//d($_REQUEST);
+$primaryKey = 'ID_PEDIDO';
+$frm = new TForm('Cadastro de Pedidos');
+$frm->setFlat(true);
+$frm->setMaximize(true);
+
+$frm->addHiddenField($primaryKey); // coluna chave da tabela
+$frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
+$frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
+$listPagamento = array(1=>'Dinheiro',2=>'Cheque',3=>'Cartão');
+$frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento',false,$listPagamento);
+
+
+$frm->addButton('Salvar', null, null, null, null, true, false);
+$frm->addButton('Limpar', null, 'Limpar', null, null, false, false);
+
+$acao = isset($acao) ? $acao : null;
+switch( $acao ) {
+    case 'Salvar':
+        if ($frm->validate() ) {
+            $vo = new RegiaoVO();
+            $frm->setVo($vo);
+            $resultado = RegiaoDAO::insert($vo);
+            if($resultado==1) {
+                $frm->setMessage('Registro gravado com sucesso!!!');
+                $frm->clearFields();
+            }else{
+                $frm->setMessage($resultado);
+            }
+        }
+        break;
+        //--------------------------------------------------------------------------------
+    case 'Limpar':
+        $frm->clearFields();
+        break;
+        //--------------------------------------------------------------------------------
+    case 'gd_excluir':
+        $id = $frm->get($primaryKey);
+        $resultado = RegiaoDAO::delete($id);;
+        if($resultado==1) {
+            $frm->setMessage('Registro excluido com sucesso!!!');
+            $frm->clearFields();
+        }else{
+            $frm->clearFields();
+            $frm->setMessage($resultado);
+        }
+        break;
+}
+
+
+$dados = Tb_pedidoDAO::selectAll();
+$mixUpdateFields = $primaryKey.'|'.$primaryKey
+                 .',NOME_COMPRADOR|NOME_COMPRADOR'
+                 .',DATA_PEDIDO|DATA_PEDIDO'
+                 .',FORMA_PAGAMENTO|FORMA_PAGAMENTO';
+$gride = new TGrid('gdTeste' // id do gride
+                  ,'Lista de Pedidos' // titulo do gride
+                  , $dados   // array de dados
+                  , null     // altura do gride
+                  , null     // largura do gride
+                  , $primaryKey // chave primaria
+                  , $mixUpdateFields // atulização dos campos
+                  );    
+        
+$gride->addColumn($primaryKey, 'id Pedido');
+$gride->addColumn('NOME_COMPRADOR','Nome do Comprador');
+$gride->addColumn('DATA_PEDIDO', 'Data');
+$gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
+
+$frm->addHtmlField('gride', $gride);
+    
+
+$frm->show();
+?>
+```
 
 # Da tela ao banco
 Durante o desenvolvimento e manutenção de sistemas é importante saber qual tela o usuário estava usando. Uma das formas é olhar no canto direito inferior da tela onde a seta está apontando.
