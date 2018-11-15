@@ -14,9 +14,7 @@ $frm->setMaximize(true);
 
 $frm->addHiddenField($primaryKey); // campo oculto
 $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
-
-$frm->addDateField('DATA_PEDIDO', 'Data do Pedido')->setEnabled(false);
-
+$frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
 $frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento');
 
 
