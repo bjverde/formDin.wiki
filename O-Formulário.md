@@ -6,8 +6,10 @@ Todo formulário é criado com a classe TForm que é uma das classes mais import
 
 A forma padrão de chamar um formulário é via menu 
 
-Porém é possível chamar um formulário diretamente via urla como no exemplo abaixo 
-http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/form/exe_tform4_grid-off_form.php
+Porém é possível chamar um formulário diretamente via URL como no exemplo abaixo 
+http://localhost/formDin/appteste/index.php?modulo=pedido
+
+Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na criação do menu. Veja mais detalhes em [[O quarto parâmetro strUrl | Menu-Básico#o-quarto-parâmetro-strurl]]
 
 # Próxima etapa ?
 [[12 - Componentes Básicos | Componentes-Básicos]]
