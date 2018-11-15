@@ -62,14 +62,14 @@ O Campo oculto é muito utilizado para armazenar valores que não serão listado
 $frm->addHiddenField($primaryKey);
 ```
 ```php
-           /**
-            * Adiciona um campo oculto ao layout
-            *
-            * @param string $strName       - 1: Id do Campo
-            * @param string $strValue      - 2: Valor inicial
-            * @param boolean $boolRequired - 3: True = Obrigatorio; False (Defalt) = Não Obrigatorio  
-            * @return THidden
-            */
+/**
+* Adiciona um campo oculto ao layout
+*
+* @param string $strName       - 1: Id do Campo
+* @param string $strValue      - 2: Valor inicial
+* @param boolean $boolRequired - 3: True = Obrigatorio; False (Defalt) = Não Obrigatorio  
+* @return THidden
+*/
 ```
 ## Campo Texto
 Na linha abaixo, tem a criação de um campo do tipo texto simples.
