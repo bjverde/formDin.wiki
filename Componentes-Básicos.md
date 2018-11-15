@@ -34,11 +34,9 @@ $gride->addColumn('DATA_PEDIDO', 'Data');
 $gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
 
 $frm->addHtmlField('gride', $gride);
-    
-
 $frm->show();
 ?>
-```php
+```
 
 Chame no navegador http://localhost/formDin/appteste/ , menu > Telas > Pedido
 
