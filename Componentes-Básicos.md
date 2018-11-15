@@ -55,6 +55,20 @@ As funções / métodos abaixo são exemplos que não estão listas nos componen
 
 A escolha de um bom [[Editor de código ou IDE de desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] poderá facilitar muito para descobrir as outras funções / métodos de cada componente. O Autocomplete do [[Eclipse PDT ou Visual Studio Code  | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Editor_de_cdigo]] irá listar tudo que pode ser feito.
 
+## Campo Oculto 
+```php
+$frm->addHiddenField($primaryKey);
+```
+```php
+           /**
+            * Adiciona um campo oculto ao layout
+            *
+            * @param string $strName       - 1: Id do Campo
+            * @param string $strValue      - 2: Valor inicial
+            * @param boolean $boolRequired - 3: True = Obrigatorio; False (Defalt) = Não Obrigatorio  
+            * @return THidden
+            */
+```
 ## Campo Texto
 Na linha abaixo, tem a criação de um campo do tipo texto simples.
 ```php
