@@ -175,8 +175,41 @@ $dados = self::executeSql( $sql, $values);
 
 Irão aparecer em formato de array PHP com o formato
 ````php
-$dados = array(
-ID_PEDIDO 
+$dados = Array
+(
+    [ID_PEDIDO] => Array
+        (
+            [0] => 1
+            [1] => 2
+            [2] => 3
+            [3] => 4
+        )
+
+    [DATA_PEDIDO] => Array
+        (
+            [0] => 14/09/2014
+            [1] => 10/09/2014
+            [2] => 17/09/2014
+            [3] => 11/09/2014
+        )
+
+    [NOME_COMPRADOR] => Array
+        (
+            [0] => FX
+            [1] => JT
+            [2] => Joceli
+            [3] => Eliana
+        )
+
+    [FORMA_PAGAMENTO] => Array
+        (
+            [0] => 1
+            [1] => 3
+            [2] => 1
+            [3] => 1
+        )
+
+)
 ````
 # Próxima etapa ?
 [[10 - Grid Básico | Grid-Básico]]
