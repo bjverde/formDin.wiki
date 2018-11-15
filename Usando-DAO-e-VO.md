@@ -173,7 +173,7 @@ O Resultado dos select feitos com
 $dados = self::executeSql( $sql, $values);
 ````
 
-Irão aparecer em formato de array PHP com o formato
+Irão aparecer com o array no formato
 ````php
 $dados = Array
 (
