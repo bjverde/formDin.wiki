@@ -7,33 +7,37 @@ A inclusão de um campo é bem simples basta chamar o método do tipo de campo d
 Edite o arquivo `pedido.php` o conteúdo deverá ficar o código abaixo
 ```php
 <?php
+$primaryKey = 'ID_PEDIDO';
 $frm = new TForm('Cadastro de Pedidos');
 $frm->setFlat(true);
 $frm->setMaximize(true);
 
+$frm->addHiddenField($primaryKey); // campo oculto
 $frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
 
-$frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
+$frm->addDateField('DATA_PEDIDO', 'Data do Pedido')->setEnabled(false);
 
 $frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento');
 
 
 $dados = Tb_pedidoDAO::selectAll();
 
-$PK = 'ID_PEDIDO';
+
 $gride = new TGrid('gdTeste' // id do gride
                   ,'Lista de Pedidos' // titulo do gride
                   , $dados   // array de dados
                   , null     // altura do gride
                   , null     // largura do gride
-                  , $PK);    // chave primaria
+                  , $primaryKey);    // chave primaria
         
-$gride->addColumn($PK, 'id Pedido');
+$gride->addColumn($primaryKey, 'id Pedido');
 $gride->addColumn('NOME_COMPRADOR','Nome do Comprador');
 $gride->addColumn('DATA_PEDIDO', 'Data');
 $gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
 
 $frm->addHtmlField('gride', $gride);
+    
+
 $frm->show();
 ?>
 ```
