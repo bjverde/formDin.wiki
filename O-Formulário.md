@@ -11,5 +11,10 @@ http://localhost/formDin/appteste/index.php?modulo=pedido
 
 Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na criação do menu. Veja mais detalhes em [[O quarto parâmetro strUrl | Menu-Básico#o-quarto-parâmetro-strurl]]
 
+
+# Da tela ao banco
+Durante o desenvolvimento e manutenção de sistemas é importante saber qual tela o usuário chamou uma das formas é olhar no canto direito inferior da tela. 
+![Screen Shot Appteste pedido](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela01_indicacao_modulo.png)
+
 # Próxima etapa ?
 [[12 - Componentes Básicos | Componentes-Básicos]]
