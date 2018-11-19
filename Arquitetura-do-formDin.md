@@ -15,15 +15,6 @@ A estrutura da aplicação utilizada pelo FormDin é composta por três classes 
 
 ![Fluxo](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo.png)
 
-# Composer - O Gerenciamento de dependências
-Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
-
-Informações sobre o composer
-* https://getcomposer.org/
-* https://tableless.com.br/composer-para-iniciantes/
-* http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
-* http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
-
 # Estrutura de pastas por tamanho
 A lista abaixo foi feita com base nos dados do formDin 4.2.6-alpha. A lista mostra apenas algumas pasta
 
@@ -45,7 +36,16 @@ A lista abaixo mostra as principais classes do formDin por tamanho.
 * base/classes/webform/TLayout.class.php 39,3 KB
 * base/classes/webform/TElement.class.php 36,4 KB
 
-# Composer - comandos básicos
+# Composer - O Gerenciamento de dependências
+Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
+
+Informações sobre o composer
+* https://getcomposer.org/
+* https://tableless.com.br/composer-para-iniciantes/
+* http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
+* http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
+
+## Composer - comandos básicos
 
 install
 ` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
