@@ -45,6 +45,11 @@ if (!function_exists('hw_autoload')) {
     spl_autoload_register('hw_autoload');
 }
 ```
+No index foi incluindo o autoload para classes de negócios que ficam na pasta classes. O uso do autoloado evita escrever varias linhas de includente ou require. 
+
+### Mais informações sobre o autoload
+* https://medium.com/weyes/fazendo-autoload-de-classes-no-php-c802623adeaf
+* http://br.phptherightway.com/#gerenciamento_de_dependencia
 
 
 ## editar arquivo pedido.php
