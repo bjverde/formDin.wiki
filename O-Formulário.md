@@ -12,9 +12,43 @@ http://localhost/formDin/appteste/index.php?modulo=pedido
 Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na criação do menu. Veja mais detalhes em [[O quarto parâmetro strUrl | Menu-Básico#o-quarto-parâmetro-strurl]]
 
 # Melhorando aplicação
+## alterar index.php
+Edite o arquivo index.php, altere para o conteúdo abaixo 
+```php
+<?php
+include ('../base/classes/webform/TApplication.class.php');
+include ('classes/autoload_hw.php');
 
+$app = new TApplication();
+$app->setTitle('Hello');
+$app->setSigla('hw');
+$app->setVersionSystem('0.0.0');
+$app->setLoginInfo('Bem-vindo');
+$app->setMainMenuFile('includes/menu.php');
+$app->run();
+?>
+```
+## incluir autoload_hw.php
+1. crie o diretório classes
+1. crie o arquivo autoload_hw.php e coloque o arquivo abaixo 
+```php
+<?php
+if (!function_exists('hw_autoload')) {
+    function sysgen_autoload($class_name)
+    {
+    	if ($class_name =='TDAO') {
+    		return false;
+    	}else{
+    		require_once $class_name . '.class.php';
+    	}
+    }
+    spl_autoload_register('hw_autoload');
+}
+```
+
+
+## editar arquivo pedido.php
 Edite o arquivo pedido.php, substitua o conteúdo pelo que está logo abaixo.
-
 ```php
 <?php
 //d($_REQUEST);
