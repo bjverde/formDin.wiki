@@ -28,6 +28,8 @@ $app->setMainMenuFile('includes/menu.php');
 $app->run();
 ?>
 ```
+
+
 ## incluir autoload_hw.php
 1. crie o diretório classes
 1. crie o arquivo autoload_hw.php e coloque o arquivo abaixo 
@@ -50,6 +52,39 @@ No index foi incluindo o autoload para classes de negócios que ficam na pasta c
 ### Mais informações sobre o autoload
 * https://medium.com/weyes/fazendo-autoload-de-classes-no-php-c802623adeaf
 * http://br.phptherightway.com/#gerenciamento_de_dependencia
+
+## incluir pedido.class.php
+1. crie o arquivo pedido.class.php na pasta classes e coloque o conteúdo abaixo 
+```php
+<?php
+class Pedido {
+    //--------------------------------------------------------------------------------
+    public static function selectAll( $orderBy = null, $where = null ){
+        $result = Tb_pedidoDAO::selectAll( $orderBy, $where );
+        return $result;
+    }
+    //--------------------------------------------------------------------------------
+    public static function selectById( $id ){
+        $result = Tb_pedidoDAO::selectById( $id );
+        return $result;
+    }
+    //--------------------------------------------------------------------------------
+    public static function save( Tb_pedidoVO $objVo ){
+        $result = null;
+        if( $objVo->getId_pedido() ) {
+            $result = Tb_pedidoDAO::update( $objVo );
+        } else {
+            $result = Tb_pedidoDAO::insert( $objVo );
+        }
+        return $result;
+    }
+    //--------------------------------------------------------------------------------
+    public static function delete( $id ){
+        $result = Tb_pedidoDAO::delete( $id );
+        return $result;
+    }   
+}
+```
 
 
 ## editar arquivo pedido.php
