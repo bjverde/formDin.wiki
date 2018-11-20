@@ -179,10 +179,15 @@ $frm->addHtmlField('gride', $gride);
 $frm->show();
 ?>
 ```
+# Entendendo
+Na imagem é possível ver o fluxo dos dados da tela, passando pela classes de regras de negocio até chegar no banco de dados e voltar para a tela.
+![Fluxo formDin](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo_v2.png)
+
 
 # Da tela ao banco
 Durante o desenvolvimento e manutenção de sistemas é importante saber qual tela o usuário estava usando. Uma das formas é olhar no canto direito inferior da tela onde a seta está apontando.
 ![Screen Shot Appteste pedido](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela01_indicacao_modulo.png)
+
 
 Uma vez com o código aberto deve ser observado no switch de ações qual método é chamado.
 
