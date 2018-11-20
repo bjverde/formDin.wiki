@@ -99,16 +99,11 @@ Reparei que os scripts SQL usam o modelo PDO, a passagem de parâmetros pode ser
 class Tb_pedidoDAO extends TPDOConnection
 {
     
-    public static function insert(Tb_pedidoVO $objVo)
-    {
-
-        if ($objVo->getId_pedido() != 'Novo') {
-            return self::update($objVo);
-        }
+    public static function insert(Tb_pedidoVO $objVo) {
         $values = array( $objVo->getData_pedido()
-                        , $objVo->getNome_comprador()
-                        , $objVo->getForma_pagamento()
-                        );
+            , $objVo->getNome_comprador()
+            , $objVo->getForma_pagamento()
+        );
         $sql = 'insert into tb_pedido(
 								 data_pedido
 								,nome_comprador
@@ -147,15 +142,15 @@ class Tb_pedidoDAO extends TPDOConnection
 					from tb_pedido'.
 					( ($where)? ' where '.$where:'').
 					( ($orderBy) ? ' order by '.$orderBy:'');
-        return self::executeSql($sql);
+					return self::executeSql($sql);
     }
     //--------------------------------------------------------------------------------
     public static function update(Tb_pedidoVO $objVo)
     {
         $values = array( $objVo->getData_pedido()
-                        ,$objVo->getnome_comprador()
-                        ,$objVo->getForma_pagamento()
-                        ,$objVo->getId_pedido() );
+            ,$objVo->getnome_comprador()
+            ,$objVo->getForma_pagamento()
+            ,$objVo->getId_pedido() );
         $sql = 'update tb_pedido set
 						 data_pedido = ?
 						,nome_comprador = ?
@@ -164,6 +159,7 @@ class Tb_pedidoDAO extends TPDOConnection
         return self::executeSql( $sql, $values);
     }
 }
+
 ````
 
 # O Array FormDin
