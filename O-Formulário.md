@@ -16,8 +16,8 @@ Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na cri
 Edite o arquivo index.php, altere para o conteúdo abaixo 
 ```php
 <?php
-include ('../base/classes/webform/TApplication.class.php');
-include ('classes/autoload_hw.php');
+require_once('../base/classes/webform/TApplication.class.php');
+require_once('classes/autoload_hw.php');
 
 $app = new TApplication();
 $app->setTitle('Hello');
@@ -35,14 +35,9 @@ $app->run();
 1. crie o arquivo autoload_hw.php e coloque o arquivo abaixo 
 ```php
 <?php
-if (!function_exists('hw_autoload')) {
-    function sysgen_autoload($class_name)
-    {
-    	if ($class_name =='TDAO') {
-    		return false;
-    	}else{
-    		require_once $class_name . '.class.php';
-    	}
+if ( !function_exists( 'hw_autoload') ) {
+    function hw_autoload( $class_name )	{
+        require_once $class_name . '.class.php';
     }
     spl_autoload_register('hw_autoload');
 }
