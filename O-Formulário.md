@@ -86,6 +86,7 @@ class Pedido {
 Edite o arquivo pedido.php, substitua o conteúdo pelo que está logo abaixo.
 ```php
 <?php
+
 //d($_REQUEST);
 $primaryKey = 'ID_PEDIDO';
 $frm = new TForm('Cadastro de Pedidos');
@@ -93,7 +94,7 @@ $frm->setFlat(true);
 $frm->setMaximize(true);
 
 $frm->addHiddenField($primaryKey); // coluna chave da tabela
-$frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 10);
+$frm->addTextField('NOME_COMPRADOR', 'Nome do Comprador', 50, false, 50);
 $frm->addDateField('DATA_PEDIDO', 'Data do Pedido');
 $listPagamento = array(1=>'Dinheiro',2=>'Cheque',3=>'Cartão');
 $frm->addSelectField('FORMA_PAGAMENTO', 'Pagamento',false,$listPagamento);
@@ -105,16 +106,25 @@ $frm->addButton('Limpar', null, 'Limpar', null, null, false, false);
 $acao = isset($acao) ? $acao : null;
 switch( $acao ) {
     case 'Salvar':
-        if ($frm->validate() ) {
-            $vo = new RegiaoVO();
-            $frm->setVo($vo);
-            $resultado = RegiaoDAO::insert($vo);
-            if($resultado==1) {
-                $frm->setMessage('Registro gravado com sucesso!!!');
-                $frm->clearFields();
-            }else{
-                $frm->setMessage($resultado);
+        try{
+            if ( $frm->validate() ) {
+                $vo = new Tb_pedidoVO();
+                $frm->setVo( $vo );
+                $resultado = Tb_pedido::save( $vo );
+                if($resultado==1) {
+                    $frm->setMessage('Registro gravado com sucesso!!!');
+                    $frm->clearFields();
+                }else{
+                    $frm->setMessage($resultado);
+                }
             }
+        }
+        catch (DomainException $e) {
+            $frm->setMessage( $e->getMessage() );
+        }
+        catch (Exception $e) {
+            MessageHelper::logRecord($e);
+            $frm->setMessage( $e->getMessage() );
         }
         break;
         //--------------------------------------------------------------------------------
@@ -123,25 +133,33 @@ switch( $acao ) {
         break;
         //--------------------------------------------------------------------------------
     case 'gd_excluir':
-        $id = $frm->get($primaryKey);
-        $resultado = RegiaoDAO::delete($id);;
-        if($resultado==1) {
-            $frm->setMessage('Registro excluido com sucesso!!!');
-            $frm->clearFields();
-        }else{
-            $frm->clearFields();
-            $frm->setMessage($resultado);
+        try{
+            $id = $frm->get( $primaryKey ) ;
+            $resultado = Tb_pedido::delete( $id );;
+            if($resultado==1) {
+                $frm->setMessage('Registro excluido com sucesso!!!');
+                $frm->clearFields();
+            }else{
+                $frm->clearFields();
+                $frm->setMessage($resultado);
+            }
+        }
+        catch (DomainException $e) {
+            $frm->setMessage( $e->getMessage() );
+        }
+        catch (Exception $e) {
+            MessageHelper::logRecord($e);
+            $frm->setMessage( $e->getMessage() );
         }
         break;
 }
 
-
-$dados = Tb_pedidoDAO::selectAll();
+$dados = Tb_pedido::selectAll( $primaryKey, null );
 $mixUpdateFields = $primaryKey.'|'.$primaryKey
                  .',NOME_COMPRADOR|NOME_COMPRADOR'
                  .',DATA_PEDIDO|DATA_PEDIDO'
                  .',FORMA_PAGAMENTO|FORMA_PAGAMENTO';
-$gride = new TGrid('gdTeste' // id do gride
+$gride = new TGrid('gd' // id do gride
                   ,'Lista de Pedidos' // titulo do gride
                   , $dados   // array de dados
                   , null     // altura do gride
