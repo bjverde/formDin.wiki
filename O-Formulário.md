@@ -48,11 +48,13 @@ No index foi incluindo o autoload para classes de negócios que ficam na pasta c
 * https://medium.com/weyes/fazendo-autoload-de-classes-no-php-c802623adeaf
 * http://br.phptherightway.com/#gerenciamento_de_dependencia
 
-## incluir pedido.class.php
-1. crie o arquivo pedido.class.php na pasta classes e coloque o conteúdo abaixo 
+## incluir Tb_pedido.class.php
+1. crie o arquivo Tb_pedido.class.php na pasta classes e coloque o conteúdo abaixo 
 ```php
 <?php
-class Pedido {
+class Tb_pedido {    
+    public function __construct(){
+    }
     //--------------------------------------------------------------------------------
     public static function selectAll( $orderBy = null, $where = null ){
         $result = Tb_pedidoDAO::selectAll( $orderBy, $where );
@@ -77,7 +79,7 @@ class Pedido {
     public static function delete( $id ){
         $result = Tb_pedidoDAO::delete( $id );
         return $result;
-    }   
+    }    
 }
 ```
 
