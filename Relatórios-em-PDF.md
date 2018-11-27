@@ -6,6 +6,12 @@ Relatórios em PDF no formDin são gerados utilizando a classe TPDF que é um ex
 Na aplicação de exemplo v1.0 existem 5 exemplos de relatórios PDF funcionando.
 1. [Formulário chamando um PDF](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf01.php)
 1. [Formulário com grid simples](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf02.php)
-1. [Formulário com grid simples](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf03.php)
-1. [Formulário com PDF embutido](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf04.php)
+1. [Formulário com grid embutido](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf03.php)
+1. [Formulário com PDF simples](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf04.php)
 1. [Formulário com dois grides](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf05.php)
+
+A grande vantagem de usar TPDF é o uso dos métodos abaixo que facilitam a criação de relatórios.
+* setData($arrayFormDin) - inicia um grid em um PDF
+* addColumn - informa quais colunas devem ser usadas semelhante ao grid do formDin
+* cabecalho
+* rodape
