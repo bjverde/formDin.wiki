@@ -13,7 +13,7 @@ Aprendendo formDin em etapas
 1. [[O Formulário | O-Formulário]]
 1. [[Autenticando o usuário | Autenticando o usuário]]
 1. [[Relatórios em PDF | Relatórios-em-PDF]]
-1. [[Componentes Avançados]
+1. [[Componentes Avançados]]
 1. [[Perfis de acesso]]
 1. [[Grid Avançado | Grid-Avançado]]
 1. [[Conectando com mais um Banco de Dados ao mesmo tempo | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo]]
