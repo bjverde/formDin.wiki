@@ -3,7 +3,7 @@ Esse capitulo trata da autenticação do usuário ou verificação da sua identi
 # Autenticando via senha em banco 
 É forma mais comum de autenticar um usuário é via banco de dados. Na aplicação de exemplo v2.5 apresenta um exemplo completamente funcional. 
 
-## criando o banco de dados
+## Criando o banco de dados
 No seu banco de dados crie uma tabela com no mínimo dois campos 
 * usuário:
 * senha: recomendo no mínimo varchar de 200 
@@ -12,7 +12,7 @@ As senhas de cada usuário será criptografada utilizando password_hash
 http://php.net/manual/pt_BR/function.password-hash.php
 https://pt.stackoverflow.com/questions/105689/password-hash-ou-crypt-qual-traz-mais-seguran%C3%A7a
 
-##Alterando o index.php
+## Alterando o index.php
 
 No index.php da raiz da sua aplicação deverá incluir as linhas abaixo.
 
@@ -22,7 +22,7 @@ $login = ArrayHelper::get( $_SESSION[APLICATIVO],'LOGIN');
 $app->setLoginInfo($login);
 ````
 
-##Verificando a senha
+## Verificando a senha
 No arquivo tela login deverá chamar a classe de negócio "Acesso.class.php"
 
 ````php
