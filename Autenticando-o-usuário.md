@@ -9,8 +9,8 @@ No seu banco de dados crie uma tabela com no mínimo dois campos
 * senha: recomendo no mínimo varchar de 200 
 
 As senhas de cada usuário será criptografada utilizando password_hash
-http://php.net/manual/pt_BR/function.password-hash.php
-https://pt.stackoverflow.com/questions/105689/password-hash-ou-crypt-qual-traz-mais-seguran%C3%A7a
+* http://php.net/manual/pt_BR/function.password-hash.php
+* https://pt.stackoverflow.com/questions/105689/password-hash-ou-crypt-qual-traz-mais-seguran%C3%A7a
 
 ## Alterando o index.php
 
@@ -42,3 +42,7 @@ No arquivo tela login deverá chamar a classe de negócio "Acesso.class.php"
 
 **O que é Basic Authentication ?**
 https://pt.stackoverflow.com/questions/254503/o-que-%C3%A9-basic-auth
+
+
+# Próxima etapa ?
+[[14 - Relatórios em PDF | Relatórios em PDF]]
