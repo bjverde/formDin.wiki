@@ -36,6 +36,25 @@ A lista abaixo mostra as principais classes do formDin por tamanho.
 * base/classes/webform/TLayout.class.php 39,3 KB
 * base/classes/webform/TElement.class.php 36,4 KB
 
+# Classes Visuais
+
+As classes abaixo são responsáveis por gerar os elementos visuais
+
+* base/classes/webform/TApplication.class.php
+* base/classes/webform/TElement.class.php
+* base/classes/webform/TForm.class.php
+* base/classes/webform/TGrid.class.php
+* base/classes/webform/TLayout.class.php
+
+Todas as classes visuais derivam de **TElement** então qualquer elemento visual pode ter os métodos como:
+* setAttribute
+* getAttribute
+* setClass - para setar a classes csss
+* getClass
+* setCss - para setar um propriedade css
+
+
+
 # Composer - O Gerenciamento de dependências
 Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
 
