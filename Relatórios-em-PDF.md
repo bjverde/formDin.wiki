@@ -15,3 +15,6 @@ A grande vantagem de usar TPDF é o uso dos métodos abaixo que facilitam a cria
 * addColumn - informa quais colunas devem ser usadas semelhante ao grid do formDin
 * cabecalho
 * rodape
+
+# Próxima etapa ?
+[[12 - Componentes Avançado | Componentes Avançado]]
