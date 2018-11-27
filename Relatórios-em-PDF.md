@@ -1,1 +1,11 @@
-Relatórios em PDF no formDin são gerados utilizando a classe TPDF que é um extensão da famosa classe [FPDF](http://www.fpdf.org/) com alguns elementos para facilitar a criação de relatórios.  
+Relatórios em PDF no formDin são gerados utilizando a classe TPDF que é um extensão da famosa classe [FPDF na versão 1.81](http://www.fpdf.org/) com alguns elementos para facilitar a criação de relatórios. 
+
+**O FPDF 1.81 e não funciona corretamente com UTF-8. Os arquivos que geram o PDF podem ser UTF-8 porém deverá converta todas as string com utf8_decode ou similar.**
+
+
+Na aplicação de exemplo v1.0 existem 5 exemplos de relatórios PDF funcionando.
+1. [Formulário chamando um PDF](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf01.php)
+1. [Formulário com grid simples](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf02.php)
+1. [Formulário com grid simples](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf03.php)
+1. [Formulário com PDF embutido](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf04.php)
+1. [Formulário com dois grides](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/pdf/exe_pdf05.php)
