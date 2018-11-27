@@ -1,1 +1,1 @@
-Relatórios em PDF
+Relatórios em PDF no formDin são gerados utilizando a classe TPDF que é um extensão da famosa classe [FPDF](http://www.fpdf.org/) com alguns elementos para facilitar a criação de relatórios.  
