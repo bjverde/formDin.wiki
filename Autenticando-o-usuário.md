@@ -22,6 +22,8 @@ $login = ArrayHelper::get( $_SESSION[APLICATIVO],'LOGIN');
 $app->setLoginInfo($login);
 ````
 
+Depois de informado o `setLoginFile` o formDin sabe que só pode carregar um modulo se tiver um usuários logado. Mesmo o [[carregamento via parâmetro GET | O-Formulário#chamando-um-formulário]] só funciona se tiver um usuário logado. 
+
 ## Verificando a senha
 No arquivo tela login deverá chamar a classe de negócio "Acesso.class.php"
 
