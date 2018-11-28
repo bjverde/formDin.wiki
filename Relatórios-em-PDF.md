@@ -16,5 +16,13 @@ A grande vantagem de usar TPDF é o uso dos métodos abaixo que facilitam a cria
 * cabecalho
 * rodape
 
+# O que pode ser feito ?
+Tudo que pode ser feito com [FPDF na versão 1.81](http://www.fpdf.org/) pode ser feito com TPDF 
+
+* Documentação do FPDF em PT-BR http://www.fpdf.org/en/dl.php?id=139
+* Documentação do FPDF http://www.fpdf.org/en/doc/index.php
+* Tutoriais do FPDF http://www.fpdf.org/en/tutorial/index.php
+* Diversos Scripts prontos http://www.fpdf.org/en/script/index.php
+
 # Próxima etapa ?
 [[15 - Componentes Avançados | Componentes Avançados]]
