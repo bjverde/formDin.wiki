@@ -12,14 +12,16 @@ No exemplo abaixo é apresentado um autocomplete filtrado
 * Exemplo : http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_autocomplete2.php
 * Código : https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/view/fields/exe_autocomplete2.php
 
-#Online Search
+# Online Search
 O Online Search é semelhante ao autocomplete porém permite que o usuário faça a busca por diversos campos.
 * Exemplo : http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_onlinesearch1.php
 * Código : https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/view/fields/exe_onlinesearch1.php
 
 # Autocomplete composto com Online Search
-http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_autocomplete3.php
-https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/view/fields/exe_autocomplete3.php
+O exemplo abaixo reúne as duas funcionalidades em um só campo
+
+* Exemplo : http://localhost/formDin/appexemplo_v1.0/index.php?modulo=view/fields/exe_autocomplete3.php
+* Código : https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/view/fields/exe_autocomplete3.php
 
 # Próxima etapa ?
 [[16 - Perfis de acesso | Perfis de acesso]]
