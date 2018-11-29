@@ -174,6 +174,12 @@ class Tb_pedidoDAO extends TPDOConnection
 
 O Resultado dos select feitos com 
 ````php
+$sql = 'select
+              id_pedido
+	      ,data_pedido
+	      ,nome_comprador
+	      ,forma_pagamento
+from tb_pedido';
 $dados = self::executeSql( $sql, $values);
 ````
 
