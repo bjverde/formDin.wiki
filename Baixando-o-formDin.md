@@ -30,7 +30,7 @@ Para obter uma versão fechada
 * appexemplo_v1.0 - Exemplos simples de quase todos os recurso possíveis.
 * appexemplo_v2.0 - Exemplo de uma sistema conectando no mysql com telas totalmente funcionais.
 * appexemplo_v2.5 - Mesmo sistema que a versão 2.0 só que com o todo controle de acesso e segurança.
-* base - é o local onde toda a mágica acontece. Aqui tem o FormDin propriamente dito. *É CORE do formDin*
+* base - é o local onde toda a mágica acontece. Aqui tem o FormDin propriamente dito. ***É CORE do formDin***
 * documents - Documentos e informações complementares
 * modelo_banco_exemplos - todos os scripts do MySQL para funcionar os exemplos 2.0 e 2.5
 * phpunit-code-coverage - html com a cobertura dos testes unitários do PHPUnit
