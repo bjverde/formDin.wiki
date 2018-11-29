@@ -189,6 +189,35 @@ public static function getAcessoUserMenuByLogin() {
 
 Lembrando que no [[momento de autenticar o usuário | Autenticando o usuário]] gravamos o LOGIN na sessão.
 
+## O Acesso_menuDAO.class.php
+Vamos incluir o método no arquivo  [Acesso_menuDAO.class.php](https://github.com/bjverde/formDin/blob/master/appexemplo_v2.5/dao/Acesso_menuDAO.class.php). Reparei que usaremos a view acesso_user_menu ela já facilitou a relação entre o login do usuário e os menus que ele pode acessar
+
+````php
+	public static function selectMenuByLogin( $login_user )
+	{
+	    $values = array($login_user);
+	    $sql = 'select
+				 m.idmenu
+				,m.idmenu_pai
+				,m.nom_menu
+				,m.url
+				,m.tooltip
+				,m.img_menu
+				,m.imgdisabled
+				,m.dissabled
+				,m.hotkey
+				,m.boolseparator
+				,m.jsonparams
+				,m.sit_ativo
+				,m.dat_inclusao
+				,m.dat_update
+				from acesso_menu as m
+					,acesso_user_menu as um
+				where um.idmenu = m.idmenu
+				AND um.login_user = ?';
+	    return self::executeSql($sql, $values);
+	} 
+````
 # Mais sobre o modelo
 
 Nesse modelo de acesso por perfil, se um usuário tiver mais de um perfil os menus serão iguais a união do perfis.
