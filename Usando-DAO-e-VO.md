@@ -22,6 +22,14 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 * Todos os arquivos de VO devem terminar com `VO.class.php`
 * Os arquivo VO geralmente tem apenas atributos e métodos get e set
 
+## Dicas para modelar o banco de dados.
+
+* NÃO use chaves primarias composta !!
+* Em tabelas de apoio e referenciadas procure criar os campos da tabela na ordem ID, DESCRICAO. Isso irá facilitar no momento de usar o SysGen
+
+[7 motivos para não usar chaves compostas](http://www.dalloglio.net/140?7-motivos-para-nao-usar-chaves-compostas)
+
+[Qual a diferença entrePrimary Key e Unique Key](https://www.devmedia.com.br/forum/qual-a-diferenca-entreprimary-key-e-unique-key/513038)
 
 
 # Incrementando a Primeira Aplicação
