@@ -3,7 +3,7 @@ Para o perfil de acesso funcionar os pré-requisitos são
 1. [[usuário autenticado | Autenticando o usuário]]
 1. gravar os perfis e menus no banco de dados.
 
-Por padrão o FormDin tem apenas o perfil de acesso por tela, não tendo por componente de tela.
+O Controle padrão por menu e perfil tem apenas o acesso por tela e não tendo por componente de tela. Logo se um usuário acessa a tela poderá fazer tudo na tela.
 
 # Criando a estrutura de banco
 
