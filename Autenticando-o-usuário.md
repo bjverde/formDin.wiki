@@ -40,13 +40,19 @@ No arquivo tela login deverá chamar a classe de negócio "Acesso.class.php"
         return $msg;
     }
 ````
+
+
 # Autenticando via LDAP / Basic Authentication
+
+Autenticação via LDAP é um tipo de Basic Authentication que acontece em duas etapas.
+1. Configurar o Apache para receber a senha via LDAP ou Arquivo (simulando LDAP)
+2. No PHP pegar o usuário informado via `$_SERVER['PHP_AUTH_USER']` mais informações no [site do PHP](http://php.net/manual/pt_BR/features.http-auth.php)
 
 **O que é Basic Authentication ?**
 * https://pt.stackoverflow.com/questions/254503/o-que-%C3%A9-basic-auth
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication
 
-## Ambiente Windows
+## LDAP no Windows
 
 Usando o WAMP. Para configurar a autenticação deve ser realizado os seguintes passos:
 
@@ -57,12 +63,12 @@ LoadModule authnz_ldap_module modules/mod_authnz_ldap.so
 LoadModule ldap_module modules/mod_ldap.so
 ```
 
-## Debian
+## LDAP no Debian
 
 1) `sudo a2enmod ldap authnz_ldap`
 2) 
 
-## Arquivo `.htaccess`
+## Arquivo `.htaccess` para LDAP
 
 Criar um arquivo com o nome `.htaccess` dentro da pasta da sua aplicação, com o seguinte conteúdo:
 <pre>  
@@ -101,11 +107,19 @@ Para configurar a autenticação basta seguir os seguintes passos:
 * o <caminho_aplicacao_servidor> não deve conter espaços em branco. 
 * Exemplo de caminho valido no Windows com Wamp 3.1.0 "D:/wamp/www/autenticacao_arquivo/.htpasswd" 
 
-Fontes:
+## Referencias sobre Authenticatiion
 
 * [Authentication and Authorization](https://httpd.apache.org/docs/2.4/howto/auth.html)
 * [Tutorial do Apache: arquivos .htaccess](https://httpd.apache.org/docs/2.4/howto/htaccess.html) 
 * [Password Formats](https://httpd.apache.org/docs/2.4/misc/password_encryptions.html) 
+
+## PHP Exemplo `$_SERVER['PHP_AUTH_USER']`
+
+No formDin você pode pegar as informações do usuário logado usando
+````php
+$user = ServerHelper::get('PHP_AUTH_USER')
+```
+
 
 # Próxima etapa ?
 [[14 - Relatórios em PDF | Relatórios em PDF]]
