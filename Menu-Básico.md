@@ -85,10 +85,10 @@ $menu->add('11', '1', 'Campo Texto', null, 'Declaração de texto');
 
 # O quarto parâmetro strUrl
 
-Por padrão o formDin irá buscar o arquivo da tela dentro da pasta módulos, isso ser for informado apenas o nome do arquivo PHP. Se for informado o caminho completo iniciado na raiz da aplicação. 
+Por padrão o formDin irá buscar o arquivo da tela dentro da pasta módulos, isso se for informado apenas o nome do arquivo PHP. Porém pode ser informado o caminho completo iniciado na raiz da aplicação. 
 
 ## Exemplo 01
-Ainda usando a Aplicação de Exemplo 1, no menu `Mensagens e Ajuda` no item Hints / Tooltips. O código informa apenas o nome do modulo, assim o formDin irá buscar dentro da pasta módulos.
+Ainda usando a Aplicação de Exemplo 1, no menu `Mensagens e Ajuda` no item Hints / Tooltips. O código informa apenas o nome do arquivo PHP, assim o formDin irá buscar dentro da pasta módulos.
 ````php
 $menu->add('4', null, 'Mensagens e Ajuda', null, null, '../../base/imagens/feedback-512.png');
     $menu->add('40', '4', 'Hints / Tooltips', 'exe_hint.php');
