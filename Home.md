@@ -41,7 +41,7 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 
 # Aprendendo formDin em etapas
 
-1. [Baixando o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin)
+1. [[Baixando o formDin]]
 1. [[Instalado e Configurando Ambiente de Desenvolvimento | Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento]]
 1. [[Usando XDebug | Usando-XDebug]]
 1. [[Informações técnicas | Informações-técnicas]]
@@ -55,8 +55,8 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 1. [[O Formulário | O-Formulário]]
 1. [[Autenticando o usuário | Autenticando o usuário]]
 1. [[Relatórios em PDF | Relatórios-em-PDF]]
-1. Componentes Avançado
-1. Perfis de acesso
+1. [[Componentes Avançados]]
+1. [[Perfis de acesso]]
 1. [[Grid Avançado | Grid-Avançado]]
 1. [[Conectando com mais um Banco de Dados ao mesmo tempo | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo]]
 1. [[Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
