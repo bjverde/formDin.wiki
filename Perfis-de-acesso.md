@@ -158,5 +158,23 @@ and pu.iduser = u.iduser;
 
 ````
 
+# Regras e vendo o resultado
+
+## O menu.php
+
+## O menu.php
+Altere o arquivo de Menu para algo como no exemplo abaixo.
+
+````php
+$userMenu = Acesso::getAcessoUserMenuByLogin();
+$menu = new TMenuDhtmlx();
+//Gera o menu considerando os registros de banco.
+foreach ($userMenu['IDMENU'] as $key => $value){
+    $menu->add($userMenu['IDMENU'][$key], $userMenu['IDMENU_PAI'][$key], $userMenu['NOM_MENU'][$key], $userMenu['URL'][$key], $userMenu['TOOLTIP'][$key], $userMenu['IMG_MENU'][$key]);
+}
+$menu->getXml();
+````
+
+
 # Próxima etapa ?
 17 - [[Grid Avançado]]
