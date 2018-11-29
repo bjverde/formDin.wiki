@@ -24,9 +24,9 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 
 # Como usar o XDebug modo básico 
 1. Abra o arquivo que deseja debugar
-1. Na Lateral esquerda ao lado do numero basta clicar 2x até para uma bolinha
+1. Na Lateral esquerda ao lado do numero basta clicar 2x até para aparecer uma bolinha
 1. Vá ao navegador e rode o que deseja debugar
-1. Nesse instante o Eclipse deverá 
+1. Nesse instante o Eclipse deverá piscar informando que vai mudar para o modo debug
 
 
 
