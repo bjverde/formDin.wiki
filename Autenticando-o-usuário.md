@@ -8,7 +8,7 @@ No seu banco de dados crie uma tabela com no mínimo dois campos
 * usuário:
 * senha: recomendo no mínimo varchar de 200 
 
-As senhas de cada usuário será criptografada utilizando password_hash
+As senhas de cada usuário deve ser criptografada utilizando password_hash
 * http://php.net/manual/pt_BR/function.password-hash.php
 * https://pt.stackoverflow.com/questions/105689/password-hash-ou-crypt-qual-traz-mais-seguran%C3%A7a
 
@@ -43,8 +43,69 @@ No arquivo tela login deverá chamar a classe de negócio "Acesso.class.php"
 # Autenticando via LDAP / Basic Authentication
 
 **O que é Basic Authentication ?**
-https://pt.stackoverflow.com/questions/254503/o-que-%C3%A9-basic-auth
+* https://pt.stackoverflow.com/questions/254503/o-que-%C3%A9-basic-auth
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication
 
+## Ambiente Windows
+
+Usando o WAMP. Para configurar a autenticação deve ser realizado os seguintes passos:
+
+1) Habilitar os módulos abaixo. Click esquerdo no wamp > Apache 2.4.X > Apache Modules. ATENÇÃO não edite o httpd.conf via Editor
+
+```
+LoadModule authnz_ldap_module modules/mod_authnz_ldap.so
+LoadModule ldap_module modules/mod_ldap.so
+```
+
+## Debian
+
+1) `sudo a2enmod ldap authnz_ldap`
+2) 
+
+## Arquivo `.htaccess`
+
+Criar um arquivo com o nome `.htaccess` dentro da pasta da sua aplicação, com o seguinte conteúdo:
+<pre>  
+   AuthName "Informe o seu usuário e senha"
+   AuthBasicProvider ldap
+   AuthType basic
+   AuthLDAPURL "ldap://SERVIDOR/OU=Usuarios,DC=br?sAMAccountName?sub"
+   AuthLDAPBindDN "CN=anoncvs,OU=Usuarios,DC=br"
+   AuthLDAPBindPassword anoncvs
+   AuthLDAPBindAuthoritative off
+   LDAPReferrals off
+   Require valid-user
+</pre>
+
+## Ambiente com Autenticação por Arquivo
+Pode ser útil em alguns casos no qual o comportamento do sistema está vinculado a um usuário específico. Por exemplo, um determinado erro só acontece para o usuário X. Para essa situação é possível que a aplicação seja autenticada por um arquivo de senhas.
+
+Para configurar a autenticação basta seguir os seguintes passos:
+1) Criar um arquivo com o nome .htaccess com o seguinte conteúdo
+<pre>
+ AuthType Basic
+ AuthName "Zona Restrita"
+ AuthUserFile <caminho_aplicacao_servidor>/.htpasswd
+ Require valid-user
+ Options FollowSymLinks Indexes
+</pre>
+
+2) Criar arquivo .htpasswd e colocar os logins e senhas no seguinte formato.
+
+<pre>
+ tiago.costa:123
+ lucivaldo.costa:123
+</pre>
+
+**Atenção**:
+* o <caminho_aplicacao_servidor> não deve conter espaços em branco. 
+* Exemplo de caminho valido no Windows com Wamp 3.1.0 "D:/wamp/www/autenticacao_arquivo/.htpasswd" 
+
+Fontes:
+
+* [Authentication and Authorization](https://httpd.apache.org/docs/2.4/howto/auth.html)
+* [Tutorial do Apache: arquivos .htaccess](https://httpd.apache.org/docs/2.4/howto/htaccess.html) 
+* [Password Formats](https://httpd.apache.org/docs/2.4/misc/password_encryptions.html) 
 
 # Próxima etapa ?
 [[14 - Relatórios em PDF | Relatórios em PDF]]
