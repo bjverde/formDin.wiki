@@ -116,9 +116,10 @@ Para configurar a autenticação basta seguir os seguintes passos:
 ## PHP Exemplo `$_SERVER['PHP_AUTH_USER']`
 
 No formDin você pode pegar as informações do usuário logado usando
+
 ````php
 $user = ServerHelper::get('PHP_AUTH_USER')
-```
+````
 
 
 # Próxima etapa ?
