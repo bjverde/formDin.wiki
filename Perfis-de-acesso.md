@@ -12,6 +12,8 @@ Abaixo temos um exemplo para o MySQL 5.7 da estrutura de banco para ter o perfil
 * [Aplicação de exemplo v2.5 - localhost](http://localhost/formDin/appexemplo_v2.5/)
 * [Aplicação de exemplo v2.5 - código fonte](https://github.com/bjverde/formDin/tree/master/appexemplo_v2.5)
 
+Chamo atenção para a VIEW acesso_user_menu, ela irá facilitar em vários pontos.
+
 ![Mer Acesso](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/mer_acesso.png)
 
 ````sql
@@ -160,7 +162,18 @@ and pu.iduser = u.iduser;
 
 # Regras e vendo o resultado
 
-## O menu.php
+## O Acesso.class.php
+Agora o [Acesso.class.php](https://github.com/bjverde/formDin/blob/master/appexemplo_v2.5/classes/Acesso.class.php) terá um novo método
+
+````php
+public static function getAcessoUserMenuByLogin() {
+   $login = $_SESSION[APLICATIVO]['LOGIN'];
+   $userMenu = Acesso_menuDAO::selectMenuByLogin($login);
+   return $userMenu;
+}
+````
+
+Lembrando que no [[momento de autenticar o usuário | Autenticando o usuário]] gravamos o LOGIN na sessão.
 
 ## O menu.php
 Altere o arquivo de Menu para algo como no exemplo abaixo.
