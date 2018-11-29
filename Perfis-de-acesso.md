@@ -162,6 +162,20 @@ and pu.iduser = u.iduser;
 
 # Regras e vendo o resultado
 
+## O menu.php
+Altere o arquivo de Menu para o exemplo abaixo. O foreach irá incluir cada um do menus o perfil do usuário tem
+
+````php
+$userMenu = Acesso::getAcessoUserMenuByLogin();
+$menu = new TMenuDhtmlx();
+//Gera o menu considerando os registros de banco.
+foreach ($userMenu['IDMENU'] as $key => $value){
+    $menu->add($userMenu['IDMENU'][$key], $userMenu['IDMENU_PAI'][$key], $userMenu['NOM_MENU'][$key], $userMenu['URL'][$key], $userMenu['TOOLTIP'][$key], $userMenu['IMG_MENU'][$key]);
+}
+$menu->getXml();
+````
+
+
 ## O Acesso.class.php
 Agora o [Acesso.class.php](https://github.com/bjverde/formDin/blob/master/appexemplo_v2.5/classes/Acesso.class.php) terá um novo método
 
@@ -175,18 +189,9 @@ public static function getAcessoUserMenuByLogin() {
 
 Lembrando que no [[momento de autenticar o usuário | Autenticando o usuário]] gravamos o LOGIN na sessão.
 
-## O menu.php
-Altere o arquivo de Menu para algo como no exemplo abaixo.
+# Mais sobre o modelo
 
-````php
-$userMenu = Acesso::getAcessoUserMenuByLogin();
-$menu = new TMenuDhtmlx();
-//Gera o menu considerando os registros de banco.
-foreach ($userMenu['IDMENU'] as $key => $value){
-    $menu->add($userMenu['IDMENU'][$key], $userMenu['IDMENU_PAI'][$key], $userMenu['NOM_MENU'][$key], $userMenu['URL'][$key], $userMenu['TOOLTIP'][$key], $userMenu['IMG_MENU'][$key]);
-}
-$menu->getXml();
-````
+Nesse modelo de acesso por perfil, se um usuário tiver mais de um perfil os menus serão iguais a união do perfis.
 
 
 # Próxima etapa ?
