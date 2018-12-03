@@ -1,9 +1,10 @@
-No capitulo [[Conectando no Banco de Dados]] vimos como é definidos os parâmetros para conectar em apenas um banco ou conexão default. Nessa situação não precisamos fazer nada, pois o formDin sabe que você deseja usar a conexão default.
+No capitulo [[Conectando no Banco de Dados]] vimos como são definidos os parâmetros para conectar em apenas um banco ou conexão default. Nessa situação não precisamos fazer nada, pois o formDin sabe que você deseja usar a conexão default.
 
 # Conectando com mais um Banco de Dados ao mesmo tempo
-Quando temos mais de uma conexão precisamos informar para cada método da DAO qual será a conexão usada.
+Quando temos mais de uma conexão precisamos informar para cada método da [[DAO | Usando DAO e VO]] qual será a conexão usada.
 
-Conexão padrão
+# Conexão padrão
+No exemplo abaixo mostra como informar que deseja usar conexão default. Lembrando a conexão default deve ser informada no `APLICACAO/includes/config_conexao.php` mais informações em [[Conectando no Banco de Dados]]
 ````php
 	public static function selectNovos( $datInicio, $datFim ) {
 	    parent::connect(null,true,null,null);
@@ -13,7 +14,8 @@ Conexão padrão
 	}
 ````
 
-Conexão adicional 
+## Conexão adicional 
+Para cada conexão adicional tem
 ````php
     public static function getInfoConnect() {
         $perfilBancoAcesso  = ServidorConfig::getInstancia()->getPerfilAcesso();
