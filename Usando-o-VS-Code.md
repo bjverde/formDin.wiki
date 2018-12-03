@@ -6,12 +6,36 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para des
 No VS Code:
 1. Instalar a extensão PHP Extension Pack (Felix Becker), que contém o IntelliSense e o Debugger. Reiniciar o VS Code.
 1. Clicar no quarto ícone da lateral esquerda (Debug ou CTRL+SHIT+D)
-1. Clicar no ícone da engrenagem ou Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar um arquivo json dentro da pasta .vscode do projeto.
+1. Clicar no ícone da engrenagem ou Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto.
 1. "No Configurations" ficará "Listen for XDebug"
 
 Dica by José Barbosa de Macedo Junior
 
-**Exemplo do arquivo JSON**
+**Exemplo do arquivo `launch.json` - acesso local **
+````json
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Listen for XDebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9000
+        },
+        {
+            "name": "Launch currently open script",
+            "type": "php",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "port": 9000
+        }
+    ]
+}
+````
+
+**Exemplo do arquivo `launch.json` - acesso REMOTO **
 ````json
 {
     "version": "0.2.0",
@@ -39,10 +63,12 @@ Dica by José Barbosa de Macedo Junior
 }
 ````
 
+
+
 ## Explicando alguns parâmetros 
 
 * log : true - irá mostrar no console tudo que está acontecendo.
-* pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker
+* pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker. `${workspaceRoot}/src`
 
 ### Links de referencia 
 * https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
