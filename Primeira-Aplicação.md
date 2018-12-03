@@ -72,7 +72,7 @@ $frm->show();
 
 ![Screen Shot Appteste](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_tela00.png)
 
-## Estrutura da uma aplicação feita com formDin
+## Estrutura de uma aplicação feita com formDin
 Toda aplicação criada com o FormDin, necessita do arquivo index.php e de três diretórios/pasta obrigatórias para o funcionamento da aplicação, sendo: 
 * ../base/  - é onde fica o framework e seus arquivos não devem ser alterados, sob pena de em uma nova versão sobrescrever as suas alterações. Recomendável que fique fora da pasta da aplicação;
 * includes/ - é onde deverá ficar o arquivo de configuração da conexão com o banco de dados, devendo ser também utilizado para outros arquivos de apoio, comuns a toda a aplicação;
