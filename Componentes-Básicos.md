@@ -166,6 +166,16 @@ Abaixo o construtor do componente. Veja mais exemplos em http://localhost/formDi
 */
 ```
 
+### Dicas sobre o campo Select
+
+O campo `$frm->addSelectField` no parâmetro `$mixOptions` sempre recebe um array php. Essa array por ser criado com 
+
+* array php direto
+* resultado de uma função ou método
+* string SQL de consulta a banco
+
+Apesar de permitir evite usar o uso direto da string SQL não é uma boa pratica ! Foi mantida por questões de retro compatibilidade. **O ideal é sempre usar uma função ou método** que pode ir ao banco de dados.
+
 ## Outros campos
 Na Aplicação de Exemplo 1 http://localhost/formDin/appexemplo_v1.0/
 Pode encontrar todos os componentes disponíveis para o formDin. 
