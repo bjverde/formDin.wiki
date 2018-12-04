@@ -3,7 +3,7 @@ No capitulo [[Conectando no Banco de Dados]] vimos como são definidos os parâm
 # Conectando com mais um Banco de Dados ao mesmo tempo
 Quando temos mais de uma conexão precisamos informar para cada método da [[DAO | Usando DAO e VO]] qual será a conexão usada.
 
-# Conexão padrão
+## Conexão padrão
 No exemplo abaixo mostra como informar que deseja usar conexão default. Lembrando a conexão default deve ser informada no `APLICACAO/includes/config_conexao.php` mais informações em [[Conectando no Banco de Dados]]. Para isso será utilizado método `parent::connect(null,true,null,null);`
 
 ````php
@@ -20,8 +20,7 @@ Abaixo um código de exemplo, onde uma classe DAO utiliza outra conexão diferen
 
 Uma boa pratica é concentrar todas as configurações em um único ponto. Veja mais informações em [[ Usando arquivo de configuração ou arquivo INI. | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo#usando-arquivo-de-configuração-ou-arquivo-ini ]], o método `ServidorConfig::getInstancia()->getPerfilAcesso()` procura fazer isso.
 
-O método `getInfoConnect()` recebe as informações 
-
+O método `getInfoConnect()` recebe as informações e disponibiliza para a DAO.
 ````php
     public static function getInfoConnect() {
         $perfilBancoAcesso  = ServidorConfig::getInstancia()->getPerfilAcesso();
@@ -35,7 +34,10 @@ O método `getInfoConnect()` recebe as informações
         );
         return $configArray;
     }
+````
 
+No exemplo abaixo o método `getUltimoArtigoModificadoJ3()` recebe as informações do `getInfoConnect()` e faz uso do `parent::connect`. 
+````php
     public static function getUltimoArtigoModificadoJ3() {
         $configFile    = null;
         $boolRequired  = true;
@@ -48,6 +50,26 @@ O método `getInfoConnect()` recebe as informações
         $result = self::selectArtigoById( $result['ID'][0] );
         return $result;
     }
+````
+
+## Explicando o `parent::connect`
+
+Como foi visto no [[padrão formDin | Usando-DAO-e-VO#padrão-formdin]] toda classe estendem **TPDOConnection**. O método `parent::connect` pertence a classe `TPDOConnection`.
+
+EVITE USAR vários arquivos configFile para conectar em vários bancos. O primeiro parâmetro `$configFile` existe por uma questão de retro compatibilidade. 
+
+````php
+    /***
+     * Establishes the connection to the database. the main connection is informed in $configfile
+     * the secondary connections are informed in $configArray. The $configArray prevails over $configfile.
+     * In this case $configfile will be ignored.
+     *
+     * @param string $configFile    - path of file with main connection,
+     * @param boolean $boolRequired - connection is mandatory
+     * @param boolean $boolUtfDecode-
+     * @param array $configArray    - config array for others connections
+     * @return boolean
+     */
 ````
 
 # Usando arquivo de configuração ou arquivo INI.
