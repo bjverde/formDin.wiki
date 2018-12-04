@@ -4,7 +4,8 @@ No capitulo [[Conectando no Banco de Dados]] vimos como são definidos os parâm
 Quando temos mais de uma conexão precisamos informar para cada método da [[DAO | Usando DAO e VO]] qual será a conexão usada.
 
 # Conexão padrão
-No exemplo abaixo mostra como informar que deseja usar conexão default. Lembrando a conexão default deve ser informada no `APLICACAO/includes/config_conexao.php` mais informações em [[Conectando no Banco de Dados]]
+No exemplo abaixo mostra como informar que deseja usar conexão default. Lembrando a conexão default deve ser informada no `APLICACAO/includes/config_conexao.php` mais informações em [[Conectando no Banco de Dados]]. Para isso será utilizado método `parent::connect(null,true,null,null);`
+
 ````php
 	public static function selectNovos( $datInicio, $datFim ) {
 	    parent::connect(null,true,null,null);
@@ -15,7 +16,10 @@ No exemplo abaixo mostra como informar que deseja usar conexão default. Lembran
 ````
 
 ## Conexão adicional 
-Para cada conexão adicional tem
+Abaixo um código de exemplo, onde uma classe DAO utiliza outra conexão diferente da conexão default. 
+
+Uma boa pratica é concentrar todas as configurações em um único ponto.
+
 ````php
     public static function getInfoConnect() {
         $perfilBancoAcesso  = ServidorConfig::getInstancia()->getPerfilAcesso();
