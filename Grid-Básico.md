@@ -85,6 +85,32 @@ Repare nos dados do grid abaixo ! A coluna forma de pagamento não é legível p
 
 ![Grid](https://raw.githubusercontent.com/bjverde/formDin/be94cd60e0934cc0f9c34a3d00d65e03453873e8/documents/img/appteste_grid.png)
 
+Nessa situação para torna os dados mais legíveis as opções são:
+* criar uma view
+* fazer sub selects
+
+Altere a variável `$sqlBasicSelect` do arquivo `DAO/Tb_pedidoDAO.class.php` para o exemplo abaixo
+
+````php
+private static $sqlBasicSelect = 'select
+				  id_pedido
+				 ,data_pedido
+				 ,nome_comprador
+				 ,forma_pagamento
+				 ,(select descricao from tb_forma_pagamento as fp 
+				   where fp.idform_pagamento = forma_pagamento) as forma_pagamento_nome
+				 from tb_pedido ';
+````
+
+Altere o arquivo `modulos/pedido.php` de :
+````php
+$gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
+````
+
+````php
+$gride->addColumn('FORMA_PAGAMENTO_NOME', 'Pagamento');
+````
+
 # Explicando cada parâmetro da classe TGrid
 
 Abaixo copia da documentação do construtor da classe `TGrid`
