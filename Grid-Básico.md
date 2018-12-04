@@ -89,6 +89,8 @@ Nessa situação para torna os dados mais legíveis as opções são:
 * criar uma view
 * fazer sub selects
 
+Reveja [[Dicas para modelar o banco de dados | Usando-DAO-e-VO#dicas-para-modelar-o-banco-de-dados]]
+
 Altere a variável `$sqlBasicSelect` do arquivo `DAO/Tb_pedidoDAO.class.php` para o exemplo abaixo
 
 ````php
@@ -110,6 +112,9 @@ $gride->addColumn('FORMA_PAGAMENTO', 'Pagamento');
 ````php
 $gride->addColumn('FORMA_PAGAMENTO_NOME', 'Pagamento');
 ````
+O resultado será 
+![Grid](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/appteste_grid_dados_legiveis.png)
+
 
 # Explicando cada parâmetro da classe TGrid
 
