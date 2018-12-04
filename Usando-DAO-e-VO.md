@@ -107,6 +107,29 @@ Reparei que os scripts SQL usam o modelo PDO, a passagem de parâmetros pode ser
 class Tb_pedidoDAO extends TPDOConnection
 {
     
+    private static $sqlBasicSelect = 'select
+					 id_pedido
+					,data_pedido
+					,nome_comprador
+					,forma_pagamento
+					from tb_pedido ';
+    
+    //--------------------------------------------------------------------------------
+    public static function selectById($id)
+    {
+        $values = array($id);
+        $sql = self::$sqlBasicSelect.' where id_pedido = ?';
+        return self::executeSql($sql, $values);
+    }
+    //--------------------------------------------------------------------------------
+    public static function selectAll($orderBy = null, $where = null)
+    {
+        $sql = self::$sqlBasicSelect.
+					( ($where)? ' where '.$where:'').
+					( ($orderBy) ? ' order by '.$orderBy:'');
+					return self::executeSql($sql);
+    }
+    //--------------------------------------------------------------------------------
     public static function insert(Tb_pedidoVO $objVo) {
         $values = array( $objVo->getData_pedido()
             , $objVo->getNome_comprador()
@@ -119,38 +142,6 @@ class Tb_pedidoDAO extends TPDOConnection
 								) values (?,?,?)';
         self::executeSql($sql, $values);
         return  self::executeSql('select last_insert_rowid() as ID_PEDIDO');
-    }
-    //--------------------------------------------------------------------------------
-    public static function delete($id)
-    {
-        $values = array($id);
-        $sql = 'delete from tb_pedido where id_pedido = ?';
-        return self::executeSql($sql, $values);
-    }
-    //--------------------------------------------------------------------------------
-    public static function selectById($id)
-    {
-        $values = array($id);
-        $sql = 'select
-					 id_pedido
-					,data_pedido
-					,nome_comprador
-					,forma_pagamento
-					from tb_pedido where id_pedido = ?';
-        return self::executeSql($sql, $values);
-    }
-    //--------------------------------------------------------------------------------
-    public static function selectAll($orderBy = null, $where = null)
-    {
-        $sql = 'select
-					 id_pedido
-					,data_pedido
-					,nome_comprador
-					,forma_pagamento
-					from tb_pedido'.
-					( ($where)? ' where '.$where:'').
-					( ($orderBy) ? ' order by '.$orderBy:'');
-					return self::executeSql($sql);
     }
     //--------------------------------------------------------------------------------
     public static function update(Tb_pedidoVO $objVo)
@@ -166,8 +157,14 @@ class Tb_pedidoDAO extends TPDOConnection
 						where id_pedido = ?';
         return self::executeSql( $sql, $values);
     }
+    //--------------------------------------------------------------------------------
+    public static function delete($id)
+    {
+        $values = array($id);
+        $sql = 'delete from tb_pedido where id_pedido = ?';
+        return self::executeSql($sql, $values);
+    }
 }
-
 ````
 
 # O Array FormDin
