@@ -80,6 +80,10 @@ Serve para mostrar o formulário
 ````php
 $frm->show();
 ````
+# Dados legíveis !!
+Repare nos dados do grid abaixo ! A coluna forma de pagamento não é legível para os usuários, pois aparece apenas a FK que faz referencia a tabela `tb_forma_pagamento`.
+
+![Grid](https://raw.githubusercontent.com/bjverde/formDin/be94cd60e0934cc0f9c34a3d00d65e03453873e8/documents/img/appteste_grid.png)
 
 # Explicando cada parâmetro da classe TGrid
 
