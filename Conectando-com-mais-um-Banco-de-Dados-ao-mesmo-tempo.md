@@ -18,7 +18,9 @@ No exemplo abaixo mostra como informar que deseja usar conexão default. Lembran
 ## Conexão adicional 
 Abaixo um código de exemplo, onde uma classe DAO utiliza outra conexão diferente da conexão default. 
 
-Uma boa pratica é concentrar todas as configurações em um único ponto.
+Uma boa pratica é concentrar todas as configurações em um único ponto. Veja mais informações em [[ Usando arquivo de configuração ou arquivo INI. | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo#usando-arquivo-de-configuração-ou-arquivo-ini ]], o método `ServidorConfig::getInstancia()->getPerfilAcesso()` procura fazer isso.
+
+O método `getInfoConnect()` recebe as informações 
 
 ````php
     public static function getInfoConnect() {
