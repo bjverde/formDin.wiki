@@ -26,6 +26,7 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 
 * NÃO use chaves primarias composta !!
 * Em tabelas de apoio e referenciadas procure criar os campos da tabela na ordem ID, DESCRICAO. Isso irá facilitar no momento de usar o SysGen
+* USE views e subselects para mostrar dados legíveis substituindo chaves estrangeiras. Quando fiz isso procure mostra sempre o código da chave estrangeira e a sua descrição. Isso irá facilitar em vários momentos quando criar formulários 
 
 [7 motivos para não usar chaves compostas](http://www.dalloglio.net/140?7-motivos-para-nao-usar-chaves-compostas)
 
