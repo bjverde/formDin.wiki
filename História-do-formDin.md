@@ -2,10 +2,11 @@ Criado em 2004 por Luís Eugênio Barbosa para aumentar a velocidade de desenvol
 
 Com ajuda de:
 * Andries Jan Algera
-* Rafael Roque de Mello
-* Josiane Santos
-* Renato Gomes Fuscaldi.
 * Gustavo Henrique Oliveira Paiva 
+* Josiane Santos
+* Rafael Roque de Mello
+* Renato Gomes Fuscaldi
+
 
 # A Versão 4 
 
