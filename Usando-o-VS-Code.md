@@ -1,5 +1,14 @@
 Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para desenvolver. Em outubro de 2018 foi disponibilizado para Download o VS Code 1.28.1, todas as dicas e procedimentos são para essa versão. Provavelmente deve funcionar com versões mais antigas.
 
+# Extensões 
+O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instalar as extensões
+* PHP Debug
+* PHP Extension Pack
+* PHP Intelephense
+* PHP IntelliSense
+
+Com essas extensão terá autocomplete do código entre outras opções.
+
 # Configurando XDebug
 **[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
 
