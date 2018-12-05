@@ -24,13 +24,26 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 
 ## Dicas para modelar o banco de dados.
 
-* NÃO use chaves primarias composta !!
-* Em tabelas de apoio e referenciadas procure criar os campos da tabela na ordem ID, DESCRICAO. Isso irá facilitar no momento de usar o SysGen
-* USE views e subselects para mostrar dados legíveis substituindo chaves estrangeiras. Quando fiz isso procure mostra sempre o código da chave estrangeira e a sua descrição. Isso irá facilitar em vários momentos quando criar formulários 
+### NÃO use chaves primarias composta !!
+Os artigos abaixo explicam melhor o motivo para não usar chave primaria composta. 
 
 [7 motivos para não usar chaves compostas](http://www.dalloglio.net/140?7-motivos-para-nao-usar-chaves-compostas)
 
 [Qual a diferença entrePrimary Key e Unique Key](https://www.devmedia.com.br/forum/qual-a-diferenca-entreprimary-key-e-unique-key/513038)
+
+### Use VIEWS e/ou SubSelects
+
+O banco é muito bom e performático em mostrar os dados, então use o banco de dados. **Não são seja Bancofóbico** !!
+
+USE views e subselects para mostrar dados legíveis substituindo chaves estrangeiras. Quando fiz isso procure mostra sempre o código da chave estrangeira e a sua descrição. Isso irá facilitar em vários momentos quando criar formulários.
+
+A imagem abaixo ilustra bem o que deve ser feito.
+![Exemplo de View](http://2.bp.blogspot.com/-7zzmzeqoCPI/VfV8DKMj3WI/AAAAAAAAFXg/Z3PcOx7F11o/s1600/views.gif)
+Fonte da imagem: [http://www.sql-datatools.com/2015/09/sql-views.html](http://www.sql-datatools.com/2015/09/sql-views.html)
+
+### Tabelas de apoio
+
+Em tabelas de apoio e referenciadas procure criar os campos da tabela na ordem ID, DESCRICAO. Isso irá facilitar no momento de usar o SysGen
 
 
 # Incrementando a Primeira Aplicação
