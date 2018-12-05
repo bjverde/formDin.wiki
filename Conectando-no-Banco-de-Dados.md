@@ -4,13 +4,13 @@ A forma padrão é criar o arquivo `APLICACAO/includes/config_conexao.php`. O ex
 
 ````php
 <?php
-define('BANCO','MYSQL');<br>
-define('HOST','192.168.0.132');<br>
-define('PORT','3306');<br>
-define('DATABASE','exemplo');<br>
-define('UTF8_DECODE',0);<br>
-define('USUARIO','root');<br>
-define('SENHA','root');<br><br>";
+define('BANCO','MYSQL');
+define('HOST','192.168.0.132');
+define('PORT','3306');
+define('DATABASE','exemplo');
+define('UTF8_DECODE',0);
+define('USUARIO','root');
+define('SENHA','root');
 ?>
 ````
 
