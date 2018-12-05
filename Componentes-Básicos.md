@@ -5,7 +5,12 @@ Na aplicação de exemplo v1.0 poderá ver diversos Componentes de apresentaçã
 
 # Incluído campos no formulário.
 
-A inclusão de um campo é bem simples basta chamar o método do tipo de campo desejado  
+A inclusão de um campo é simples. O campo sempre é incluído em um formulário e para isso basta chamar o método do tipo de campo desejado.
+
+Na linha abaixo é criado o formulário, depois existem vários métodos add para incluir o tipo correto de campo
+````php
+$frm = new TForm('Cadastro de Pedidos');
+````
 
 Edite o arquivo `pedido.php` o conteúdo deverá ficar o código abaixo
 ```php
