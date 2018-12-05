@@ -23,6 +23,9 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 * Os arquivo VO geralmente tem apenas atributos e métodos get e set
 
 ## Dicas para modelar o banco de dados.
+As dicas abaixo são validas para bancos relacionais que é o foco do formDin, apesar de funcionar com o MongoDB. 
+
+Siga as dicas e terá seu tempo poupado no momento do desenvolvimento. Lembre-se a sua informação está no banco de dados, então cuide muito bem dele. Foque em um banco bem modelado e com dicionário de dados.
 
 ### NÃO use chaves primarias composta !!
 Os artigos abaixo explicam melhor o motivo para não usar chave primaria composta. 
@@ -39,7 +42,17 @@ USE views e subselects para mostrar dados legíveis substituindo chaves estrange
 
 A imagem abaixo ilustra bem o que deve ser feito.
 ![Exemplo de View](http://2.bp.blogspot.com/-7zzmzeqoCPI/VfV8DKMj3WI/AAAAAAAAFXg/Z3PcOx7F11o/s1600/views.gif)
+
 Fonte da imagem: [http://www.sql-datatools.com/2015/09/sql-views.html](http://www.sql-datatools.com/2015/09/sql-views.html)
+
+### Procure criar chaves primarias (PK) com nomes únicos. 
+Algumas pessoas usam sempre o mesmo nome para todas as PK em todas as tabelas, EVITE isso ! Exemplos comuns: ID, COD, ICODIGO e etc.
+
+Procure criar chaves primarias (PK) com nomes únicos. Exemplos: Na tabela Produto um bom nome de PK pode ser idProduto ou Produtoid ou codProduto ou ProdutoCod, Na tabela Pedido um nome de PK pode ser idPedido ou PedidoId ou codPedido ou PedidoCod.
+
+Lembrando a PK em uma tabela será a FK em outra, logo procure usar o mesmo nome da PK quando for FK.
+
+A imagem do exemplo acima segue esse principio.
 
 ### Tabelas de apoio
 
