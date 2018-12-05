@@ -15,7 +15,7 @@ define('SENHA','root');
 ````
 
 # Para outros SGBDs
-De forma geral altera apenas o SGBD ou BANCO. Veja lista completa em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
+De forma geral basta alterar as informações sobre o SGBD ou BANCO. Veja lista completa em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
 
 Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webform/TPDOConnection.class.php`
 
