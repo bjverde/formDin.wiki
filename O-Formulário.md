@@ -187,6 +187,7 @@ $frm->show();
 ```
 # Entendendo
 
+## O Fluxo de chamada
 O formDin utiliza **architecture pattern** [MVC](https://pt.wikipedia.org/wiki/MVC)
 
 _MVC é nada mais que um padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller)._ 
@@ -194,6 +195,21 @@ fonte: [https://tableless.com.br/mvc-afinal-e-o-que/](https://tableless.com.br/m
 
 Na imagem é possível ver o fluxo dos dados da tela, passando pela classes de regras de negocio até chegar no banco de dados e voltar para a tela.
 ![Fluxo formDin](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo_v2.png)
+
+## Como é criado um formulário ?
+
+Todo formulário é cria na linha 
+````php
+$frm = new TForm('Cadastro de Pedidos');
+````
+
+E termina com 
+````php
+$frm->show();
+?>
+````
+Entre esse dois pontos deve ser incluído todo o restante: campo, botões, grids, treeview e etc. Se tiver JavaScript pode ser incluir no final depois do fecha PHP logo depois do `$frm->show();`
+
 
 # Editando e alterando o registro da grid.
 Parece estranho falar da grid no capitulo sobre o formulário porém para o correto entendimento da grid é necessário o entendimento do formulário. 
