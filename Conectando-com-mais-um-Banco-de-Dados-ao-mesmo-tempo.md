@@ -83,3 +83,7 @@ As opções mais comuns são:
 * http://php.net/manual/pt_BR/function.parse-ini-file.php
 * http://www.php.com.br/view_12?ler-o-conteudo-de-arquivos-ini
 * http://rberaldo.com.br/arquivos-ini-processando-arquivos-de-configuracao-com-php/
+
+
+# Próxima etapa ?
+19 - [[Automatizando a criação de aplicação]]
