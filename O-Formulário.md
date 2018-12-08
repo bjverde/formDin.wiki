@@ -2,6 +2,11 @@ O Formulário é que dá nome do formDin (Formulário Dinâmico), lembrando o fo
 
 Todo formulário é criado com a classe TForm que é uma das classes mais importantes do formDin. Veja a lista completa [[das principais classes por tamanho | Arquitetura-do-formDin#principais-classes-php-do-formdin-por-tamanho]]
 
+Lembra que o formDin não final irá gerar uma pagina HTML com ações de um formulário HTML5. Abaixo uma lista de leitura complementar
+
+* https://developer.mozilla.org/pt-BR/docs/Web/Guide/HTML/Forms/Meu_primeiro_formulario_HTML
+* https://www.w3schools.com/html/
+
 # Chamando um formulário
 
 A forma padrão de chamar um formulário é via menu 
@@ -218,6 +223,9 @@ $frm->setMaximize(true); //Permite maximizar
 ````
 
 # Ações no form
+Por padrão um form irá executar uma ação com um POST pegando cada campo e enviado para o cabeçalho HTTP. No caso do PHP essa informação pode ser resgatada no `$_POST` ou `$_RESQUEST`. É recomendável utilizar sempre o `$_RESQUEST` pois nessa variável vem os valores enviados via GET.
+
+
 
 ## Editando e alterando o registro da grid.
 Parece estranho falar da grid no capitulo sobre o formulário porém para o correto entendimento da grid é necessário o entendimento do formulário. 
