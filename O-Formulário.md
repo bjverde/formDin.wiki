@@ -198,7 +198,7 @@ Na imagem é possível ver o fluxo dos dados da tela, passando pela classes de r
 
 ## Como é criado um formulário ?
 
-Todo formulário é cria na linha 
+Todo formulário é criado na linha 
 ````php
 $frm = new TForm('Cadastro de Pedidos');
 ````
@@ -211,8 +211,19 @@ $frm->show();
 Entre esse dois pontos deve ser incluído todo o restante: campo, botões, grids, treeview e etc. Se tiver JavaScript pode ser incluir no final depois do fecha PHP logo depois do `$frm->show();`
 
 
-# Editando e alterando o registro da grid.
+A linhas abaixo mostram duas propriedades do formulário 
+```php
+$frm->setFlat(true);  //Layout Flat
+$frm->setMaximize(true); //Permite maximizar
+````
+
+# Ações no form
+
+## Editando e alterando o registro da grid.
 Parece estranho falar da grid no capitulo sobre o formulário porém para o correto entendimento da grid é necessário o entendimento do formulário. 
+
+
+
 
 # Da tela ao banco
 Durante o desenvolvimento e manutenção de sistemas é importante saber qual tela o usuário estava usando. Uma das formas é olhar no canto direito inferior da tela onde a seta está apontando.
