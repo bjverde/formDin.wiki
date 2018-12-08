@@ -226,10 +226,34 @@ $frm->setMaximize(true); //Permite maximizar
 Por padrão um form irá executar uma ação com um POST pegando cada campo e enviado para o cabeçalho HTTP. No caso do PHP essa informação pode ser resgatada no `$_POST` ou `$_RESQUEST`. É recomendável utilizar sempre o `$_RESQUEST` pois nessa variável vem os valores enviados via GET.
 
 
-
+Por padrão toda ação acontece em função de um botão
+```php
+$frm->addButton('Salvar', null, null, null, null, true, false);
+````
 ## Editando e alterando o registro da grid.
 Parece estranho falar da grid no capitulo sobre o formulário porém para o correto entendimento da grid é necessário o entendimento do formulário. 
 
+Assim como os botões do formulário os botões do Grid, por padrão fazem um POST na pagina. Setando nos campos os valores informados no `$mixUpdateFields`
+![Grid](https://raw.githubusercontent.com/bjverde/formDin/be94cd60e0934cc0f9c34a3d00d65e03453873e8/documents/img/appteste_grid.png)
+
+O Exemplo abaixo é parte do [código da tela pedido do exemplo 2.5](https://github.com/bjverde/formDin/blob/master/appexemplo_v2.5/modulos/pedido.php).
+
+O `$mixUpdateFields` faz uma relação entre o nome da coluna que vem do banco com o nome do campo na tela. Esses nomes podem ser os mesmo ou não.
+````php
+$mixUpdateFields = $primaryKey.'|'.$primaryKey
+				.',IDPESSOA|IDPESSOA'
+				.',IDTIPO_PAGAMENTO|IDTIPO_PAGAMENTO'
+				.',DAT_PEDIDO|DAT_PEDIDO'
+				;
+$gride = new TGrid( 'gd'                        // id do gride
+				   ,'Gride with SQL Pagination' // titulo do gride
+				   );
+$gride->addKeyField( $primaryKey ); // chave primaria
+$gride->setData( $dados ); // array de dados
+$gride->setRealTotalRowsSqlPaginator( $realTotalRowsSqlPaginator );
+$gride->setMaxRows( $maxRows );
+$gride->setUpdateFields($mixUpdateFields);
+````
 
 
 
