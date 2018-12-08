@@ -222,6 +222,15 @@ $frm->setFlat(true);  //Layout Flat
 $frm->setMaximize(true); //Permite maximizar
 ````
 
+Um formulário padrão tem a estrutura 
+
+* Declaração do TForm
+* Campos do formulário.
+* Botões
+* Switch de ações
+* Grid 
+* JavaScript pequeno
+
 # Ações no form
 Por padrão um form irá executar uma ação com um POST pegando cada campo e enviado para o cabeçalho HTTP. No caso do PHP essa informação pode ser resgatada no `$_POST` ou `$_RESQUEST`. É recomendável utilizar sempre o `$_RESQUEST` pois nessa variável vem os valores enviados via GET.
 
@@ -230,7 +239,65 @@ Por padrão toda ação acontece em função de um botão
 ```php
 $frm->addButton('Salvar', null, null, null, null, true, false);
 ````
-## Editando e alterando o registro da grid.
+
+## Processando ações dos botões
+
+As ações são processadas no `switch( $acao )` 
+
+```php
+$acao = isset($acao) ? $acao : null;
+switch( $acao ) {
+    case 'Salvar':
+        try{
+            if ( $frm->validate() ) {
+                $vo = new Tb_pedidoVO();
+                $frm->setVo( $vo );
+                $resultado = Tb_pedido::save( $vo );
+                if($resultado==1) {
+                    $frm->setMessage('Registro gravado com sucesso!!!');
+                    $frm->clearFields();
+                }else{
+                    $frm->setMessage($resultado);
+                }
+            }
+        }
+        catch (DomainException $e) {
+            $frm->setMessage( $e->getMessage() );
+        }
+        catch (Exception $e) {
+            MessageHelper::logRecord($e);
+            $frm->setMessage( $e->getMessage() );
+        }
+        break;
+        //--------------------------------------------------------------------------------
+    case 'Limpar':
+        $frm->clearFields();
+        break;
+        //--------------------------------------------------------------------------------
+    case 'gd_excluir':
+        try{
+            $id = $frm->get( $primaryKey ) ;
+            $resultado = Tb_pedido::delete( $id );;
+            if($resultado==1) {
+                $frm->setMessage('Registro excluido com sucesso!!!');
+                $frm->clearFields();
+            }else{
+                $frm->clearFields();
+                $frm->setMessage($resultado);
+            }
+        }
+        catch (DomainException $e) {
+            $frm->setMessage( $e->getMessage() );
+        }
+        catch (Exception $e) {
+            MessageHelper::logRecord($e);
+            $frm->setMessage( $e->getMessage() );
+        }
+        break;
+}
+````
+
+## Ações do grid.
 Parece estranho falar da grid no capitulo sobre o formulário porém para o correto entendimento da grid é necessário o entendimento do formulário. 
 
 Assim como os botões do formulário os botões do Grid, por padrão fazem um POST na pagina. Setando nos campos os valores informados no `$mixUpdateFields`
@@ -255,7 +322,7 @@ $gride->setMaxRows( $maxRows );
 $gride->setUpdateFields($mixUpdateFields);
 ````
 
-
+Mais uma vez : No momento que usuário clicar em um botão do grid os valores informados no `$mixUpdateFields` serão setados nos campos do form e depois vai cair no `switch( $acao )`
 
 # Da tela ao banco
 Durante o desenvolvimento e manutenção de sistemas é importante saber qual tela o usuário estava usando. Uma das formas é olhar no canto direito inferior da tela onde a seta está apontando.
