@@ -11,7 +11,7 @@ http://localhost/formDin/appteste/index.php?modulo=pedido
 
 ou
 
-http://localhost/formDin/appteste/index.php?modulo=/modulo/pedido.php
+http://localhost/formDin/appteste/index.php?modulo=modulos/pedido.php
 
 Lembrando a variável modulo segue o mesmo principio do parâmetro strUrl na criação do menu. Veja mais detalhes em [[O quarto parâmetro strUrl | Menu-Básico#o-quarto-parâmetro-strurl]]
 
