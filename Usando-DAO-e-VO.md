@@ -25,7 +25,7 @@ Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-po
 ## Dicas para modelar o banco de dados.
 As dicas abaixo são validas para bancos relacionais que é o foco do formDin, apesar de funcionar com o MongoDB. 
 
-Siga as dicas e terá seu tempo poupado no momento do desenvolvimento. Lembre-se a sua informação está no banco de dados, então cuide muito bem dele. Foque em um banco bem modelado e com dicionário de dados.
+Siga as dicas e terá seu tempo poupado no momento do desenvolvimento. Lembre-se a sua informação está no banco de dados, então cuide muito bem dele. Foque em um banco bem modelado e com dicionário de dados. **Esse é um dos segredos do formDin para conseguir fazer tudo de forma mais rápida e fácil**.
 
 ### NÃO use chaves primarias composta !!
 Os artigos abaixo explicam melhor o motivo para não usar chave primaria composta. 
