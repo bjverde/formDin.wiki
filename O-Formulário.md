@@ -242,7 +242,18 @@ $frm->addButton('Salvar', null, null, null, null, true, false);
 
 ## Processando ações dos botões
 
-As ações são processadas no `switch( $acao )` 
+As ações são processadas no `switch( $acao )`, abaixo temos um exemplo típico com as ações mais comuns: Salvar, Limpar, Excluir. Se for uma ação Salvar existem dois métodos que auxiliam muito.
+
+```php
+$frm->validate()
+```
+O Validate retorna TRUE se todos os campos obrigatórios foram preenchidos, se não retorna FALSE e gera uma mensagem de alerta.
+
+```php
+$frm->setVo( $vo );
+```
+
+Se VO irá pegar cada campo da tela e colocar no atributo do objeto VO correspondente. **ATENÇÃO **o `setVo` só irá funcionar se os nomes dos campos da tela forem iguais aos atributos do VO.
 
 ```php
 $acao = isset($acao) ? $acao : null;
