@@ -253,7 +253,7 @@ O Validate retorna TRUE se todos os campos obrigatórios foram preenchidos, se n
 $frm->setVo( $vo );
 ```
 
-Se VO irá pegar cada campo da tela e colocar no atributo do objeto VO correspondente. **ATENÇÃO **o `setVo` só irá funcionar se os nomes dos campos da tela forem iguais aos atributos do VO.
+Se VO irá pegar cada campo da tela e colocar no atributo do objeto VO correspondente. **ATENÇÃO ** o `setVo` só irá funcionar se os nomes dos campos da tela forem iguais aos atributos do VO.
 
 ```php
 $acao = isset($acao) ? $acao : null;
