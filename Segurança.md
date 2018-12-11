@@ -8,7 +8,39 @@ http://localhost/curso/appexemplo_v1.0/modulos/exe_campo_ajuda.php
 
 # Resolvendo o problema do usuário não autorizado
 
-[[Perfis de acesso]]
+Com diversos [[Perfis de acesso]] é preciso verificar se o usuário pode acessar o modulo. Uma sugestão é alterar todos os módulos trocando `$frm->show();` pela linha abaixo
+
+````php
+if ( Acesso::moduloAcessoPermitido($_REQUEST['modulo']) ){
+    $frm->show();
+}
+````
+
+Depois novos métodos devem ser incluídos na classe de acesso
+
+````php
+	/***
+	 * Recebe o $_REQUEST[modulo] e informa se usuario pode acessar ou não o modulo
+	 * @param string $dsUrl
+	 * @throws InvalidArgumentException
+	 * @return boolean
+	 */
+	public static function moduloAcessoPermitido($dsUrl){
+	    $permitido = false;
+	    if(empty($dsUrl)){
+	        throw new InvalidArgumentException('Erro: Modulo não informado');
+	    }else{
+	       $dadosMenu = self::getUserModuloAcesso();
+	       $listDsUrl = ArrayHelper::getArray($dadosMenu, 'DSURL');
+	       $permitido = in_array($dsUrl, $listDsUrl);
+	       if( $permitido==false ){
+	           $permitido = in_array('modulos/'.$dsUrl, $listDsUrl);
+	       }
+	    }
+	    return $permitido;
+	}
+````
+
 
 # Próxima etapa ?
 21 - [[Layout e CSS]]
