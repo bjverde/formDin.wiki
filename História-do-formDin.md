@@ -10,7 +10,12 @@ Com ajuda de:
 
 # A Versão 4 
 
-Criada em 2011 com as ideias dos Livros e do [Adiante FrameWord do Pablo Dall'Oglio](https://www.adianti.com.br/). Desde de 30/11/2011 no Portal do Software Público. Infelizmente o Portal não recebe atualizações :-(
+Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as ideias do [Adiante FrameWork](https://www.adianti.com.br/). Desde de 30/11/2011 no Portal do Software Público. Infelizmente o Portal não recebe atualizações :-(
+
+* 2011 - Agosto. [Iniciando Processo de Disponibilização FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/avaliaspb/solucoes-em-avaliacao/formdin/disponibilizacao-do-formdin/iniciando-processo-de-disponibilizacao-formdin)
+* 2011 - Novembro. [Fica disponível o FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/search/software_infos?selected_categories_id%5B%5D=23&software_type=all)
+O Adiante FrameWork foi [lançado em dezembro de 2012](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
+* 2012 - Dezembro. [O Adiante FrameWork é lançado](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
 
 # A Versão 4.2.x
 Em novembro de 2017 com ajuda do Raphael Rodrigues Cavalcante foi disponibilizada no GitHub e recebeu correções, novidades e melhorias dos exemplos. As grandes novidades são: Arquivos UTF-8, Compatibilidade com PHP 7.2, trabalhar com MS SQL e o SysGen.
