@@ -66,7 +66,15 @@ LoadModule ldap_module modules/mod_ldap.so
 ## LDAP no Debian
 
 1) `sudo a2enmod ldap authnz_ldap`
-2) 
+2) `sudo vim /etc/apache2/apache2.conf` e incluir o que está abaixo
+```
+<Directory /var/www/html>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+```
+3) sudo /etc/init.d/apache2 restart
 
 ## Arquivo `.htaccess` para LDAP
 
