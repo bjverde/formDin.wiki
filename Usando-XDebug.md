@@ -24,13 +24,18 @@ Observação: na link zend_extension pode variar em função do SO e instalaçã
 
 ````INI
 [xdebug]
-zend_extension="D:/wamp/bin/php/php7.2.4/zend_ext/php_xdebug-2.6.0-7.2-vc15.dll"
+zend_extension="D:/wamp/bin/php/php7.2.10/zend_ext/php_xdebug-2.6.1-7.2-vc15.dll"
 
+;Só as duas linhas abaixo são o suficiente para Eclipse e VsCode
 xdebug.remote_enable=On
 xdebug.remote_autostart = on
+
+;Restringindo o acesso
 ; xdebug.remote_host="localhost"
 ; xdebug.remote_port=9000
 ; xdebug.remote_handler="dbgp"
+
+;Informações de Profile
 xdebug.profiler_enable = off
 xdebug.profiler_enable_trigger = Off
 xdebug.profiler_output_name = cachegrind.out.%t.%p
