@@ -25,4 +25,4 @@ Tudo que pode ser feito com [FPDF na versão 1.81](http://www.fpdf.org/) pode se
 * Diversos Scripts prontos http://www.fpdf.org/en/script/index.php
 
 # Próxima etapa ?
-[[15 - Componentes Avançados | Componentes Avançados]]
+[[14 - Componentes Avançados | Componentes Avançados]]
