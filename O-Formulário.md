@@ -343,4 +343,4 @@ Durante o desenvolvimento e manutenção de sistemas é importante saber qual te
 Uma vez com o código aberto deve ser observado no switch de ações qual método é chamado.
 
 # Próxima etapa ?
-[[12 - Relatórios em PDF]]
+12 - [[Relatórios em PDF | Relatórios-em-PDF]]
