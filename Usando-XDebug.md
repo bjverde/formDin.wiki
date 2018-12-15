@@ -27,7 +27,7 @@ Observação: na link zend_extension pode variar em função do SO e instalaçã
 zend_extension="D:/wamp/bin/php/php7.2.10/zend_ext/php_xdebug-2.6.1-7.2-vc15.dll"
 
 ;Só as duas linhas abaixo são o suficiente para Eclipse e VsCode
-xdebug.remote_enable=On
+xdebug.remote_enable = on
 xdebug.remote_autostart = on
 
 ;Restringindo o acesso
