@@ -23,9 +23,9 @@ Na primeira linha temos o include para Core do formDin FrameWork na pasta base. 
 include ('../base/classes/webform/TApplication.class.php');
 ```
 ### Um base único ou um para cada projeto.
-A pasta base tem aproximadamente 35 MB, ter uma única pasta base para todos o projeto terá como vantagem imediata a economia de espaço em disco. Como vantagem adicionar é ter um único ponto para atualizar todos os sistemas. 
+A pasta base tem aproximadamente 19,6 MB, ter uma única pasta base para todos o projeto terá como vantagem imediata a economia de espaço em disco. Como vantagem adicionar é ter um único ponto para atualizar todos os sistemas. 
 
-Ter uma pasta base por projeto dará a flexibilidade de utilizar mais de uma versão do formDin, inclusive utilizar uma versão customizada. O recomendável é não customizar o formDin, assim será mais fácil receber as atualizações.
+Ter uma pasta base por projeto dará a flexibilidade de utilizar mais de uma versão do formDin, inclusive utilizar uma versão customizada. O recomendável é não customizar o formDin, assim será mais fácil receber as atualizações. As customizações devem ser feitas na sua aplicação
 
 
 ## Nasce uma nova aplicação
