@@ -17,6 +17,7 @@ No VS Code:
 1. Clicar no quarto ícone da lateral esquerda (Debug ou CTRL+SHIT+D)
 1. Clicar no ícone da engrenagem ou Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto. Existe diferença da configuração local e remota
 1. "No Configurations" ficará "Listen for XDebug"
+1. Veja abaixo [Como usar o XDebug no VsCode ](Usando-o-VS-Code#como-usar-o-xdebug-no-vscode)
 
 Dica by José Barbosa de Macedo Junior
 
@@ -86,7 +87,7 @@ Dica by José Barbosa de Macedo Junior
 * https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug
 
 
-# Como usar o XDebug
+# Como usar o XDebug no VsCode
 
 1. Em um código PHP, clicar ao lado do número de qualquer linha para adicionar o breakpoint.
 1. Só teclar F5 para iniciar o debug do código. (a barra status vai mudar de azul para laranja). Caminho alternativo: clicar no ícone de Debug depois no play verde
