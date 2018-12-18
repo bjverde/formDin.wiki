@@ -15,7 +15,7 @@ Com essas extensão terá autocomplete do código entre outras opções.
 No VS Code:
 1. Instalar a extensão PHP Extension Pack (Felix Becker), que contém o IntelliSense e o Debugger. Reiniciar o VS Code.
 1. Clicar no quarto ícone da lateral esquerda (Debug ou CTRL+SHIT+D)
-1. Clicar no ícone da engrenagem ou Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto. Existe diferença da configuração local e remota
+1. Clicar no ícone da engrenagem ou Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto. Atenção: existe diferença da configuração do `launch.json` de um um servidor local, para um servidor remoto
 1. "No Configurations" ficará "Listen for XDebug"
 1. Veja abaixo [Como usar o XDebug no VsCode ](Usando-o-VS-Code#como-usar-o-xdebug-no-vscode)
 
