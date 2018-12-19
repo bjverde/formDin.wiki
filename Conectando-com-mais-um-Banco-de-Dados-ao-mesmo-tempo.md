@@ -1,6 +1,10 @@
 No capitulo [[Conectando no Banco de Dados]] vimos como são definidos os parâmetros para conectar em apenas um banco ou conexão default. Nessa situação não precisamos fazer nada, pois o formDin sabe qual conexão de banco usar.
 
-**Atenção** os componentes Autocomplete, Online Search e Autocomplete composto com Online Search usam **APENAS** a conexão default
+**Atenção** os componentes geralmente usam apenas a conexão default. Abaixo uma lista de componentes 
+* combinarSelects
+* Autocomplete
+* Online Search
+* Autocomplete composto com Online Search
 
 # Conectando com mais um Banco de Dados ao mesmo tempo
 Quando temos mais de uma conexão precisamos informar para cada método da [[DAO | Usando DAO e VO]] qual será a conexão usada.
