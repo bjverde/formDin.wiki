@@ -115,7 +115,7 @@ Para configurar a autenticação basta seguir os seguintes passos:
 * o <caminho_aplicacao_servidor> não deve conter espaços em branco. 
 * Exemplo de caminho valido no Windows com Wamp 3.1.0 "D:/wamp/www/autenticacao_arquivo/.htpasswd" 
 
-## Referencias sobre Authenticatiion
+## Referencias sobre Authentication
 
 * [Authentication and Authorization](https://httpd.apache.org/docs/2.4/howto/auth.html)
 * [Tutorial do Apache: arquivos .htaccess](https://httpd.apache.org/docs/2.4/howto/htaccess.html) 
@@ -128,7 +128,7 @@ No formDin você pode pegar as informações do usuário logado usando
 ````php
 $user = ServerHelper::get('PHP_AUTH_USER')
 ````
-
+Depois é só passar o usuário logado para os métodos que irão usar essa informação para fazer algo. Como : autorizar ou não acesso ao sistema, listar as telas por perfil de acesso, gravar os dados com o usuário logado e etc etc. O próximo capitulo irá te ajudar resolver o problema do perfil de acesso.
 
 # Próxima etapa ?
 [[14 - Perfis de acesso | Perfis de acesso]]
