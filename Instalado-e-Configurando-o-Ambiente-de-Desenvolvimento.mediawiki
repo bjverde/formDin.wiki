@@ -12,8 +12,8 @@ Se chegou até aqui provavelmente já sabe PHP. Se não sabe recomendo os links 
 # Coloque a copia do formDin na pasta www do servidor web.
 # Acessar via navegador a pasta http://localhost/formDin/appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
-= Editor de código =
-Escolha um editor de código, existem diversos editores. Entre os gratuitos e/ou open source Recomendo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Eclipse PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
+= Use uma IDE para editor de código =
+No inicio era muito comum o uso de um editor de texto simples para editar o código em PHP. Porém para aumentar a produtividade e facilitar a vida é recomendável usar uma IDE (Integreted Develpment Environment ou ambiente de desenvolvimento integrado). Entre os gratuitos e/ou open source Recomendo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Eclipse PDT] ou [https://code.visualstudio.com/ Visual Studio Code]
 
 Características comuns: 
 * funcionam em windows, linux e mac.
@@ -21,12 +21,18 @@ Características comuns:
 * autocomplete de funções nativas e do formDin
 * validação durante a digitação
 * integração com git.
-* integração com xDebug
+* Facilitar para Debugar e integração com xDebug
 * facilidade para rodar testes do PHPUnit
 
 No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Eclipse Usando o Eclipse] tem varias dicas de como configurar e usar. 
 
 No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-VS-Code Usando o VS Code] tem varias dicas de como configurar e usar. 
+
+== Leitura complementar sobre IDE PHP ==
+* http://cafeinacodificada.com.br/5-ides-fantasticas-para-programar-em-php/
+* https://imasters.com.br/back-end/comparacao-das-melhores-ides-de-php-de-2016-e-2017-para-windows-mac-e-linux
+* https://www.phpclasses.org/blog/post/482-best-php-ide-of-the-year-comparison.html
+* https://www.amarinfotech.com/tools-ides-for-php-development.html
 
 
 = Ambiente Docker  =
