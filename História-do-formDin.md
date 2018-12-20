@@ -37,4 +37,8 @@ Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lan
 
 ## Referencias ao formDin
 * Manual de procedimento em Agrotóxico de 2009, apresenta as telas feitas em formDin, acessado em 20/12/2018 - https://pt.slideshare.net/nataliafernandes/manual-de-procedimento-agrotoxicos-ibama-2009-11
-* Manual do SIBIO, 3Ed 2010, paginas 25 e 26 acessado em 20/12/2018 - http://www.icmbio.gov.br/parnachapadadosveadeiros/images/stories/MANUAL_SISBIO/manual1.pdf
+* Manual do SIBIO, 3Ed 2010, paginas 25 e 26, acessado em 20/12/2018 - http://www.icmbio.gov.br/parnachapadadosveadeiros/images/stories/MANUAL_SISBIO/manual1.pdf
+* Manual do SIBIO, 4Ed 2015, acessado em 20/12/2018 - http://www.icmbio.gov.br/portal/images/stories/servicos/manual.pdf
+* http://edmarmoretti.blogspot.com/2012/04/formularios-com-formdin.html
+* https://pt.scribd.com/document/204774715/Criando-Um-CRUD-Com-FormDin-V1-3
+* https://servicos.ibama.gov.br/ctf/manual/html/200200.htm
