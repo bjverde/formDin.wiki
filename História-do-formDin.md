@@ -4,7 +4,7 @@ Criado em 2004 por Luís Eugênio Barbosa para aumentar a velocidade de desenvol
 
 Com ajuda de:
 * Andries Jan Algera
-* Anisio Alcantara
+* Anísio Silva de Alcântara
 * Gustavo Henrique Oliveira Paiva 
 * [Josiane Santos](https://br.linkedin.com/in/josianessantos)
 * [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
