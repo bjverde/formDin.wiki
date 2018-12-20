@@ -1,10 +1,13 @@
 Criado em 2004 por Luís Eugênio Barbosa para aumentar a velocidade de desenvolvimento no IBAMA. 
 
+![Foto do Luís Eugênio Barbosa](https://avatars2.githubusercontent.com/u/2338890?s=460&v=4)
+
 Com ajuda de:
 * Andries Jan Algera
 * Gustavo Henrique Oliveira Paiva 
-* Josiane Santos
-* Rafael Roque de Mello
+* [Josiane Santos](https://br.linkedin.com/in/josianessantos)
+* [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
+![Foto do Rafael Roque de Mello](https://media.licdn.com/dms/image/C5603AQEmAMmT72R1Vw/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=44jkIHlSa9AUTmlur70mXoz47YUGBmxscSY7vLQI9Xs)
 * Renato Gomes Fuscaldi
 
 
