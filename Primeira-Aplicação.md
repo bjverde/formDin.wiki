@@ -6,14 +6,16 @@ Esse capitulo irá te ajudar criar uma aplicação do zero, passando por cada et
 * appexemplo_v2.5 - Mesmo sistema que a versão 2.0 só que com o todo controle de acesso e segurança.
 
 # Criando a Primeira Aplicação
-[Baixe o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin) e descompacte na pasta formDin_exemplo dentro do seu servidor web.
+[Baixe o formDin](https://github.com/bjverde/formDin/wiki/Baixando-o-formDin) e descompacte na pasta **`formDin`** dentro do seu servidor web. Exemplos:
 
-Considerando que os passos acima foram executados com sucesso, vamos dar um exemplo de como criar uma aplicação simples, com um menu e um formulário de entrada de dados, somente a título de demonstração.
-Crie um diretório chamado `appteste/` dentro da pasta `formDin`.
+* Se está usando Wamp com Windows ficará `d:\wamp\www\formDin`
+* Se está usando Apache com Linux ficará `\var\www\formDin` (geralmente Debian \ Ubuntu)
+
+Considerando que os passos acima foram executados com sucesso, é hora de criar uma aplicação simples para demonstração. Terá menu, um formulário de entrada de dados. Crie um diretório chamado `appteste/` dentro da pasta `formDin`.
 
 **ATENÇÃO**: Arquivos e pastas devem ser criados com mesma estrutura de caracteres maiúsculos e minúsculos. Esse cuidado evitará problemas com servidores Linux / Unix / Mac
 
-A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o sysgen terá appteste.
+A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o `sysgen` terá `appteste`e será `formDin` e não `formDin_exemplo`
 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
 
