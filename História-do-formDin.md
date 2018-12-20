@@ -17,6 +17,9 @@ Com ajuda de:
 
 Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as ideias do [Adiante FrameWork](https://www.adianti.com.br/). Desde de 30/11/2011 no Portal do Software Público. Infelizmente o Portal não recebe atualizações :-(
 
+![Pablo Dall'Oglio](https://cache.skoob.com.br/local/images//WoCrBjCJ_hnvqSDSkYYnpUg6srk=/200x/center/top/smart/filters:format(jpeg)/https://skoob.s3.amazonaws.com/autores/13880/13880SK1454440922G.jpg)
+![Capa do Livro PHP POO](https://images-na.ssl-images-amazon.com/images/I/41hdpFDpNOL.jpg)
+
 * 2011 - Agosto. [Iniciando Processo de Disponibilização FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/avaliaspb/solucoes-em-avaliacao/formdin/disponibilizacao-do-formdin/iniciando-processo-de-disponibilizacao-formdin)
 * 2011 - Novembro. [Fica disponível o FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/search/software_infos?selected_categories_id%5B%5D=23&software_type=all)
 O Adiante FrameWork foi [lançado em dezembro de 2012](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
