@@ -1,6 +1,6 @@
 # Index.php
 
-Tudo na vida começa do inicio, então vamos fazer assim. Toda aplicação feita com formDin inicia no `index.php` na raiz do projeto. Esse arquivo irá carregar o framework, o menu e por consequência seus módulos.
+Tudo na vida começa do inicio !! Toda aplicação feita com formDin inicia no `index.php` na raiz do projeto. Esse arquivo irá carregar o framework, o menu e por consequência seus módulos (telas).
 
 ```php
 <?php
