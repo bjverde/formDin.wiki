@@ -4,13 +4,18 @@ Criado em 2004 por Luís Eugênio Barbosa para aumentar a velocidade de desenvol
 
 Com ajuda de:
 * Andries Jan Algera
+* Anisio Alcantara
 * Gustavo Henrique Oliveira Paiva 
 * [Josiane Santos](https://br.linkedin.com/in/josianessantos)
 * [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
+
 ![Foto do Rafael Roque de Mello](https://media.licdn.com/dms/image/C5603AQEmAMmT72R1Vw/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=44jkIHlSa9AUTmlur70mXoz47YUGBmxscSY7vLQI9Xs)
 
 * Renato Gomes Fuscaldi
 
+# Alguns sistema feitos com formDin
+* ConsultaGP - https://consultagp.planejamento.gov.br/
+* Manual de procedimento em Agorotoximo de 2009 - https://pt.slideshare.net/nataliafernandes/manual-de-procedimento-agrotoxicos-ibama-2009-11
 
 # A Versão 4 
 
