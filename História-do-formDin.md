@@ -14,8 +14,10 @@ Com ajuda de:
 * Renato Gomes Fuscaldi
 
 # Alguns sistema feitos com formDin
-* ConsultaGP - https://consultagp.planejamento.gov.br/
-* Manual de procedimento em Agorotoximo de 2009 - https://pt.slideshare.net/nataliafernandes/manual-de-procedimento-agrotoxicos-ibama-2009-11
+* ConsultaGP, acessado em 20/12/2018 - https://consultagp.planejamento.gov.br/
+* Postos União - Extranet, acessado em 20/12/2018 - http://www.postosuniao.com.br/extranet/
+* Postos União - Fazenda, acessado em 20/12/2018 - http://www.postosuniao.com.br/fazenda/
+* o Manual de procedimento em Agrotóxico de 2009, apresenta as telas feitas em formDin - https://pt.slideshare.net/nataliafernandes/manual-de-procedimento-agrotoxicos-ibama-2009-11
 
 # A Versão 4 
 
