@@ -19,7 +19,7 @@ A estrutura de pasta ficará semelhante a imagem abaixo. No lugar o `sysgen` ter
 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
 
-Nessa estrutura de pasta teremos uma pasta base única para varias aplicações. É possível ter uma pasta base por aplicação isso é uma escolha individual para resolver seu problema.
+Procure manter essa estrutura, no futuro poderá rever.
 
 Crie as pastas
 * includes
