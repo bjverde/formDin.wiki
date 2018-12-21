@@ -15,9 +15,12 @@ Esse capitulo apresenta algumas informações técnicas básica sobre o formDin.
 
 
 
-# Importância de Usar PHP 7.2.X
+# Importância de Usar PHP 7.3.X
 
-* Procure usar a versão 7.2.X por questões de atualizações e segurança. http://php.net/supported-versions.php
+Procure usar a versão 7.3.X por questões de desempenho e atualizações de segurança. 
+
+* Site oficial sobre o suporte - http://php.net/supported-versions.php
+* Novidades do PHP 7.3 e desempenho - https://king.host/blog/2018/12/php-7-3-disponivel/
 * PHP 7: até 9 vezes mais rápido que o PHP 5.6 - https://imasters.com.br/back-end/php-7-ate-9-vezes-mais-rapido-que-o-php-5-6
 * Os Benchmarks Definitivos para PHP 5.6, 7.0, 7.1, 7.2 & HHVM (2018) - https://kinsta.com/pt/blog/php-7-hhvm-benchmarks/
 * Performance e velocidade no PHP7, vale apena migrar? - https://www.isbrasil.info/blog/performance-e-velocidade-no-php7-vale-apena-migrar.html
