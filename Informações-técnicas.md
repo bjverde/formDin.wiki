@@ -15,9 +15,9 @@ Esse capitulo apresenta algumas informações técnicas básica sobre o formDin.
 
 
 
-# Importância de Usar PHP 7.3.X
+# Importância de atualizar o PHP
 
-Procure usar a versão 7.3.X por questões de desempenho e atualizações de segurança. 
+**Procure usar a versão 7.3.X** por questões de desempenho e atualizações de segurança. 
 
 * Site oficial sobre o suporte - http://php.net/supported-versions.php
 * Novidades do PHP 7.3 e desempenho - https://king.host/blog/2018/12/php-7-3-disponivel/
