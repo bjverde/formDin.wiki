@@ -6,7 +6,10 @@ Com ajuda de:
 * Andries Jan Algera
 * Anísio Silva de Alcântara
 * Gustavo Henrique Oliveira Paiva 
-* [Josiane Santos](https://br.linkedin.com/in/josianessantos)
+* [Josiane Sampaio dos Santos](https://br.linkedin.com/in/josianessantos)
+
+![Foto da Josiane Sampaio dos Santos](https://media.licdn.com/dms/image/C4E03AQH9rk4hPQ7DYA/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=CTQTue3Aa08aQyED58I5yhugJrQ1CYUh8VIxtGuByC4)
+
 * [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
 
 ![Foto do Rafael Roque de Mello](https://media.licdn.com/dms/image/C5603AQEmAMmT72R1Vw/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=44jkIHlSa9AUTmlur70mXoz47YUGBmxscSY7vLQI9Xs)
