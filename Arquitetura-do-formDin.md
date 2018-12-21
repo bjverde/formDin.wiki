@@ -63,6 +63,7 @@ Informações sobre o composer
 * https://tableless.com.br/composer-para-iniciantes/
 * http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
 * http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
+* https://king.host/blog/2018/02/composer-o-que-e-como-instalar-como-usar/
 
 ## Composer - comandos básicos
 
