@@ -50,6 +50,7 @@ Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lan
 
 
 ## Referencias ao formDin
+* ZANETTI, Márcia Cristina Valle. Capacidade de Inovação no Desenvolvimento de Software Livre/Público. 2016. Tese de Doutorado. PUC-Rio. Acessado em 06/01/2019 - http://www2.dbd.puc-rio.br/pergamum/tesesabertas/1221728_2016_completo.pdf. Paginas 93, 100, 101, 151, 170, 215
 * Manual de procedimento em Agrotóxico de 2009, apresenta as telas feitas em formDin, acessado em 20/12/2018 - https://pt.slideshare.net/nataliafernandes/manual-de-procedimento-agrotoxicos-ibama-2009-11
 * Manual do SIBIO, 3Ed 2010, paginas 25 e 26, acessado em 20/12/2018 - http://www.icmbio.gov.br/parnachapadadosveadeiros/images/stories/MANUAL_SISBIO/manual1.pdf
 * Manual do SIBIO, 4Ed 2015, acessado em 20/12/2018 - http://www.icmbio.gov.br/portal/images/stories/servicos/manual.pdf
