@@ -56,6 +56,8 @@ Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o
 # Alterar a versão do PHP. Click esquerdo no wamp > PHP > versão > escolher 7.1.9
 # É altamente recomendável verificar se o XDebug está ligado.
 
+Tutorial em vídeo para instalar o WampServer
+https://www.youtube.com/watch?v=fupmd0W1wtE
 
 == Conectar no Microsoft  SQL Server, instalar o Driver 4.3 da ==
 Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
