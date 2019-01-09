@@ -1,5 +1,8 @@
 Nesse capitulo vamos entender o funcionamento básico do menu.
 
+A Imagem abaixo é um link para YouTube sobre o curso de FormDin a parte de Menu
+[![Video Youtube - Curso formDin parte 4 - Menu](http://img.youtube.com/vi/fHnN5GIQxbk/0.jpg)](http://www.youtube.com/watch?v=fHnN5GIQxbk "Video Youtube - Curso formDin parte 4 - Menu")
+
 Vamos utilizar como exemplo o arquivo [`appexemplo_v1.0/includes/menu.php`](https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/includes/menu.php) que é o menu da Aplicação de Exemplo 1.
 ![Menu Appev1 ](https://raw.githubusercontent.com/bjverde/formDin/8ec088e2bc4ed527c9bd7d772cefadbe91859bdc/documents/img/appv1_menu.png)
 
