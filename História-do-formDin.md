@@ -40,9 +40,8 @@ Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lan
 1. Postos União - Extranet, acessado em 20/12/2018 - http://www.postosuniao.com.br/extranet/
 1. Postos União - Fazenda, acessado em 20/12/2018 - http://www.postosuniao.com.br/fazenda/
 1. SisBio do ICMBio, versão antiga, acessado em 20/12/2018 - https://www.ibama.gov.br/sisbio/sistema/
-1. CBM-SC, acessado em novembro 2017 - http://aplicativosweb.cbm.sc.gov.br/sifar/
-1. CBM-SC, acessado em novembro 2017 - http://aplicativosweb.cbm.sc.gov.br/sicad/
-1. CBM-SC, acessado em novembro 2017 - https://aplicativosweb.cbm.sc.gov.br/sicad_ext/
+1. CBM-SC, SICAD e SIFAR acessado 16/01/2019 - https://sicad.cbm.sc.gov.br/
+1. CBM-SC, Brigadista acessado 16/01/2019 - https://sicad.cbm.sc.gov.br/index_ext.php
 1. MPDFT, sistema interno - Banco de Projetos
 1. MPDFT, sistema interno - Diário Eletrônico parte administrativa
 1. MPDFT, sistema interno - Requisição de Vm
