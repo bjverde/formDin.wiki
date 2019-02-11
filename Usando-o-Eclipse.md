@@ -8,6 +8,7 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 1. No campo  Project Name informa formDin e clicar Next, depois finesh
 1. Com o projeto criado, no titulo clicar com botão direito Propriedades ( ou alt+enter)
 1. Clicar em Resoucer, na caixa Text File encoding escolha UTF-8
+1. Para respeitar a PSR-2, usar espaços e não usar TAB. Menu > Windows > Preferences. Na janela clicar em Editor > Text Editor. Diplayed tab with = 4 e marcar "Insertt spaces for tabs"
 
 
 # Configurando PHP e XDebug
