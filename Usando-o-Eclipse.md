@@ -6,9 +6,9 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 1. Na Aba Project Explorer clicar com botão direito New.. > Project
 1. Na Janela selecionar PHP Project
 1. No campo  Project Name informa formDin e clicar Next, depois finesh
-1. Com o projeto criado, no titulo clicar com botão direito Propriedades ( ou alt+enter)
-1. Clicar em Resoucer, na caixa Text File encoding escolha UTF-8
-1. Para respeitar a PSR-2, usar espaços e não usar TAB. Menu > Windows > Preferences. Na janela clicar em Editor > Text Editor. Diplayed tab with = 4 e marcar "Insertt spaces for tabs"
+1. Com o projeto criado, no titulo clicar com botão direito Propriedades. Não uso o alt+enter
+1. Clicar em Resoucer, na caixa Text File encoding escolha UTF-8. Em New Text File informe Unix. A Justificativa é respeitar a [PSR-2](https://www.php-fig.org/psr/psr-2/)
+1. Para respeitar a [PSR-2](https://www.php-fig.org/psr/psr-2/), usar espaços e não usar TAB. Menu > Windows > Preferences. Na janela clicar em Editor > Text Editor. Diplayed tab with = 4 e marcar "Insertt spaces for tabs"
 
 
 # Configurando PHP e XDebug
