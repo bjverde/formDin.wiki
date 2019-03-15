@@ -1,7 +1,15 @@
 Para os padrões atuais o Layout e o CSS do formDin não é tão ou moderno. Pois não é responsivo ou apresenta o Layout padrão BootStrap ou Angular Material.
 
-[Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do Layout apresenta alguns exemplos.
+Veja exemplos de alteração do Layout em [Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do Layout apresenta alguns exemplos.
 
+
+Com a versão [4.2.3](https://github.com/bjverde/formDin/releases/tag/v4.2.3) diversas melhorias foram feitas na questão do CSS. Com a versão [4.3.0](https://github.com/bjverde/formDin/releases/tag/v4.3.00) o modo responsivo virou o modo padrão. 
+
+Algumas melhorias no CSS
+* TApplication->setResponsiveMode = Por padrão = TRUE e tem CSS com @Media
+* TApplication->setCssFileFormDefault = Possibilita aplicar o mesmo CSS para todos os forms de um só vez.
+* Heard and Footer agora são apenas DIV sem tabelas.
+* Diversos métodos agora estão deprecated como por exemplo o que seta a largura da tela (veja setResponsiveMode)
 
 # Próxima etapa ?
 22 - [[Arquitetura do FormDin]]
