@@ -68,12 +68,12 @@ Informações sobre o composer
 ## Composer - comandos básicos
 
 install
-` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
+`D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar install`
 
 
 Update
-`D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar install`
+`D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar update`
 
 
 pronto para a Produção
-` D:/wamp/bin/php/php7.1.9/php.exe D:/wamp/bin/php/composer1.6.5/composer.phar dump-autoload --optimize`
+` D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar dump-autoload --optimize`
