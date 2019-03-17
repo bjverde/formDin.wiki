@@ -12,4 +12,4 @@ Algumas melhorias no CSS
 * Diversos métodos agora estão deprecated como por exemplo o que seta a largura da tela (veja setResponsiveMode)
 
 # Próxima etapa ?
-22 - [[Arquitetura do FormDin]]
+22 - [[API REST]]
