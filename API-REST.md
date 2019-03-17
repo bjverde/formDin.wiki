@@ -9,5 +9,12 @@ Para facilitar o funcionamento do REST foi escolhido o Slim frameWork por se mai
 1. 
 
 
+
+# Links de referencia 
+* http://www.slimframework.com/docs/
+* http://www.devfuria.com.br/php/hello-world-com-slimframework/
+* https://tableless.com.br/php-slim-framework/
+* https://imasters.com.br/back-end/aprenda-a-usar-o-restful-com-php-e-slim-framework
+
 # Próxima etapa ?
 23 - [[Arquitetura do FormDin]]
