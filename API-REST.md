@@ -4,6 +4,10 @@ O FormDin ainda não está completa a parte de REST. Esse documento está em con
 
 Para facilitar o funcionamento do REST foi escolhido o Slim frameWork por se mais simples que o Lumine e apresentar um menor incompatibilidade. 
 
+1. O SLIM está na pasta VENDOR do base. Não precisa se preocupar em incluir.
+1. Habilite o [mod_rewrite do Apache](http://www.devfuria.com.br/linux/apache-habilitar-mod_rewrite-no-apache-mod/)
+1. 
+
 
 # Próxima etapa ?
 23 - [[Arquitetura do FormDin]]
