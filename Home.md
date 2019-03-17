@@ -62,6 +62,7 @@ O FormDin ficou congelado por alguns anos sem melhorias ou correções, a versã
 1. [[Automatizando a criação de aplicação | Automatizando-a-criação-de-aplicação]]
 1. [[Segurança]]
 1. [[Layout e CSS]]
+1. [[API REST]]
 1. [[Arquitetura do FormDin | Arquitetura-do-formDin]]
 1. [[Versões e versionamento | Versões-e-versionamento]]
 1. [[Usando o Eclipse | Usando-o-Eclipse]]
