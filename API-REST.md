@@ -8,6 +8,14 @@ A escolha do Slim frameWork aconteceu por se mais simples que o Lumine e apresen
 1. Habilite o mod_rewrite do Apache
 1. Utilize o SysGen para gerar a primeira versão da API
 
+# Resultado gerado pelo SysGen
+
+Todas as API gerados no SysGen seguem o padrão
+
+`http://seu.domino/nome_sistema/api/nome_tabela`
+
+O nome da tabela sempre será em minúsculo !!
+
 # Habilitar mod_rewrite no Apache
 
 ## Windows + WAMP 3.+
