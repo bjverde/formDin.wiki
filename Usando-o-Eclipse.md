@@ -55,5 +55,5 @@ Esse procedimento será utilizado em vários outros procedimentos.
 1. Clicar com botão direito na pasta que contem os testes unitários
 1. RUN AS > PHPunit Test ou ALT+SHIT+X, U
 
-
+Se tudo deu certo deverá aparecer uma imagem semelhante a imagem abaixo
 ![PHPUnit Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2018/march/images/image3.png)
