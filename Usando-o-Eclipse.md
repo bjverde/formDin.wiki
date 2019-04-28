@@ -44,9 +44,16 @@ Esse procedimento será utilizado em vários outros procedimentos.
 * https://www.vivaolinux.com.br/artigo/Debugando-aplicacoes-PHP-com-Xdebug-e-Eclipse-PDT/
 
 # Configurando PHPUnit
-**[[pré-requisito ter o PHPUnit instalado e configurado | Usando-o-PHPUnit]].**
+**[[pré-requisito ter o PHPUnit instalado e configurado | Usando-o-PHPUnit]].** Lembrando os procedimentos abaixo funcionam com PHPUnit instalado via PHAR, não foi testado com a instalação via composer e nem em ambiente em Docker.
 
-1. 
+1. [[Verifique se já fez as configurações iniciais | Usando-o-Eclipse#configurando-as-preferenciais-do-php-no-eclipse]]
+1. Na Janela de preferência PHP > Tools > PHPUnit
+1. Informe o caminho do arquivo PHAR 
 
 
 # Como usar o PHPUnit modo básico 
+1. Clicar com botão direito na pasta que contem os testes unitários
+1. RUN AS > PHPunit Test ou ALT+SHIT+X, U
+
+
+![PHPUnit Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2018/march/images/image3.png)
