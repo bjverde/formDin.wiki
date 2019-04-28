@@ -24,14 +24,14 @@ Ultima versão do diagrama do fluxo de chamada do formulário.
 ![Fluxo formDin](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo_v2.png)
 
 # Estrutura de pastas por tamanho
-A lista abaixo foi feita com base nos dados do formDin 4.2.6-alpha. A lista mostra apenas algumas pasta
+A lista abaixo foi feita com base nos dados do formDin 4.5.2-alpha. A lista mostra apenas algumas pasta
 
-* base/js  13,3 MB
+* base/js  12,5 MB
 * base/js/ckeditor 6,1 MB
 * base/js/jquery 3,6 MB
 * base/js/OpenLayers 1,0 MB
+* base/vendor 4,1 MB
 * base/classes 2,3 MB
-* base/vendor 2,0 MB
 
 # Principais classes PHP do formDin, por tamanho
 A lista abaixo mostra as principais classes do formDin por tamanho.
@@ -60,28 +60,3 @@ Todas as classes visuais derivam de **TElement** então qualquer elemento visual
 * setClass - para setar a classes csss
 * getClass
 * setCss - para setar um propriedade css
-
-
-
-# Composer - O Gerenciamento de dependências
-Composer é uma ferramenta para gerenciamento de dependências para o PHP que vem ganhando espaço e se tornando cada vez mais indispensável. Está na lista de dicas do [PHP DO JEITO CERTO](http://br.phptherightway.com/)
-
-Informações sobre o composer
-* https://getcomposer.org/
-* https://tableless.com.br/composer-para-iniciantes/
-* http://desenvolvimentoparaweb.com/php/composer-a-evolucao-php/
-* http://desenvolvimentoparaweb.com/php/composer-php-5-macetes/
-* https://king.host/blog/2018/02/composer-o-que-e-como-instalar-como-usar/
-
-## Composer - comandos básicos
-
-install
-`D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar install`
-
-
-Update
-`D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar update`
-
-
-pronto para a Produção
-` D:/wamp/bin/php/php7.2.14/php.exe D:/wamp/bin/composer/composer.phar dump-autoload --optimize`
