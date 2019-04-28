@@ -24,7 +24,7 @@ Ultima versão do diagrama do fluxo de chamada do formulário.
 ![Fluxo formDin](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/fluxo_v2.png)
 
 # Estrutura de pastas por tamanho
-A lista abaixo foi feita com base nos dados do formDin 4.5.2-alpha. A lista mostra apenas algumas pasta
+A lista abaixo foi feita com base nos dados do formDin [v4.5.2](https://github.com/bjverde/formDin/releases/tag/v4.5.2). A lista mostra apenas algumas pasta
 
 * base/js  12,5 MB
 * base/js/ckeditor 6,1 MB
