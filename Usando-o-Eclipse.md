@@ -1,21 +1,29 @@
 Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](https://www.eclipse.org/pdt/) para desenvolver. Em junho de 2018 foi disponibilizado para [Download Eclipse PDT Photon](https://www.eclipse.org/pdt/), todas as dicas e procedimentos são para essa versão do Eclipse. Provavelmente deve funcionar com versões mais antigas
 
+
+# Configurando as preferenciais do PHP no Eclipse
+Esse procedimento será utilizado em vários outros procedimentos.
+
+1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
+1. Clicar em Add, se tiver apenas uma versão do PHP (maioria dos casos). Clicar em Search, se tiver mais de uma. Aponta para o diretório que tem executável.
+1. Recomendo selecionar a versão mais nova CGI
+
+
 # Criando o Projeto
 1. Vc já clonou o formDin na pasta www do servidor web.
 1. Na Perspectiva PHP (Menu > Windows > Perspective > Open > PHP )
 1. Na Aba Project Explorer clicar com botão direito New.. > Project
 1. Na Janela selecionar PHP Project
 1. No campo  Project Name informa formDin e clicar Next, depois finesh
-1. Com o projeto criado, no titulo clicar com botão direito Propriedades. Não uso o alt+enter
+1. Com o projeto criado, no titulo clicar com botão direito Propriedades. Não use o alt+enter
 1. Clicar em Resoucer, na caixa Text File encoding escolha UTF-8. Em New Text File informe Unix. A Justificativa é respeitar a [PSR-2](https://www.php-fig.org/psr/psr-2/)
 1. Para respeitar a [PSR-2](https://www.php-fig.org/psr/psr-2/), usar espaços e não usar TAB. Menu > Windows > Preferences. Na janela clicar em Editor > Text Editor. Diplayed tab with = 4 e marcar "Insertt spaces for tabs"
 
 
 # Configurando PHP e XDebug
-1. [[Configure o XDebug | Usando-XDebug]]
-1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
-1. Clicar em Add, se tiver apenas uma versão do PHP (maioria dos casos). Clicar em Search, se tiver mais de uma. Aponta para o diretório que tem executável.
-1. Recomendo selecionar a versão mais nova CGI
+**[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
+
+
 1. Clicar duas vezes, ir na aba Debugger
 1. Escolher XDebug
 1. Clicar OK
@@ -30,9 +38,15 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 1. Vá ao navegador e rode o que deseja debugar
 1. Nesse instante o Eclipse deverá piscar informando que vai mudar para o modo debug
 
-
-
 # Links de referencia 
 * https://imasters.com.br/back-end/xdebug-instalacao-configuracao-e-utilizacao-com-wamp-server
 * https://imasters.com.br/back-end/xdebug-debugger-para-php-rodando-100
 * https://www.vivaolinux.com.br/artigo/Debugando-aplicacoes-PHP-com-Xdebug-e-Eclipse-PDT/
+
+# Configurando PHPUnit
+**[[pré-requisito ter o PHPUnit instalado e configurado | Usando-o-PHPUnit]].**
+
+1. 
+
+
+# Como usar o PHPUnit modo básico 
