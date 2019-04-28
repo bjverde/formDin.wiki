@@ -44,7 +44,7 @@ Esse procedimento será utilizado em vários outros procedimentos.
 * https://www.vivaolinux.com.br/artigo/Debugando-aplicacoes-PHP-com-Xdebug-e-Eclipse-PDT/
 
 # Configurando PHPUnit
-**[[pré-requisito ter o PHPUnit instalado e configurado | Usando-o-PHPUnit]].** Lembrando os procedimentos abaixo funcionam com PHPUnit instalado via PHAR, não foi testado com a instalação via composer e nem em ambiente em Docker.
+**[[pré-requisito ter o PHPUnit instalado e configurado | Usando-o-PHPUnit]].** Lembrando o procedimento abaixo funcionam com PHPUnit instalado via PHAR, não foi testado com a instalação via composer e nem em ambiente em Docker. Tudo foi testado em abril de 2019 com PHP 7.2.14 e PHPUnit 7.2.4
 
 1. [[Verifique se já fez as configurações iniciais | Usando-o-Eclipse#configurando-as-preferenciais-do-php-no-eclipse]]
 1. Na Janela de preferência PHP > Tools > PHPUnit
