@@ -12,6 +12,7 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 
 
 # Configurando PHP e XDebug
+1. [[Configure o XDebug | Usando-XDebug]]
 1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
 1. Clicar em Add, se tiver apenas uma versão do PHP (maioria dos casos). Clicar em Search, se tiver mais de uma. Aponta para o diretório que tem executável.
 1. Recomendo selecionar a versão mais nova CGI
