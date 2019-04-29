@@ -44,6 +44,11 @@ A lista abaixo mostra as principais classes do formDin por tamanho.
 * base/classes/webform/TLayout.class.php 39,3 KB
 * base/classes/webform/TElement.class.php 36,4 KB
 
+Resultado do PHPUnit mostrando a quantidade de linhas de código 
+![Resultado do PHPUnit](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/phpunit_lines_201904271823.png)
+
+![Risdo do Projeto](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/phpunit_project_risk_201904271823.png)
+
 # Classes Visuais
 
 As classes abaixo são responsáveis por gerar os elementos visuais
