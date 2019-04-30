@@ -26,3 +26,6 @@ Aprendendo formDin em etapas
 1. [[Usando o Eclipse | Usando-o-Eclipse]]
 1. [[Usando o VS Code | Usando-o-VS-Code]]
 1. [[História do formDin]]
+1. [[Usando PHPUnit para fazer testes unitários | Usando-o-PHPUnit]]
+1. [[Usando Composer | Usando-o-Composer]]
+1. [[Usando Docker | Usando-o-Docker]]
