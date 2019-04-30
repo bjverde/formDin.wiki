@@ -103,5 +103,10 @@ Para
 	</Directory>
 </VirtualHost>
 </pre>
+
+= Link Relacionados =
+
+[[ Autenticando-o-usuário | Para saber informações sobre autenticação do usuário via senha em banco e/ou via LDAP, clique aqui]]
+
 = Próxima etapa ? =
 [[Usando-XDebug | 3 - Usando XDebug]]
