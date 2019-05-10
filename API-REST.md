@@ -2,7 +2,9 @@ Essa parte está em construção
 
 O FormDin tem a funcionalidade de APIs REST, que são criadas utilizando o Slim FrameWork. Esse documento está em construção junto com a funcionalidade.
 
-A escolha do Slim frameWork aconteceu por se mais simples que o Lumine e apresentar uma menor incompatibilidade com o FormDin 4. Talvez em versões futuras isso mude. 
+A escolha do [Slim Framework](http://www.slimframework.com/) aconteceu por se mais simples que o [Lumen do Laravel](https://lumen.laravel.com/) e apresentar uma menor incompatibilidade com o FormDin 4. Talvez em versões futuras isso mude. 
+
+Se você não conhece nada sobre o [Slim Framework](http://www.slimframework.com/), no final tem vários links de referencia. Porém o destaque especial são as vídeos aulas do Renan Vieira Lima
 
 1. O SLIM está na pasta VENDOR do base. Não precisa se preocupar em incluir.
 1. Habilite o mod_rewrite do Apache
