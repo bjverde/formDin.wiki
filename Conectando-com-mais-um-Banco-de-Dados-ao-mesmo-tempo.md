@@ -26,6 +26,31 @@ Abaixo um código de exemplo, onde uma classe DAO utiliza outra conexão diferen
 
 Uma boa pratica é concentrar todas as configurações em um único ponto. Veja mais informações em [[ Usando arquivo de configuração ou arquivo INI. | Conectando-com-mais-um-Banco-de-Dados-ao-mesmo-tempo#usando-arquivo-de-configuração-ou-arquivo-ini ]], o método `ServidorConfig::getInstancia()->getPerfilAcesso()` procura fazer isso.
 
+````php
+    private $tpdo = null;
+
+    public function __construct() {
+        $tpdo = New TPDOConnectionObj();
+        $tpdo->setDBMS(DBMS_MYSQL);
+        $tpdo->setHost('127.0.0.1');
+        $tpdo->setDataBaseName('form_exemplo');
+        $tpdo->setUsername('form_exemplo');
+        $tpdo->setPassword('123456');
+        $tpdo->connect();
+        $this->setTPDOConnection($tpdo);
+    }
+    public function getTPDOConnection()
+    {
+        return $this->tpdo;
+    }
+    public function setTPDOConnection($TPDOConnection)
+    {
+        $this->tpdo = $TPDOConnection;
+    }
+````
+
+
+
 O método `getInfoConnect()` recebe as informações e disponibiliza para a DAO.
 ````php
     public static function getInfoConnect() {
