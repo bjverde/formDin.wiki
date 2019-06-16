@@ -6,7 +6,7 @@ O Grid é o componente mais complexo e poderoso do formDin. O Gride Avançado en
 
 # Grid simples
 O Grid simples foi explicado no capitulo [[Grid Básico | Grid-Básico]]
-#Grid ações
+# Grid ações
 Como foi visto no [[Grid Básico | Grid-Básico]] já vem com os botões alterar e excluir. Esses botões ou qualquer outro dependem do método `$gride->setUpdateFields($mixUpdateFields);`
 # Grid com paginação
 ## Paginação de tela
