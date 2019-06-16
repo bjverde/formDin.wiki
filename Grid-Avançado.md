@@ -14,6 +14,12 @@ Como foi visto no [[Grid Básico | Grid-Básico]] já vem com os botões alterar
 # Grid com campos
 ## Check
 
+Exemplo da tela
+http://localhost/formDin/appexemplo_v1.0/index.php?modulo=grid/exe_gride_field01_check.php
+
+Exemplo do código
+https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride_field01_check.php
+
 # Grid desenhado
 
 
