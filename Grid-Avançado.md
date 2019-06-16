@@ -1,4 +1,8 @@
-O Grid é o componente mais complexo e poderoso do formDin. O Gride Avançado engloba uma serie de recursos tais como:
+O Grid é o componente mais complexo e poderoso do formDin. 
+
+**Lembrando aplicação APPV1 contem diversos exemplos das funcionalidades**. 
+
+O Gride Avançado engloba uma serie de recursos tais como:
 
 * ações diferentes do alterar e incluir
 * paginação
@@ -22,10 +26,13 @@ $gride->addbutton('Alterar', $gride->getId() .'_alterar', null, null, null, 'alt
 $gride->addButton('Excluir', $gride->getId() .'_excluir', null, 'fwGridConfirmDelete()', null, 'lixeira.gif', null, 'Excluir' );
 $gride->addButton('Detalhes', null, null, 'openModal(ICODIGO,ICODIGO)');
 ```
-
 Exemplo está 
-Tela : http://localhost/formDin/appexemplo_v1.0/index.php?modulo=grid/exe_gride_draw_04.php
-Código: https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride_draw_04.php
+* Tela: http://localhost/formDin/appexemplo_v1.0/index.php?modulo=grid/exe_gride_draw_04.php
+* Código: https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride_draw_04.php
+
+Outro exemplo está 
+* Tela: http://localhost/formDin/appexemplo_v1.0/index.php?modulo=modulos/grid/exe_gride07.php
+* Código: https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride07.php
 
 # Grid com paginação
 ## Paginação de tela
@@ -33,11 +40,9 @@ Código: https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/
 # Grid com campos
 ## Check
 
-Exemplo da tela
-http://localhost/formDin/appexemplo_v1.0/index.php?modulo=grid/exe_gride_field01_check.php
-
-Exemplo do código
-https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride_field01_check.php
+Exemplo 
+* Tela: http://localhost/formDin/appexemplo_v1.0/index.php?modulo=grid/exe_gride_field01_check.php
+* Código: https://github.com/bjverde/formDin/blob/master/appexemplo_v1.0/modulos/grid/exe_gride_field01_check.php
 
 # Grid desenhado
 
