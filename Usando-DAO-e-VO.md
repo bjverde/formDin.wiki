@@ -129,7 +129,7 @@ class Tb_pedidoVO
 Edite o arquivo `Tb_pedidoDAO.class.php`, cole o conteúdo abaixo.
 Reparei que os scripts SQL usam o modelo PDO, a passagem de parâmetros pode ser feita pela variável $values que é um array 
 
-**ATENÇÃO** depois do SysGen v1.6.0 o recomendável é não usar métodos estáticos para [[facilitar testes unitários como PHPUnit | Usando-o-PHPUnit]]
+**ATENÇÃO** depois do SysGen v1.6.0 o recomendável é não usar métodos estáticos para [[facilitar testes unitários como PHPUnit | Usando-o-PHPUnit]]. Contudo esse tutorial continua válido e funcional
 
 ````php
 <?php
