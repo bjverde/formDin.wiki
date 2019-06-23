@@ -38,16 +38,18 @@ Devido o PHP-PDO o formDin é compatível com a maior parte do banco relacionais
 * MsAcess
 
 ## Bibliotecas utilizadas
-* fPDF 1.81
+Veja a lista instalada via [Composer.json](https://github.com/bjverde/formDin/blob/master/base/composer.json)
+
 * CaptchaSecurityImages 
+* Ckeditor 3.6
+* Composer - para gerenciamento de dependências. Veja mais detalhes abaixo
+* [Font Awesome Icons 5.0.6](https://fontawesome.com/icons?d=gallery) 
+* fPDF 1.81
 * JQuery 1.6
 * [jQuery UI Layout Plug-in](http://layout.jquery-dev.com/demos.cfm)
-* Ckeditor 3.6
 * TinyMCE 3.3.4 (2010-04-27)
-* [Font Awesome Icons 5.0.6](https://fontawesome.com/icons?d=gallery) 
 * PHPUnit - para o testes unitários
-* Composer - para gerenciamento de dependências. Veja mais detalhes abaixo
-
+* Slim FrameWork 3.0 - [Para API Rest](https://github.com/bjverde/formDin/wiki/API-REST)
 
 
 
