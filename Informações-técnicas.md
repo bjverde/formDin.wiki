@@ -6,6 +6,8 @@ Esse capitulo apresenta algumas informações técnicas básica sobre o formDin.
 * JQUERY19- Branch temporária, Migração para JQuery 1.9
 * UTF8 - Outra Branch temporária, foi utilizada para migrar o FormDin para UTF8. Agora é utilizada para outros testes
 
+O Próxima grande versão do FormDin está em um projeto separado veja em [FormDin 5](https://github.com/bjverde/formDin5)
+
 # Informações
 
 * Arquivos do projeto
