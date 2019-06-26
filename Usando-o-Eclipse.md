@@ -59,4 +59,7 @@ Se tudo deu certo deverá aparecer uma imagem semelhante a imagem abaixo
 ![PHPUnit Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2018/march/images/image3.png)
 
 ## Eclipse + PHPUnit modo **Debug**
-Você pode Debug os testes assim como qualquer código. Para isso o PHP precisa [Usando-XDebug#configurar-xdebug-para-habilitar-o-debug | Configurar XDebug para habilitar o Debug]
+Você pode Debug os testes assim como qualquer código. Para isso o PHP precisa [[Configurar XDebug para habilitar o Debug | Usando-XDebug#configurar-xdebug-para-habilitar-o-debug]].
+
+Se estiver usando o Wamp deverá editar o arquivo php.ini na <DIR INSTALAÇÃO WAMP>\bin\php\<VERSAO DO PHP>\php.ini
+Esclarecendo o Apache no wamp utiliza o arquivo phpForApache.ini
