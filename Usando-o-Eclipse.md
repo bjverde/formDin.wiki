@@ -6,7 +6,7 @@ Esse procedimento será utilizado em vários outros procedimentos.
 
 1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
 1. Se tiver apenas uma versão do PHP (maioria dos casos) Clicar em Add. Se tiver mais de uma versão do PHP, clique em Clicar em Search apontando para o diretório que tem os executáveis.
-1. Recomendo selecionar a versão mais nova CGI
+1. Recomendo selecionar a versão mais nova **CLI**
 
 
 # Criando o Projeto
@@ -59,7 +59,10 @@ Se tudo deu certo deverá aparecer uma imagem semelhante a imagem abaixo
 ![PHPUnit Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2018/march/images/image3.png)
 
 ## Eclipse + PHPUnit modo **Debug**
-Você pode Debug os testes assim como qualquer código. Para isso o PHP precisa [[Configurar XDebug para habilitar o Debug | Usando-XDebug#configurar-xdebug-para-habilitar-o-debug]].
+Você pode Debug os testes assim como qualquer código. Para isso o PHP precisa:
+1. [[Configurar XDebug para habilitar o Debug | Usando-XDebug#configurar-xdebug-para-habilitar-o-debug]].
+1. [[Configurando as preferenciais do PHP no Eclipse | Usando-o-Eclipse#configurando-as-preferenciais-do-php-no-eclipse]]
+
 
 Se estiver usando o Wamp deverá editar o arquivo php.ini na <DIR INSTALAÇÃO WAMP>\bin\php\<VERSAO DO PHP>\php.ini
 Esclarecendo o Apache no wamp utiliza o arquivo phpForApache.ini
