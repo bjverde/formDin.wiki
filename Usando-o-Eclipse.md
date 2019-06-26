@@ -5,7 +5,7 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o [Eclipse PDT](ht
 Esse procedimento será utilizado em vários outros procedimentos.
 
 1. Abrir o Eclipse, no Menu: Window > Preferences > PHP > Installed PHPs
-1. Clicar em Add, se tiver apenas uma versão do PHP (maioria dos casos). Clicar em Search, se tiver mais de uma. Aponta para o diretório que tem executável.
+1. Se tiver apenas uma versão do PHP (maioria dos casos) Clicar em Add. Se tiver mais de uma versão do PHP, clique em Clicar em Search apontando para o diretório que tem os executáveis.
 1. Recomendo selecionar a versão mais nova CGI
 
 
@@ -51,9 +51,12 @@ Esse procedimento será utilizado em vários outros procedimentos.
 1. Informe o caminho do arquivo PHAR 
 
 
-# Como usar o PHPUnit modo básico 
+## Eclipse + PHPUnit modo básico 
 1. Clicar com botão direito na pasta que contem os testes unitários
 1. RUN AS > PHPunit Test ou ALT+SHIT+X, U
 
 Se tudo deu certo deverá aparecer uma imagem semelhante a imagem abaixo
 ![PHPUnit Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2018/march/images/image3.png)
+
+## Eclipse + PHPUnit modo **Debug**
+Você pode Debug os testes assim como qualquer código. Para isso o PHP precisa [Usando-XDebug#configurar-xdebug-para-habilitar-o-debug | Configurar XDebug para habilitar o Debug]
