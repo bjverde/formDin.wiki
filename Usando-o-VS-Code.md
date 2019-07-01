@@ -65,7 +65,7 @@ Dica by José Barbosa de Macedo Junior
             "port": 9000,
             "log": true,
             "pathMappings": {
-                "/var/www/html": "${workspaceRoot}/src"
+                "/var/www/html": "${workspaceFolder}/src"
             },
         },
         {
