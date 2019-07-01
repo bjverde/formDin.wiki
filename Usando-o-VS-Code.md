@@ -87,6 +87,8 @@ Dica by José Barbosa de Macedo Junior
 * log : true - irá mostrar no console tudo que está acontecendo.
 * pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker. `${workspaceRoot}/src`
 
+https://code.visualstudio.com/docs/editor/variables-reference
+
 ### Links de referencia 
 * https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
 * https://github.com/felixfbecker/vscode-php-debug/issues/240
