@@ -84,7 +84,7 @@ Para manter a organização dos arquivos da aplicação, é aconselhável criar 
 quando necessário:
 
 * ajuda/ - arquivos de ajuda, change log e arquivos diversos;
-* classes/ - aqui podem ficar suas classes de regras de negocio;
+* controllers/ - aqui podem ficar suas classes de regras de negocio;
 * css/ - para armazenamento das folhas de estilos e;
 * dao/ - classes DAO e VO;
 * imagens/ - para armazenamento das imagens;
