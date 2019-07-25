@@ -11,5 +11,8 @@ Algumas melhorias no CSS
 * Heard and Footer agora são apenas DIV sem tabelas.
 * Diversos métodos agora estão deprecated como por exemplo o que seta a largura da tela (veja setResponsiveMode)
 
+# Local da customização
+![Custom FormDin AppV1](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/formdin_custom.png)
+
 # Próxima etapa ?
 22 - [[API REST]]
