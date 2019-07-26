@@ -12,7 +12,28 @@ Algumas melhorias no CSS
 Um tela padrão criada em FormDin é parecidado com o exemplo abaixo.
 ![Custom FormDin AppV1](https://github.com/bjverde/formDin/blob/master/documents/img/screenshot-2018-2-4_APPEV2_01.png)
 
-Porém existem diversos elementos que podem ser customizados com pouco esforço. Tudo que está na cor [cf1523](https://www.color-hex.com/color/cf1523) ou [RGB 207,21,35](https://www.color-hex.com/color/cf1523) indica o local da customização.
+Porém existem diversos elementos que podem ser customizados com pouco esforço. Tudo que está na cor [cf1523](https://www.color-hex.com/color/cf1523) ou [RGB 207,21,35](https://www.color-hex.com/color/cf1523) indica o local que customização afeta.
+
+Edite o arquivo `index.php` da sua aplicação depois de `$app = new TApplication();` é onde iremos customizar.
+
+```php
+$app = new TApplication(); // criar uma instancia do objeto aplicacao
+$app->setFormDinMinimumVersion(FORMDIN_VERSION_MIN_VERSION);
+$app->setTitle(SYSTEM_NAME.' com FormDin '.FORMDIN_VERSION);
+$app->setSUbTitle('Framework para Desenvolvimento de Aplicativos WEB');
+$app->setSigla(APLICATIVO);
+$app->setImgLogoPath('images/appv1_logo.png');
+$app->setVersionSystem(SYSTEM_VERSION);
+//$app->setUnit('Departamento de Informática - DI - IBAMA 2011');
+//$app->setLoginFile('includes/tela_login.php');
+$app->setLoginInfo('Bem-vindo');
+$app->setMainMenuFile('includes/menu.php');
+
+$app->setFavIcon('../base/imagens/favicon-16x16.png'); //FavIcon da Aplicação 
+$app->setWaterMark('brasao_marca_dagua.png'); //Uma imagem que ficará ao fundo
+$app->setBackgroundImage('../imagens/bg_blackmosaic.png'); // Imagem de Fundo
+$app->run();
+```
 
 ![Custom FormDin AppV1](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/formdin_custom.png)
 
