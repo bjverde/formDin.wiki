@@ -9,7 +9,7 @@ Algumas melhorias no CSS
 * Diversos métodos agora estão deprecated como por exemplo o que seta a largura da tela (veja setResponsiveMode)
 
 # Customização simples
-Um tela padrão criada em FormDin é parecidado com o exemplo abaixo.
+Uma tela padrão criada em FormDin é parecidado com o exemplo abaixo.
 ![Custom FormDin AppV1](https://github.com/bjverde/formDin/blob/master/documents/img/screenshot-2018-2-4_APPEV2_01.png)
 
 Porém existem diversos elementos que podem ser customizados com pouco esforço. Tudo que está na cor [cf1523](https://www.color-hex.com/color/cf1523) ou [RGB 207,21,35](https://www.color-hex.com/color/cf1523) indica o local que customização afeta.
@@ -37,9 +37,9 @@ $app->run();
 
 ![Custom FormDin AppV1](https://raw.githubusercontent.com/bjverde/formDin/master/documents/img/formdin_custom.png)
 
-# Customização via CSS
+# Customização avançada via CSS
 
-Veja exemplos de alteração do Layout em [Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do Layout apresenta alguns exemplos.
+Além da customização simples com elementos preconfigurados é possível alterar o CSS. Veja exemplos de alteração do Layout em [Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do Layout apresenta alguns exemplos.
 
 # Próxima etapa ?
 22 - [[API REST]]
