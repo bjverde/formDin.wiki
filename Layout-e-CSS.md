@@ -39,7 +39,12 @@ $app->run();
 
 # Customização avançada via CSS
 
-Além da customização simples com elementos preconfigurados é possível alterar o CSS. Veja exemplos de alteração do Layout em [Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do Layout apresenta alguns exemplos.
+Além da customização simples com elementos preconfigurados é possível alterar o CSS. Veja exemplos de alteração do Layout em [Aplicação de Exemplos v1.0 do FormDin](http://localhost/formDin/appexemplo_v1.0/) na parte do "Layout > Layout do Menu Principal > Layout index" apresenta alguns exemplos.
+
+Alem disso seu CSS pode ser aplicado usando os metodos 
+
+* TApplication->setCssFile - CSS para parte externa da Aplicação: Hearder, Footer
+* TApplication->setCssDefaultFormFile - CSS Default para todos os formularios
 
 # Próxima etapa ?
 22 - [[API REST]]
