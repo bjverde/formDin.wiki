@@ -9,6 +9,8 @@ O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instala
 * PHP Intelephense
 * PHP IntelliSense
 * PHP DocBlocker - ajuda no momento de documentar métodos 
+* [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+* [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings)
 
 Com essas extensão terá autocomplete do código entre outras opções.
 
