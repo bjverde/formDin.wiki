@@ -9,14 +9,13 @@ O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instala
 * PHP Intelephense
 * PHP IntelliSense
 * PHP DocBlocker - ajuda no momento de documentar métodos 
-* [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
-* [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings)
 
 Com essas extensão terá autocomplete do código entre outras opções.
 
 ## Extensões de auxilio no desenvolvimento 
-* Eclipse Keymap - deixa o Vs Code com as mesma teclas de atalho do eclipse
 * Todo Tree - Mostra todos os pontos do código com as tarefas TODO e FIXME
+* [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+* [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings) - deixa o Vs Code com as mesma teclas de atalho do eclipse
 
 # Configurando XDebug
 **[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
