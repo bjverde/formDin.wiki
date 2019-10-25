@@ -9,7 +9,7 @@ Se chegou até aqui provavelmente já sabe PHP. Se não sabe recomendo os links 
 = Visão geral da instalação = 
 
 # Instalar um Servidor web para PHP (o mais famoso é Apache + PHP). É recomendável usar o PHP 7.3, veja [[Informações-técnicas#importância-de-atualizar-o-php]]
-# Coloque a copia do formDin na pasta www do servidor web.
+# [https://github.com/bjverde/formDin/wiki/Baixando-o-formDin Faça uma a copia] do formDin na pasta www do servidor web.
 # Acessar via navegador a pasta http://localhost/formDin/appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
 = Use uma IDE para editor de código =
