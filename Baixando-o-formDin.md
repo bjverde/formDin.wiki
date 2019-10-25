@@ -1,7 +1,7 @@
 [Manual antigo para instalação](https://github.com/bjverde/formDin/blob/master/documents/Manual_Instalacao_FormDin.pdf)
 
 # Visão Geral
-O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP. A primeira forma está relacionada ao controle de versão e permissões. A Segunda é um zip normal.
+O GitHub permite baixar um projeto de duas formas clonando ou baixando o ZIP. Se escolher baixar o ZIP é um downloado normal e não poderá contribuir. Se escolher clonar essa escolha permite fazer muita coisa relacionada ao controle de versão e permissões para contribuir e melhorar o código.
 
 # Clonando.
 
@@ -9,8 +9,13 @@ Para clonar de forma rápida e direta basta usar o comando abaixo.
 
 `git clone https://github.com/bjverde/formDin.git`
 
-Usar o clone é semelhante a frase do Tio Ben "Com grandes poderes, vem grandes responsabilidades". É possível contribuir com o projeto (se tiver permissão), receber as ultimas atualizações e muito mais. Para isso é necessário conhecimento sobre o git, recomendo o [Livro do Git](https://git-scm.com/book/pt-br/v1/Git-Essencial-Obtendo-um-Reposit%C3%B3rio-Git) 
+Usar o clone é semelhante a frase do Tio Ben "Com grandes poderes, vem grandes responsabilidades". É possível contribuir com o projeto (se tiver permissão), receber as ultimas atualizações e muito mais. 
 
+Para isso é necessário conhecimento sobre o git, recomendo os links abaixo para melhorar seu conhecimento sobre:
+* [Livro do Git](https://git-scm.com/book/pt-br/v1/Git-Essencial-Obtendo-um-Reposit%C3%B3rio-Git) 
+* [Vídeo Aulas no Youtube: Curso de Git e Github - Primeiros Passos, do Vídeos de TI](https://www.youtube.com/watch?v=MeowkhyQXvM&list=PLmSWX0ePcw4h4Hf1nmrvIxJJ_2QjojhVC&index=1)
+* [[Vídeo Aulas no Youtube: Curso básico de Git, do RBtech](https://www.youtube.com/watch?v=WVLhm1AMeYE&list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0)
+* [[Vídeo Aulas no Youtube: Curso prático GIT e GITHUB, do Professor José de Assis](https://www.youtube.com/watch?v=WVLhm1AMeYE&list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0)
 
 # Baixando o Zip.
 O download do Zip, é uma forma mais simples direita para obter uma copia.
