@@ -40,7 +40,10 @@ Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lan
 1. IBAMA - SisPass,  acessado 16/01/2019 - https://servicos.ibama.gov.br/ctf/sistema.php
 1. IBAMA - Formulário de Solicitação de Auxilio,  acessado 16/01/2019 - https://servicos.ibama.gov.br/ctf/formulario_solicitacao_auxilio.php
 1. IBAMA - Certificado de Regularidade,  acessado 16/01/2019 - https://servicos.ibama.gov.br/ctf/publico/certificado_regularidade_validacao.php
-1. Min Planejamento - ConsultaGP, acessado em 20/12/2018 - https://consultagp.planejamento.gov.br/
+1. Ministério da Economia (antigo Planejamento) - ConsultaGP, acessado em 20/12/2018 - https://consultagp.planejamento.gov.br/
+1. Ministério da Economia - https://servicosonline.economia.gov.br/
+1. Ministério da Economia, sistema interno - Qualificação CEP
+1. Ministério da Economia, sistema interno - Serviços SPU
 1. Postos União - Extranet, acessado em 20/12/2018 - http://www.postosuniao.com.br/extranet/
 1. Postos União - Fazenda, acessado em 20/12/2018 - http://www.postosuniao.com.br/fazenda/
 1. SisBio do ICMBio, versão antiga, acessado em 20/12/2018 - https://www.ibama.gov.br/sisbio/sistema/
