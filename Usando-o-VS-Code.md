@@ -13,6 +13,7 @@ O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instala
 Com essas extensão terá autocomplete do código entre outras opções.
 
 * Leitura complementar [Plugins de PHP para VS Code, Vitor Nunes, novembro de 2018 no Medium](https://medium.com/@vitorrodrigues0201/plugins-de-php-para-vs-code-389b634edece)
+* [DevMedia - Visual Studio Code - Saiba como usar os melhores recursos. Vídeo YouTube](https://www.youtube.com/watch?v=rIvUqLFsGB4)
 
 ## Extensões de auxilio no desenvolvimento 
 * Todo Tree - Mostra todos os pontos do código com as tarefas TODO e FIXME
