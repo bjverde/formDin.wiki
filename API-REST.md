@@ -64,10 +64,18 @@ sudo /etc/init.d/apache2 restart
 ```
 
 # Links de referencia sobre o SLIM e REST PHP
-* http://www.slimframework.com/docs/
+* O FrameWork Slim - http://www.slimframework.com/docs/
+* Exemplo - https://github.com/slimphp/Slim-Skeleton
+* Exemplo real - https://github.com/gothinkster/slim-php-realworld-example-app
 * http://www.devfuria.com.br/php/hello-world-com-slimframework/
 * https://tableless.com.br/php-slim-framework/
 * https://imasters.com.br/back-end/aprenda-a-usar-o-restful-com-php-e-slim-framework
+
+## JWT 
+* https://www.youtube.com/watch?v=6aRzwgBij2Q
+* Conhecendo o JWT - https://blog.codeexpertslearning.com.br/conhecendo-o-jwt-114afbfcad95
+* Criando Primeiro Token JWT - https://blog.codeexpertslearning.com.br/criando-primeiro-token-jwt-4eab1b811400
+* Usando JWT Token - https://blog.codeexpertslearning.com.br/usando-jwt-token-c858eee604fc
 
 # Próxima etapa ?
 23 - [[Arquitetura do FormDin]]
