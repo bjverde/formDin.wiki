@@ -77,6 +77,7 @@ sudo /etc/init.d/apache2 restart
 * Criando Primeiro Token JWT - https://blog.codeexpertslearning.com.br/criando-primeiro-token-jwt-4eab1b811400
 * Usando JWT Token - https://blog.codeexpertslearning.com.br/usando-jwt-token-c858eee604fc
 * https://www.codeofaninja.com/2018/09/rest-api-authentication-example-php-jwt-tutorial.html
+* https://www.codeofaninja.com/2018/09/rest-api-authentication-example-php-jwt-tutorial.html
 
 # Próxima etapa ?
 23 - [[Arquitetura do FormDin]]
