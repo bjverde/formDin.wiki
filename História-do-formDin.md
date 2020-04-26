@@ -34,6 +34,10 @@ Em novembro de 2017 com ajuda do Raphael Rodrigues Cavalcante foi disponibilizad
 # A Versão 4.3.x
 Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lançamento do [Adianti FrameWork 5.5](http://www.adianti.com.br/news_65?adianti-libera-framework-55-mais-completo-restful-e-responsivo) no dia 14/09/2018. Talvez o esforço não de um bom retorno.
 
+# A Versão 5.x
+2019 Dezembro, com o lançamento do [Adianti FrameWork 7.0](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado) foi definido que não terá novas grandes versões do FormDin. A próxima versão será um meta FrameWork sobre o Adianti, as classes FormDin irão manter as mesmas assinaturas para facilitar a migração porém o resultado final será todo Adianti.
+
+https://github.com/bjverde/formDin5
 
 # Alguns sistema feitos com formDin
 1. IBAMA - CTF,  acessado 06/11/2019 - https://servicos.ibama.gov.br/ctf/
