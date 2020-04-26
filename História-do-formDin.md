@@ -6,7 +6,7 @@ Com ajuda de:
 * Andries Jan Algera
 * Anísio Silva de Alcântara
 * Gustavo Henrique Oliveira Paiva 
-* José Barbosa de Macedo Junior 
+* José Barbosa de Macedo Junior - Versão 4.2 ou superior no GitHub
 * [Josiane Sampaio dos Santos](https://br.linkedin.com/in/josianessantos)
 * [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
 * Raphael Rodrigues Cavalcante - Versão 4.1 ou superior no GitHub
