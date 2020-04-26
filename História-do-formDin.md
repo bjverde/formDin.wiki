@@ -7,18 +7,27 @@ Com ajuda de:
 * Anísio Silva de Alcântara
 * Gustavo Henrique Oliveira Paiva 
 * [Josiane Sampaio dos Santos](https://br.linkedin.com/in/josianessantos)
-
-![Foto da Josiane Sampaio dos Santos](https://media.licdn.com/dms/image/C4E03AQH9rk4hPQ7DYA/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=CTQTue3Aa08aQyED58I5yhugJrQ1CYUh8VIxtGuByC4)
-
 * [Rafael Roque de Mello](https://br.linkedin.com/in/rafael-roque-de-mello-336a5a2b)
-
-![Foto do Rafael Roque de Mello](https://media.licdn.com/dms/image/C5603AQEmAMmT72R1Vw/profile-displayphoto-shrink_200_200/0?e=1550707200&v=beta&t=44jkIHlSa9AUTmlur70mXoz47YUGBmxscSY7vLQI9Xs)
-
+* Raphael Rodrigues Cavalcante - Versão 4.1 ou superior no GitHub
+* Reinaldo A. Barrêto Junior - Versão 4.1 ou superior no GitHub 
 * Renato Gomes Fuscaldi
+
+# Cronologia 
+
+* 2004 Criado o FormDi por Luís Eugênio Barbosa
+* 2010 Criado o FormDi 4 por Luís Eugênio Barbosa com base nas ideias dos Livros do Pablo Dall'Oglio
+* 2011-11-03 FormDi 4 foi para o [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin)
+* 2012-12 Adianti do Pablo Dall'Oglio é lançado
+* 2017-11 FormDi 4.1 está disponível no GitHub
+* 2018-09 Adianti 5.5 liberado
+* 2019-07 inicia o FormDi 5.0 por Reinaldo A. Barrêto Junior
+* 2019-12 FormDi 4.8.0 liberado
+* 2019-12 [Adianti FrameWork 7.0 liberado](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado)
+* 2020-04-13 [FormDi 5.0 é refeito sobre Adianti 7.X](https://github.com/bjverde/formDin5)
 
 # A Versão 4 
 
-Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as ideias do [Adiante FrameWork](https://www.adianti.com.br/). Desde de 30/11/2011 no Portal do Software Público. Infelizmente o Portal não recebe atualizações :-(
+Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as ideias do [Adiante FrameWork](https://www.adianti.com.br/). Desde de 30/11/2011 no [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin). Infelizmente o Portal não recebe atualizações :-(
 
 ![Pablo Dall'Oglio](https://cache.skoob.com.br/local/images//WoCrBjCJ_hnvqSDSkYYnpUg6srk=/200x/center/top/smart/filters:format(jpeg)/https://skoob.s3.amazonaws.com/autores/13880/13880SK1454440922G.jpg)
 ![Capa do Livro PHP POO](https://images-na.ssl-images-amazon.com/images/I/41hdpFDpNOL.jpg)
@@ -28,7 +37,7 @@ Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as
 O Adiante FrameWork foi [lançado em dezembro de 2012](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
 * 2012 - Dezembro. [O Adiante FrameWork é lançado](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
 
-# A Versão 4.2.x
+# A Versão 4.1.x
 Em novembro de 2017 com ajuda do Raphael Rodrigues Cavalcante foi disponibilizada no GitHub e recebeu correções, novidades e melhorias dos exemplos. As grandes novidades são: Arquivos UTF-8, Compatibilidade com PHP 7.2, trabalhar com MS SQL e o SysGen.
  
 # A Versão 4.3.x
