@@ -14,16 +14,16 @@ Com ajuda de:
 
 # Cronologia 
 
-* 2004 Criado o FormDi por Luís Eugênio Barbosa
-* 2010 Criado o FormDi 4 por Luís Eugênio Barbosa com base nas ideias dos Livros do Pablo Dall'Oglio
-* 2011-11-03 FormDi 4 foi para o [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin)
+* 2004 Criado o FormDin por Luís Eugênio Barbosa
+* 2010 Criado o FormDin 4 por Luís Eugênio Barbosa com base nas ideias dos Livros do Pablo Dall'Oglio
+* 2011-11-03 FormDin 4 foi para o [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin)
 * 2012-12 Adianti do Pablo Dall'Oglio é lançado
-* 2017-11 FormDi 4.1 está disponível no GitHub
+* 2017-11 FormDin 4.1 está disponível no GitHub
 * 2018-09 Adianti 5.5 liberado
-* 2019-07 inicia o FormDi 5.0 por Reinaldo A. Barrêto Junior
-* 2019-12 FormDi 4.8.0 liberado
+* 2019-07 inicia o FormDin 5.0 por Reinaldo A. Barrêto Junior
+* 2019-12 FormDin 4.8.0 liberado
 * 2019-12 [Adianti FrameWork 7.0 liberado](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado)
-* 2020-04-13 [FormDi 5.0 é refeito sobre Adianti 7.X](https://github.com/bjverde/formDin5)
+* 2020-04-13 [FormDin 5.0 é refeito sobre Adianti 7.X](https://github.com/bjverde/formDin5)
 
 # A Versão 4 
 
