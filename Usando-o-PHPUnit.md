@@ -22,3 +22,11 @@ Para uma melhor compreensão é recomendável a leitura de
 # Instalar e Configurando o PHPUnit 
 Recomendo a instalação via Phar por ser mais simples e focar nos 80/20
 https://phpunit.readthedocs.io/pt_BR/latest/installation.html#php-archive-phar
+
+# Rodando em modo terminal
+
+## Windows
+
+```
+D:\wamp\bin\php\php7.3.5\php.exe D:\wamp\bin\phpunit\phpunit-7.2.4.phar --colors=auto --bootstrap D:\wamp\www\formDin\appexemplo_v1.0\init.php D:\wamp\www\formDin\appexemplo_v1.0\app\tests\
+```
