@@ -17,6 +17,16 @@ define('SENHA','root');
 # Para outros SGBDs
 De forma geral basta alterar as informações sobre o SGBD ou BANCO. Veja lista completa em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
 
+| Constante PHP  | Valor arquivo INI |
+|----------------|-------------------|
+| DBMS_ACCESS    | ACCESS            |
+| DBMS_FIREBIRD  | FIREBIRD          |
+| DBMS_MYSQL     | MYSQL             |
+| DBMS_ORACLE    | ORACLE            |
+| DBMS_POSTGRES  | POSTGRES          |
+| DBMS_SQLITE    | SQLITE            |
+| DBMS_SQLSERVER | SQLSERVER         |
+
 Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webform/TPDOConnection.class.php`
 
 
