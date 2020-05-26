@@ -27,7 +27,7 @@ De forma geral basta alterar as informações sobre o SGBD ou BANCO.
 | DBMS_SQLITE    | SQLITE            |
 | DBMS_SQLSERVER | SQLSERVER         |
 
-Veja lista completa Bancos em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
+Veja lista completa Bancos em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]. Atenção o MongoBD não é via PDO. Precisa de uma situação especial
 
 Lista completa com PDO em `TPDOConnection()-> showExemplo` ou https://github.com/bjverde/formDin/blob/master/base/classes/constants.php#L71
 
