@@ -15,7 +15,7 @@ define('SENHA','root');
 ````
 
 # Para outros SGBDs
-De forma geral basta alterar as informações sobre o SGBD ou BANCO. Veja lista completa em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
+De forma geral basta alterar as informações sobre o SGBD ou BANCO.
 
 | Constante PHP  | Valor arquivo INI |
 |----------------|-------------------|
@@ -27,8 +27,9 @@ De forma geral basta alterar as informações sobre o SGBD ou BANCO. Veja lista 
 | DBMS_SQLITE    | SQLITE            |
 | DBMS_SQLSERVER | SQLSERVER         |
 
-Veja a lista completa em `TPDOConnection()-> showExemplo` ou `base/classes/webform/TPDOConnection.class.php`
+Veja lista completa Bancos em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]
 
+Lista completa com PDO em `TPDOConnection()-> showExemplo` ou https://github.com/bjverde/formDin/blob/master/base/classes/constants.php#L71
 
 # É possível conectar em mais de SGBD ao mesmo tempo ?
 
