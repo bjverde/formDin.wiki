@@ -17,7 +17,7 @@ define('SENHA','root');
 # Para outros SGBDs
 De forma geral basta alterar as informações sobre o SGBD ou BANCO.
 
-| Constante PHP  | Valor arquivo INI |
+| Constante PHP  | Valor BANCO       |
 |----------------|-------------------|
 | DBMS_ACCESS    | ACCESS            |
 | DBMS_FIREBIRD  | FIREBIRD          |
@@ -26,6 +26,8 @@ De forma geral basta alterar as informações sobre o SGBD ou BANCO.
 | DBMS_POSTGRES  | POSTGRES          |
 | DBMS_SQLITE    | SQLITE            |
 | DBMS_SQLSERVER | SQLSERVER         |
+
+A constante PHP deverá ser usada apenas nos arquivos PHP, nos arquivos INI deve ser usado o valor BANCO
 
 Veja lista completa Bancos em [[Informações Técnicos > Banco de dados  | Informações-técnicas#banco-de-dados]]. Atenção o MongoBD não é via PDO. Precisa de uma situação especial
 
