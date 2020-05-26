@@ -107,8 +107,11 @@ Para configurar a autenticação basta seguir os seguintes passos:
 2) Criar arquivo .htpasswd e colocar os logins e senhas no seguinte formato.
 
 <pre>
- tiago.costa:123
- lucivaldo.costa:123
+ tiago:123
+ lucivaldo:123
+ joao:123
+ paulo:123
+ francisco:123
 </pre>
 
 **Atenção**:
