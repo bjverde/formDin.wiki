@@ -48,14 +48,31 @@ Depois é preciso configurar sua IDE ou editor de código.
 
 # Dicas
 
-# Mostrar o var_dump() completo
+## Mostrar o var_dump() completo
+https://stackoverflow.com/questions/9998490/how-to-get-xdebug-var-dump-to-show-full-object-array
+
+### antes de apenas um var_dump() 
 ```
 ini_set("xdebug.var_display_max_children", -1);
 ini_set("xdebug.var_display_max_data", -1);
 ini_set("xdebug.var_display_max_depth", -1);
 ```
 
-https://stackoverflow.com/questions/34342777/how-to-see-full-content-of-long-strings-with-var-dump-in-php/34342948
+### alteração definitiva
+Editar o arquivo php.ini
+```
+; with sane limits
+xdebug.var_display_max_depth = 10
+xdebug.var_display_max_children = 256
+xdebug.var_display_max_data = 1024 
+
+
+; with no limits
+; (maximum nesting is 1023)
+xdebug.var_display_max_depth = -1 
+xdebug.var_display_max_children = -1
+xdebug.var_display_max_data = -1 
+```
 
 # Links de referencia 
 * [1] Instalando e configurando o Xdebug no Wamp Server - https://www.devmedia.com.br/instalando-e-configurando-o-xdebug-no-wamp-server/28378
