@@ -46,6 +46,17 @@ Depois é preciso configurar sua IDE ou editor de código.
 *  [[Usando o Eclipse | Usando-o-Eclipse]]
 *  [[Usando o VS Code | Usando-o-VS-Code]]
 
+# Dicas
+
+# Mostrar o var_dump() completo
+```
+ini_set("xdebug.var_display_max_children", -1);
+ini_set("xdebug.var_display_max_data", -1);
+ini_set("xdebug.var_display_max_depth", -1);
+```
+
+https://stackoverflow.com/questions/34342777/how-to-see-full-content-of-long-strings-with-var-dump-in-php/34342948
+
 # Links de referencia 
 * [1] Instalando e configurando o Xdebug no Wamp Server - https://www.devmedia.com.br/instalando-e-configurando-o-xdebug-no-wamp-server/28378
 * [2] PHP Do Jeito Certo, Xdebug - http://br.phptherightway.com/#xdebug
