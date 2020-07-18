@@ -18,6 +18,7 @@ Com ajuda de:
 * 2004 Criado o FormDin por Luís Eugênio Barbosa
 * 2010 Criado o FormDin 4 por Luís Eugênio Barbosa com base nas ideias dos Livros do Pablo Dall'Oglio
 * 2011-11-03 FormDin 4 foi para o [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin)
+* 2012-06-02 [FormDin quebra recorde de cadastramentos no Portal SPB](https://softwarepublico.gov.br/social/spb/noticias/formdin-quebra-recorde-de-cadastramentos-no-portal-spb)
 * 2012-12 Adianti do Pablo Dall'Oglio é lançado
 * 2017-11 FormDin 4.1 está disponível no GitHub
 * 2018-09 Adianti 5.5 liberado
