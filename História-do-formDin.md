@@ -36,17 +36,20 @@ Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as
 
 * 2011 - Agosto. [Iniciando Processo de Disponibilização FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/avaliaspb/solucoes-em-avaliacao/formdin/disponibilizacao-do-formdin/iniciando-processo-de-disponibilizacao-formdin)
 * 2011 - Novembro. [Fica disponível o FormDin no Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/search/software_infos?selected_categories_id%5B%5D=23&software_type=all)
-O Adiante FrameWork foi [lançado em dezembro de 2012](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
 * 2012 - Dezembro. [O Adiante FrameWork é lançado](http://softwarelivre.org/rss/noticias/noticiaslinux/adianti-framework-para-php-e-lancado)
 
-# A Versão 4.1.x
+## A Versão 4.1.x
 Em novembro de 2017 com ajuda do Raphael Rodrigues Cavalcante foi disponibilizada no GitHub e recebeu correções, novidades e melhorias dos exemplos. As grandes novidades são: Arquivos UTF-8, Compatibilidade com PHP 7.2, trabalhar com MS SQL e o SysGen.
  
-# A Versão 4.3.x
+## A Versão 4.3.x
 Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lançamento do [Adianti FrameWork 5.5](http://www.adianti.com.br/news_65?adianti-libera-framework-55-mais-completo-restful-e-responsivo) no dia 14/09/2018. Talvez o esforço não de um bom retorno.
 
+## A Versão 4.4.x a 4.9.x
+Várias melhorias foram necessárias adiando a integração com o Adianti
+
 # A Versão 5.x
-2019 Dezembro, com o lançamento do [Adianti FrameWork 7.0](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado) foi definido que não terá novas grandes versões do FormDin. A próxima versão será um meta FrameWork sobre o Adianti, as classes FormDin irão manter as mesmas assinaturas para facilitar a migração porém o resultado final será todo Adianti.
+* 2019 Dezembro, com o lançamento do [Adianti FrameWork 7.0](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado) foi definido que não terá novas grandes versões do FormDin. A próxima grande versão será um meta FrameWork sobre o Adianti, as classes FormDin irão manter as mesmas assinaturas para facilitar a migração porém o resultado final será todo Adianti.
+* 2020 Abril, inicia a integração dom o Adianti
 
 https://github.com/bjverde/formDin5
 
