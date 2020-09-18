@@ -9,7 +9,10 @@ Mais informações https://pt.wikipedia.org/wiki/Objeto_de_acesso_a_dados
 
 É um objeto usado basicamente para exibir dados na camada de apresentação. Uma noção formal do que é de fato um “value object”
 
-Mais informações https://www.devmedia.com.br/diferenca-entre-os-patterns-po-pojo-bo-dto-e-vo/28162
+Mais informações 
+* https://www.devmedia.com.br/diferenca-entre-os-patterns-po-pojo-bo-dto-e-vo/28162
+* https://carlosschults.net/pt/value-objects-ferramenta/
+* https://robsoncastilho.com.br/2013/11/10/trabalhando-com-value-objects/
 
 # Padrão formDin
 
