@@ -90,9 +90,10 @@ xdebug.profiler_enable = 0
 xdebug.auto_trace = 0
 xdebug.coverage_enable = 0
 ````
-Adicionar o seguinte linha:
+Adicionar as seguintes linhas:
 ````
 xdebug.mode = debug
+xdebug.start_with_request = yes
 ````
 Feito isso a configuração do php.ini estará pronta.
 
