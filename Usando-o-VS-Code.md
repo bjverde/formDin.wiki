@@ -110,7 +110,7 @@ No VS Code, deve ser alterada a configuração da porta, de 9000 para 9003:
     ]
 }
 ````
-Após realizar essas configuração, o modo Debug do VS Code deve funcionar.
+Realizadas essas configurações, o modo Debug do VS Code deve funcionar normalmente.
 
 ### Referências para dúvidas quanto ao upgrade da versão 2 para a 3 do XDebug:
 * https://xdebug.org/docs/upgrade_guide
