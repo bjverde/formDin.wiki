@@ -38,7 +38,6 @@ Dica by José Barbosa de Macedo Junior
 {
     "version": "0.2.0",
     "configurations": [
-        
         {
             "name": "Listen for XDebug",
             "type": "php",
@@ -54,7 +53,6 @@ Dica by José Barbosa de Macedo Junior
 {
     "version": "0.2.0",
     "configurations": [
-        
         {
             "name": "Listen for XDebug",
             "type": "php",
@@ -63,7 +61,7 @@ Dica by José Barbosa de Macedo Junior
             "log": true,
             "pathMappings": {
                 "/var/www/html": "${workspaceFolder}/src"
-            },
+            }
         }
     ]
 }
