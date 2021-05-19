@@ -97,7 +97,7 @@ xdebug.mode = debug
 Feito isso a configuração do php.ini estará pronta.
 
 No VS Code, deve ser alterada a configuração da porta, de 9000 para 9003:
-````
+````json
 {
     "version": "0.2.0",
     "configurations": [
