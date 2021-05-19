@@ -76,6 +76,20 @@ Dica by José Barbosa de Macedo Junior
 
 https://code.visualstudio.com/docs/editor/variables-reference
 
+A versão 3.x do XDebug trouxe algumas alterações nas configurações do php.ini e também nas configurações no VS Code. Lembrando que a versão 3.x do XDebug só funciona no PHP 7.2 ou superior.
+
+Passos para configuração do XDebug 3.x
+
+No arquivo php.ini, desabilitar as seguintes linhas:
+````
+xdebug.remote_enable = 1
+xdebug.default_enable = 0
+xdebug.profiler_enable = 0
+xdebug.auto_trace = 0
+xdebug.coverage_enable = 0
+````
+
+
 ### Links de referencia 
 * https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
 * https://github.com/felixfbecker/vscode-php-debug/issues/240
