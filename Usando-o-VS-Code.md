@@ -76,6 +76,8 @@ Dica by José Barbosa de Macedo Junior
 
 https://code.visualstudio.com/docs/editor/variables-reference
 
+# Configurando XDebug 3.x
+
 A versão 3.x do XDebug trouxe algumas alterações nas configurações do php.ini e também nas configurações no VS Code. Lembrando que a versão 3.x do XDebug só funciona no PHP 7.2 ou superior.
 
 Passos para configuração do XDebug 3.x
@@ -88,14 +90,31 @@ xdebug.profiler_enable = 0
 xdebug.auto_trace = 0
 xdebug.coverage_enable = 0
 ````
+Adicionar o seguinte linha:
+````
+xdebug.mode = debug
+````
+Feito isso a configuração do php.ini estará pronta.
 
+No VS Code, deve ser alterada a configuração da porta, de 9000 para 9003:
+````
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Listen for XDebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9003
+        }
+    ]
+}
+````
+Após realizar essas configuração, o modo Debug do VS Code deve funcionar.
 
-### Links de referencia 
-* https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
-* https://github.com/felixfbecker/vscode-php-debug/issues/240
-* https://tsayao.com.br/735/docker-mysql-nginx-php-com-debug-visual-studio-code-e-intellij-idea-php-storm/
-* https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug
-
+### Referências para dúvidas quanto ao upgrade da versão 2 para a 3 do XDebug:
+* https://xdebug.org/docs/upgrade_guide
+* https://www.youtube.com/watch?v=MDUAxMPYQPA&t=459s
 
 # Como usar o XDebug no VsCode
 
@@ -104,3 +123,9 @@ xdebug.coverage_enable = 0
 1. Acessar sua aplicação via URL
 
 Dica by José Barbosa de Macedo Junior
+
+### Links de referencia 
+* https://imasters.com.br/devsecops/como-usar-o-xdebug-dentro-de-um-container-docker
+* https://github.com/felixfbecker/vscode-php-debug/issues/240
+* https://tsayao.com.br/735/docker-mysql-nginx-php-com-debug-visual-studio-code-e-intellij-idea-php-storm/
+* https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug
