@@ -10,17 +10,17 @@ Para quem deseja usar o Docker é sou usar a imagem [Debian 9, com PHP 7.3 e Dri
 
 Para mais informações com Docker veja https://github.com/bjverde/formDin/wiki/Usando-o-Docker
 
-# Instalação no Windows 10 64Bits, PHP 7.3, Drive 5.9 e Wamp 3.2.3
+# Instalação no Windows 10 64Bits, PHP 7.3 a 8.0, Drive 5.9 e Wamp 3.2.3
 
 * [Ter o Wamp 3.2.3 64Bits instalado e configurado com PHP 7.3](Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Ambiente_Windows_com_WAMP)
 * [Baixar o drive 5.9](https://docs.microsoft.com/en-us/sql/connect/php/download-drivers-php-sql-server?view=sql-server-ver15)
 * Baixar e instalar [Microsoft ODBC Driver 17 for SQL Server](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
-* Para PHP 7.3.x copiar os 2 arquivos abaixo da instalação do driver_5.9  D:\wamp\bin\php\php7.3.X\ext.
-   * php_pdo_sqlsrv_73_ts_x64.dll
-   * php_sqlsrv_73_ts_x64.dll 
-* Alterar o arquivo PHP.INI. Para PHP 7.3.X Click esquerdo no wamp > php 7.3.x > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.1.19, não irá funcionar para php-web somente para php-cli
-   * extension=php_pdo_sqlsrv_73_ts_x64.dll
-   * extension=php_sqlsrv_73_ts_x64.dll
+* Para PHP 7.3.x  (alterar conforme a versão do PHP) copiar os 2 arquivos abaixo da instalação do driver_5.9  D:\wamp\bin\php\php7.3.X\ext.
+   * php_pdo_sqlsrv_73_ts_x64.dll (alterar conforme a versão do PHP)
+   * php_sqlsrv_73_ts_x64.dll (alterar conforme a versão do PHP)
+* Alterar o arquivo PHP.INI. Para PHP 7.3.X Click esquerdo no wamp > php 7.3.x > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.3.x  (alterar conforme a versão do PHP), não irá funcionar para php-web somente para php-cli
+   * extension=php_pdo_sqlsrv_73_ts_x64.dll  (alterar conforme a versão do PHP)
+   * extension=php_sqlsrv_73_ts_x64.dll (alterar conforme a versão do PHP)
 * Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
 * Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
 
