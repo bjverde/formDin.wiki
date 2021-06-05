@@ -44,7 +44,7 @@ Para mais informações veja [https://github.com/bjverde/formDin/wiki/Usando-o-D
 Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode seguir o 
 [https://www.digitalocean.com/community/tutorials/como-instalar-a-pilha-linux-apache-mysql-php-lamp-no-ubuntu-18-04-pt Tutorial da DigitalOcean de LAMP]
 
-== Ambiente Windows com WAMP ==
+= Ambiente Windows com WAMP =
 
 == Ambiente Win 7 com WAMP ==
 Para montar o um ambiente com Windows 7 com 
