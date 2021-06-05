@@ -12,21 +12,17 @@ Para mais informações com Docker veja https://github.com/bjverde/formDin/wiki/
 
 # Instalação no Windows 10 64Bits, PHP 7.3, Drive 5.9 e Wamp 3.2.3
 
-* Ter o Wamp 3.2.3 64Bits instalado e configurado com PHP 7.3
+* [Ter o Wamp 3.2.3 64Bits instalado e configurado com PHP 7.3](Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Ambiente_Windows_com_WAMP)
 * [Baixar o drive 5.9](https://docs.microsoft.com/en-us/sql/connect/php/download-drivers-php-sql-server?view=sql-server-ver15)
-* Baixar [ODBC Driver for SQL Server](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
+* Baixar e instalar [Microsoft ODBC Driver 17 for SQL Server](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
 * Para PHP 7.3.x copiar os 2 arquivos abaixo da instalação do driver_5.9  D:\wamp\bin\php\php7.3.X\ext.
    * php_pdo_sqlsrv_73_ts_x64.dll
    * php_sqlsrv_73_ts_x64.dll 
 * Alterar o arquivo PHP.INI. Para PHP 7.3.X Click esquerdo no wamp > php 7.3.x > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.1.19, não irá funcionar para php-web somente para php-cli
    * extension=php_pdo_sqlsrv_73_ts_x64.dll
-   * extension=php_sqlsrv_73_ts_x64.dll 
-* Instalar msodbcsql.msi ou baixar o Microsoft ODBC Driver 11 for SQL Server page veja link em Driver de banco de dados para PHP
+   * extension=php_sqlsrv_73_ts_x64.dll
 * Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
 * Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
-* Atenção por padrão o WAMP não é um servidor com acesso liberado a todos. Veja [[Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Liberar_acesso_na_Rede_local | Liberar acesso na Rede local]]
-Link 01 : wampserver.aviatechno.net
-Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
 
 
 # Links de referência
