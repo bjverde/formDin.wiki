@@ -35,14 +35,18 @@ No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-VS-Code Usando o VS 
 * https://www.amarinfotech.com/tools-ides-for-php-development.html
 
 
-= Ambiente Docker  =
-De forma ulta simplis Docker é uma de virtualização. Sim é possível usar FormDin com Docker de forma muito simples. Recomendo a leitura do artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Docker usando o Docker]
+= Ambiente Linux ou Docker  =
 
-= Ambiente Ubuntu 18.04 =
+De forma ulta simplis Docker é uma de virtualização. Sim é possível usar FormDin com Docker de forma muito simples.  Para quem deseja usar o Linux especialmente o Debian é só olhar os comandos usados para criação da imagem Docker.
+
+Para mais informações veja [https://github.com/bjverde/formDin/wiki/Usando-o-Docker usando o Docker]
+
 Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode seguir o 
 [https://www.digitalocean.com/community/tutorials/como-instalar-a-pilha-linux-apache-mysql-php-lamp-no-ubuntu-18-04-pt Tutorial da DigitalOcean de LAMP]
 
-= Ambiente Win 7 com WAMP =
+== Ambiente Windows com WAMP ==
+
+== Ambiente Win 7 com WAMP ==
 Para montar o um ambiente com Windows 7 com 
 Apache + PHP 7 + MySQL 5.6 + Drive SQL Server
 
