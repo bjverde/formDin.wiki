@@ -5,8 +5,10 @@ Esse pagina é dedicada a configuração do PHP com Drive para o Microsoft  SQL 
 * Existem 3 diferentes drives para o Microsoft SQL Server e cada versão do drive tem diferenças. Porém no PHP 7.0.X ou superior a Microsoft fez o mesmo driver para Windows e Linux (Ubuntu, Debian, RedHat). 
 * Inicilmente o drive **sqlsrv** resolve todos os problemas, PORÉM [existem diferentes versões do drive 3.1 a 5.9 e cada versão exige uma versão diferente do ODBC e funciona para determinada versão do Microsoft SQL Server e determinada versão de SO](https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-drivers-for-sql-server-support-matrix?view=sql-server-ver15). 
 
-Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
+# Instalação no Windows 10, PHP 7.3, Drive 5.9 e Wamp 3.2.3
 
+* Ter o Wamp 3.2.3 instalado e configurado com PHP 7.3
+* [Baixar o drive 5.9](https://docs.microsoft.com/en-us/sql/connect/php/download-drivers-php-sql-server?view=sql-server-ver15)
 * Baixar o Drive e o msodbcsql.msi [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 link da Microsoft]
 * Para PHP 7.1.19. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
 ** php_pdo_sqlsrv_71_ts_x86.dll
