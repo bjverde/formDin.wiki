@@ -5,6 +5,11 @@ Esse pagina é dedicada a configuração do PHP com Drive para o Microsoft  SQL 
 * Existem 3 diferentes drives para o Microsoft SQL Server e cada versão do drive tem diferenças. Porém no PHP 7.0.X ou superior a Microsoft fez o mesmo driver para Windows e Linux (Ubuntu, Debian, RedHat). 
 * Inicilmente o drive **sqlsrv** resolve todos os problemas, PORÉM [existem diferentes versões do drive 3.1 a 5.9 e cada versão exige uma versão diferente do ODBC e funciona para determinada versão do Microsoft SQL Server e determinada versão de SO](https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-drivers-for-sql-server-support-matrix?view=sql-server-ver15). 
 
+# Instalação no Debian ou Docker
+Para quem deseja usar o Docker é sou usar a imagem [Debian 9, com PHP 7.3 e Drive para SQL Server](https://github.com/bjverde/formDocker/tree/master/debian9_php7.3_mssql). Para quem deseja usar o Debian é só olhar os comandos usados para criação da imagem Docker.
+
+Para mais informações com Docker veja https://github.com/bjverde/formDin/wiki/Usando-o-Docker
+
 # Instalação no Windows 10, PHP 7.3, Drive 5.9 e Wamp 3.2.3
 
 * Ter o Wamp 3.2.3 instalado e configurado com PHP 7.3
