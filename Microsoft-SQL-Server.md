@@ -10,14 +10,14 @@ Para quem deseja usar o Docker é sou usar a imagem [Debian 9, com PHP 7.3 e Dri
 
 Para mais informações com Docker veja https://github.com/bjverde/formDin/wiki/Usando-o-Docker
 
-# Instalação no Windows 10, PHP 7.3, Drive 5.9 e Wamp 3.2.3
+# Instalação no Windows 10 64Bits, PHP 7.3, Drive 5.9 e Wamp 3.2.3
 
-* Ter o Wamp 3.2.3 instalado e configurado com PHP 7.3
+* Ter o Wamp 3.2.3 64Bits instalado e configurado com PHP 7.3
 * [Baixar o drive 5.9](https://docs.microsoft.com/en-us/sql/connect/php/download-drivers-php-sql-server?view=sql-server-ver15)
 * Baixar [ODBC Driver for SQL Server](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
-* Para PHP 7.1.19. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
-** php_pdo_sqlsrv_71_ts_x86.dll
-** php_sqlsrv_71_ts_x86.dll 
+* Para PHP 7.3.x copiar os 2 arquivos abaixo da instalação do driver_5.9  D:\wamp\bin\php\php7.3.X\ext.
+** php_pdo_sqlsrv_73_ts_x64.dll
+** php_sqlsrv_73_ts_x64.dll 
 * Alterar o arquivo PHP.INI. Para PHP 7.1.19.Click esquerdo no wamp > php 7.1.19 > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.1.19, não irá funcionar para php-web somente para php-cli
 ** extension=php_pdo_sqlsrv_71_ts_x86.dll
 ** extension=php_sqlsrv_71_ts_x86.dll 
