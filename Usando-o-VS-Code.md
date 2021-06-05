@@ -21,7 +21,7 @@ Com essas extensão terá autocomplete do código entre outras opções.
 * Git Graph - Faz o gráfico das branchs de um projeto
 * [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings) - deixa o Vs Code com as mesma teclas de atalho do eclipse
 
-# Configurando XDebug
+# Configurando XDebug 2.x
 **[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
 
 No VS Code:
