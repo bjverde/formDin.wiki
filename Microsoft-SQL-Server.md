@@ -3,8 +3,7 @@ Esse pagina é dedicada a configuração do PHP com Drive para o Microsoft  SQL 
 # Informações iniciais
 
 * Existem 3 diferentes drives para o Microsoft SQL Server e cada versão do drive tem diferenças. Porém no PHP 7.0.X ou superior a Microsoft fez o mesmo driver para Windows e Linux (Ubuntu, Debian, RedHat). 
-* Inicilmente o drive **sqlsrv **resolve todos os problemas, PORÉM existem diferentes versões do drive 3.1 a 5.9 e cada versão exige uma versão diferente do ODBC e funciona para determinada versão do Microsoft SQL Server e determinada versão de SO. Abaixo diversos artigos que explicam melhor esse problema. Atenção especial para o artigo [Microsoft System Requirements for the PHP SQL Driver](https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver)
-
+* Inicilmente o drive **sqlsrv** resolve todos os problemas, PORÉM [existem diferentes versões do drive 3.1 a 5.9 e cada versão exige uma versão diferente do ODBC e funciona para determinada versão do Microsoft SQL Server e determinada versão de SO](https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-drivers-for-sql-server-support-matrix?view=sql-server-ver15). 
 
 Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
 
@@ -36,6 +35,7 @@ Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-
 * [6] Driver do MS SQL Server para PHP - [https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-driver-for-sql-server https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-driver-for-sql-server] 
 * [7] Microsoft Drivers for PHP for SQL Server - [https://www.microsoft.com/en-us/download/details.aspx?id=20098 https://www.microsoft.com/en-us/download/details.aspx?id=20098] 
 * [8] Microsoft System Requirements for the PHP SQL Driver - [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver] 
+* Microsoft PHP Drivers for SQL Server Support Matrix - [https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-drivers-for-sql-server-support-matrix](https://docs.microsoft.com/en-us/sql/connect/php/microsoft-php-drivers-for-sql-server-support-matrix)
 
 # Dblib compilado para Windows
 
