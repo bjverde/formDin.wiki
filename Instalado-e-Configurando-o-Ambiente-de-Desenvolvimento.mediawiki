@@ -36,10 +36,7 @@ No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-VS-Code Usando o VS 
 
 
 = Ambiente Docker  =
-Para montar um ambiente Docker com :
-Debian + Apache + PHP 7.1 + PDO diversos bancos + Banco MySQL ou PostGres
-
-Pode usar o formDocker que é um projeto com o objetivo de criar em Docker Compose todo o ambiente de desenvolvimento para o FormDin https://github.com/bjverde/formDocker
+De forma ulta simplis Docker é uma de virtualização. Sim é possível usar FormDin com Docker de forma muito simples. Recomendo a leitura do artigo [https://github.com/bjverde/formDin/wiki/Usando-o-Docker usando o Docker]
 
 = Ambiente Ubuntu 18.04 =
 Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode seguir o 
