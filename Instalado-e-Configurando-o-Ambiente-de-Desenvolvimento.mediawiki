@@ -42,7 +42,7 @@ De forma ulta simplis Docker é uma de virtualização. Sim é possível usar Fo
 Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode seguir o 
 [https://www.digitalocean.com/community/tutorials/como-instalar-a-pilha-linux-apache-mysql-php-lamp-no-ubuntu-18-04-pt Tutorial da DigitalOcean de LAMP]
 
-= Ambiente Win 7 =
+= Ambiente Win 7 com WAMP =
 Para montar o um ambiente com Windows 7 com 
 Apache + PHP 7 + MySQL 5.6 + Drive SQL Server
 
@@ -55,23 +55,6 @@ Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o
 
 Tutorial em vídeo para instalar o WampServer
 https://www.youtube.com/watch?v=fupmd0W1wtE
-
-== Conectar no Microsoft  SQL Server, instalar o Driver 4.3 da ==
-Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
-
-* Baixar o Drive e o msodbcsql.msi [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 link da Microsoft]
-* Para PHP 7.1.19. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
-** php_pdo_sqlsrv_71_ts_x86.dll
-** php_sqlsrv_71_ts_x86.dll 
-* Alterar o arquivo PHP.INI. Para PHP 7.1.19.Click esquerdo no wamp > php 7.1.19 > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.1.19, não irá funcionar para php-web somente para php-cli
-** extension=php_pdo_sqlsrv_71_ts_x86.dll
-** extension=php_sqlsrv_71_ts_x86.dll 
-* Instalar msodbcsql.msi ou baixar o Microsoft ODBC Driver 11 for SQL Server page veja link em Driver de banco de dados para PHP
-* Fechar o Wamp. SAIR mesmo ! Só parar e reiniciar do servidor não funciona
-* Iniciar o servidor Wamp. Se tudo estiver certo deve aparecer o ícone verde, execute também PHP > Verificando a instalação 
-* Atenção por padrão o WAMP não é um servidor com acesso liberado a todos. Veja [[Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Liberar_acesso_na_Rede_local | Liberar acesso na Rede local]]
-Link 01 : wampserver.aviatechno.net
-Link 02 : https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error
 
 == Liberar acesso na Rede local == 
 Por padrão o Wamp vem configurado para não permitir o acesso na rede local. Altere o arquivo httpd-vhosts.conf
