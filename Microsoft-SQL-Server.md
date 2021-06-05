@@ -1,5 +1,11 @@
 Esse pagina é dedicada a configuração do PHP com Drive para o Microsoft  SQL Server. A maneira menos traumática é utilizar PHP com banco de dados é com PDO[1], uma interface de conexão a banco de dados que diversos drivers que podem implementar.
 
+# Informações iniciais
+
+* Existem 3 diferentes drives para o Microsoft SQL Server e cada versão do drive tem diferenças. Porém no PHP 7.0.X ou superior a Microsoft fez o mesmo driver para Windows e Linux (Ubuntu, Debian, RedHat). 
+* Inicilmente o drive **sqlsrv **resolve todos os problemas, PORÉM existem diferentes versões do drive 3.1 a 5.9 e cada versão exige uma versão diferente do ODBC e funciona para determinada versão do Microsoft SQL Server e determinada versão de SO. Abaixo diversos artigos que explicam melhor esse problema. Atenção especial para o artigo [Microsoft System Requirements for the PHP SQL Driver](https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver)
+
+
 Siga as instruções abaixo caso queria conectar no banco Microsoft  SQL Server
 
 * Baixar o Drive e o msodbcsql.msi [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 link da Microsoft]
