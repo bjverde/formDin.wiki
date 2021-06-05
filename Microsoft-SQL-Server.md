@@ -14,7 +14,7 @@ Para mais informações com Docker veja https://github.com/bjverde/formDin/wiki/
 
 * Ter o Wamp 3.2.3 instalado e configurado com PHP 7.3
 * [Baixar o drive 5.9](https://docs.microsoft.com/en-us/sql/connect/php/download-drivers-php-sql-server?view=sql-server-ver15)
-* Baixar o Drive e o msodbcsql.msi [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 link da Microsoft]
+* Baixar [ODBC Driver for SQL Server](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
 * Para PHP 7.1.19. Copiar os 2 arquivos abaixo De Diretório padrão\driver_4.3_ms_para_sqlserver_php7.0-superior para <diretorio padrado do PHP>\ext .exemplo D:\wamp\bin\php\php7.0.23\ext. Alternativa é baixar Microsoft Drivers for PHP for SQL Server Version versão 4.3 veja link em Driver de banco de dados para PHP
 ** php_pdo_sqlsrv_71_ts_x86.dll
 ** php_sqlsrv_71_ts_x86.dll 
