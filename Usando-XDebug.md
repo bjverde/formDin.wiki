@@ -16,7 +16,12 @@ Esta é uma maneira de visualizar quais partes do código fonte estão demorando
 Trace significa acompanhar o fluxo da aplicação.
 
 
+# Instalação
 
+* Para quem usa Linux ou Docker veja [Instalado e Configurando o Ambiente de Desenvolvimento > Ambiente Linux ou Docker](Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Ambiente_Linux_ou_Docker)
+* Para quem usar Windows veja [Instalado e Configurando o Ambiente de Desenvolvimento > Ambiente Linux ou Docker](Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Ambiente_Windows_com_WAMP)
+
+# Configurando
 ## Configurar XDebug 2.X para habilitar o Debug
 Edite o arquivo `php.ini` , procure a seção Xdebug e deixe como no exemplo abaixo. 
 
