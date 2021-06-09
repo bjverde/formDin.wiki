@@ -28,6 +28,10 @@ Com PHP 7.2 ou superior é recomendavel usar o XDebug 3.X, A versão 2.X funcion
 
 ## Configurar XDebug 3.X para habilitar o Debug
 
+* https://dev.to/getjv/xdebug-3-docker-laravel-vscode-52bi
+* https://blog.levacic.net/2020/12/19/xdebug-3-docker-vs-code-setup-guide-on-ubuntu/
+* https://vladiiancu.com/post/configure-xdebug-3-and-vscode-with-docker/
+
 ## Configurar XDebug 2.X para habilitar o Debug
 Edite o arquivo `php.ini` , procure a seção Xdebug e deixe como no exemplo abaixo. 
 
