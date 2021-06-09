@@ -22,6 +22,12 @@ Trace significa acompanhar o fluxo da aplicação.
 * Para quem usar Windows veja [Instalado e Configurando o Ambiente de Desenvolvimento > Ambiente Linux ou Docker](Instalado-e-Configurando-o-Ambiente-de-Desenvolvimento#Ambiente_Windows_com_WAMP)
 
 # Configurando
+Com PHP 7.2 ou superior é recomendavel usar o XDebug 3.X, A versão 2.X funciona apenas até a versão 7.4
+* https://xdebug.org/docs/compat
+* https://xdebug.org/download
+
+## Configurar XDebug 3.X para habilitar o Debug
+
 ## Configurar XDebug 2.X para habilitar o Debug
 Edite o arquivo `php.ini` , procure a seção Xdebug e deixe como no exemplo abaixo. 
 
