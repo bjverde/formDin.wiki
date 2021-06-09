@@ -17,7 +17,7 @@ Trace significa acompanhar o fluxo da aplicação.
 
 
 
-## Configurar XDebug para habilitar o Debug
+## Configurar XDebug 2.X para habilitar o Debug
 Edite o arquivo `php.ini` , procure a seção Xdebug e deixe como no exemplo abaixo. 
 
 Observação: na link zend_extension pode variar em função do SO e instalação.
