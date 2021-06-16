@@ -28,6 +28,24 @@ Com PHP 7.2 ou superior é recomendavel usar o XDebug 3.X, A versão 2.X funcion
 
 ## Configurar XDebug 3.X para habilitar o Debug
 
+Edite o arquivo `php.ini` , procure a seção Xdebug e deixe como no exemplo abaixo. 
+
+Observação: na link zend_extension pode variar em função do SO e instalação.
+
+````INI
+[xdebug]
+zend_extension="d:/wamp64/bin/php/php7.4.9/zend_ext/php_xdebug-3.0.4-7.4-vc15-x86_64.dll"
+xdebug.profiler_output_name = cachegrind.out.%t.%p
+xdebug.show_local_vars=0
+xdebug.output_dir="d:/wamp64/tmp"
+
+;3 modos: desenvolvimento, cobertura de codigo, debug
+xdebug.mode = develop,coverage,debug
+;inicia com request
+xdebug.start_with_request = yes
+````
+
+
 * https://dev.to/getjv/xdebug-3-docker-laravel-vscode-52bi
 * https://blog.levacic.net/2020/12/19/xdebug-3-docker-vs-code-setup-guide-on-ubuntu/
 * https://vladiiancu.com/post/configure-xdebug-3-and-vscode-with-docker/
