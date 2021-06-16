@@ -4,10 +4,12 @@ Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para des
 
 Provavelmente deve funcionar com versões mais recentes
 
-# Extensões
+= Extensões =
+
 O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instalar as extensões
 
-## Extensões para PHP
+== Extensões para PHP ==
+
 * PHP Debug      - Necessário para o funcionamento com XDebug
 * PHP Extension Pack
 * PHP Intelephense
@@ -20,84 +22,31 @@ Com essas extensão terá autocomplete do código entre outras opções.
 * [DevMedia - Visual Studio Code - Saiba como usar os melhores recursos. Vídeo YouTube](https://www.youtube.com/watch?v=rIvUqLFsGB4)
 * [Como Configurar o VSCode para PHP?, Canal Code Easy no YouTube](https://www.youtube.com/watch?v=DFPvnxIgwKA)
 
-## Extensões de auxilio no desenvolvimento 
+== Extensões de auxilio no desenvolvimento ==
 * Todo Tree - Mostra todos os pontos do código com as tarefas TODO e FIXME
 * [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 * Git Graph - Faz o gráfico das branchs de um projeto
 * [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings) - deixa o Vs Code com as mesma teclas de atalho do eclipse
 
-# Configurando XDebug
+= Configurando XDebug =
 Como o [[PHP 7.2.X ou superior o recomendado é usar o XDebug 3.X|Usando-XDebug#configurando]]
 
-## Configurando XDebug 2.x
-**[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
-
-No VS Code:
-1. Instalar a extensão PHP Extension Pack (Felix Becker), que contém o IntelliSense e o Debugger. Reiniciar o VS Code.
-1. Clicar no ícone Debug, na lateral esquerda (CTRL+SHIFT+D)
-1. Clicar no ícone de Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto. Atenção: existe diferença da configuração do `launch.json` de um um servidor local, para um servidor remoto
-1. "No Configurations" ficará "Listen for XDebug"
-1. Veja abaixo [Como usar o XDebug no VsCode ](Usando-o-VS-Code#como-usar-o-xdebug-no-vscode)
-
-Dica by José Barbosa de Macedo Junior
-
-## Exemplo do arquivo `launch.json` - acesso local
-````json
-{
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "Listen for XDebug",
-            "type": "php",
-            "request": "launch",
-            "port": 9000
-        }
-    ]
-}
-````
-
-## Exemplo do arquivo `launch.json` - acesso REMOTO
-````json
-{
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "Listen for XDebug",
-            "type": "php",
-            "request": "launch",
-            "port": 9000,
-            "log": true,
-            "pathMappings": {
-                "/var/www/html": "${workspaceFolder}/src"
-            }
-        }
-    ]
-}
-````
-
-
-
-## Explicando alguns parâmetros 
-
-* log : true - irá mostrar no console tudo que está acontecendo.
-* pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker. `${workspaceRoot}/src`
-
-https://code.visualstudio.com/docs/editor/variables-reference
-
-# Configurando XDebug 3.x
+== Configurando XDebug 3.x ==
 
 A versão 3.x do XDebug trouxe algumas alterações nas configurações do php.ini e também nas configurações no VS Code. Lembrando que a versão 3.x do XDebug só funciona no PHP 7.2 ou superior.
 
 Passos para configuração do XDebug 3.x
 
 No arquivo php.ini, desabilitar as seguintes linhas:
-````
+<pre>
 xdebug.remote_enable = 1
 xdebug.default_enable = 0
 xdebug.profiler_enable = 0
 xdebug.auto_trace = 0
 xdebug.coverage_enable = 0
-````
+</pre>
+
+
 Adicionar as seguintes linhas:
 ````
 xdebug.mode = debug
@@ -124,6 +73,61 @@ Realizadas essas configurações, o modo Debug do VS Code deve funcionar normalm
 ### Referências para dúvidas quanto ao upgrade da versão 2 para a 3 do XDebug:
 * https://xdebug.org/docs/upgrade_guide
 * https://www.youtube.com/watch?v=MDUAxMPYQPA&t=459s
+
+
+== Configurando XDebug 2.x ==
+**[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
+
+No VS Code:
+1. Instalar a extensão PHP Extension Pack (Felix Becker), que contém o IntelliSense e o Debugger. Reiniciar o VS Code.
+1. Clicar no ícone Debug, na lateral esquerda (CTRL+SHIFT+D)
+1. Clicar no ícone de Configuração ("Configure or Fix 'launch.json'). Escolher a opção PHP, que vai gerar o arquivo `launch.json` dentro da pasta .vscode do projeto. Atenção: existe diferença da configuração do `launch.json` de um um servidor local, para um servidor remoto
+1. "No Configurations" ficará "Listen for XDebug"
+1. Veja abaixo [Como usar o XDebug no VsCode ](Usando-o-VS-Code#como-usar-o-xdebug-no-vscode)
+
+Dica by José Barbosa de Macedo Junior
+
+=== Exemplo do arquivo `launch.json` - acesso local ===
+````json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Listen for XDebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9000
+        }
+    ]
+}
+````
+
+=== Exemplo do arquivo `launch.json` - acesso REMOTO ===
+````json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Listen for XDebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9000,
+            "log": true,
+            "pathMappings": {
+                "/var/www/html": "${workspaceFolder}/src"
+            }
+        }
+    ]
+}
+````
+
+=== Explicando alguns parâmetros ===
+
+* log : true - irá mostrar no console tudo que está acontecendo.
+* pathMappings - server para mapear os arquivos locais com os arquivos no servidor remoto. Também utilize quando Utilizar o Docker. `${workspaceRoot}/src`
+
+https://code.visualstudio.com/docs/editor/variables-reference
+
 
 # Como usar o XDebug no VsCode
 
