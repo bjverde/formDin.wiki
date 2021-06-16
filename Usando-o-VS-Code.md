@@ -1,4 +1,8 @@
-Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para desenvolver. Em outubro de 2018 foi disponibilizado para Download o VS Code 1.28.1, todas as dicas e procedimentos são para essa versão. Provavelmente deve funcionar com versões mais antigas.
+Esse capitulo serve apenas para ajudar quem pretende utilizar o VS Code para desenvolver. As dicas são validas para as versões entre:
+* VS Code 1.28.1, em outubro de 2018
+* VS Code 1.59.0, em junho de 2021
+
+Provavelmente deve funcionar com versões mais recentes
 
 # Extensões
 O Vs Code puro não é muito para o desenvolvimento PHP é recomendável instalar as extensões
@@ -22,7 +26,10 @@ Com essas extensão terá autocomplete do código entre outras opções.
 * Git Graph - Faz o gráfico das branchs de um projeto
 * [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings) - deixa o Vs Code com as mesma teclas de atalho do eclipse
 
-# Configurando XDebug 2.x
+# Configurando XDebug
+Como o [[PHP 7.2.X ou superior o recomendado é usar o XDebug 3.X|Usando-XDebug#configurando]]
+
+## Configurando XDebug 2.x
 **[[pré-requisito ter o XDebug instalado e configurado | Usando-XDebug]].**
 
 No VS Code:
