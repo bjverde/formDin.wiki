@@ -10,3 +10,14 @@ Existem diversas imagens Docker prontas para rodar. Algumas imagens
 * [Debian 8, com PHP 7.1 e Drive para MonboDB](https://github.com/bjverde/formDocker/tree/master/debian_php7.1_mongo)
 
 A lista completa pode ser vista em https://github.com/bjverde/formDocker
+
+# Instalado o Docker
+
+## Instalação no Windows 10
+Antes de instalar o Docker é muito recomendavel que instale o [WSL2 no Windows 10](https://docs.microsoft.com/pt-br/windows/wsl/install-win10) só depois [instale o Docker](https://docs.docker.com/docker-for-windows/install/)
+
+
+
+## Instalação no Linux
+* Debian - https://docs.docker.com/engine/install/debian/
+* Ubuntu - https://docs.docker.com/engine/install/ubuntu/
