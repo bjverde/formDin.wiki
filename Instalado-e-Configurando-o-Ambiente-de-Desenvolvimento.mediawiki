@@ -8,7 +8,7 @@ Se chegou até aqui provavelmente já sabe PHP. Se não sabe recomendo os links 
 
 = Visão geral da instalação = 
 
-# Instalar um Servidor web para PHP (o mais famoso é Apache + PHP). É recomendável usar o PHP 7.3, veja [[Informações-técnicas#importância-de-atualizar-o-php]]
+# Instalar um Servidor web para PHP (o mais famoso é Apache + PHP). É recomendável usar o PHP 7., veja [[Informações-técnicas#importância-de-atualizar-o-php]]
 # [https://github.com/bjverde/formDin/wiki/Baixando-o-formDin Faça uma a copia] do formDin na pasta www do servidor web.
 # Acessar via navegador a pasta http://localhost/formDin/appexemplo_v1.0 para ver exemplos dos possíveis componentes
 
@@ -37,7 +37,7 @@ No artigo [https://github.com/bjverde/formDin/wiki/Usando-o-VS-Code Usando o VS 
 
 = Ambiente Linux ou Docker  =
 
-De forma ulta simplis Docker é uma de virtualização. Sim é possível usar FormDin com Docker de forma muito simples.  Para quem deseja usar o Linux especialmente o Debian é só olhar os comandos usados para criação da imagem Docker.
+De forma ultra simples, Docker é um tipo de virtualização. Sim é possível usar FormDin com Docker de forma muito simples.  Para quem deseja usar o Linux especialmente o Debian é só olhar os comandos usados para criação da imagem Docker.
 
 Para mais informações veja [https://github.com/bjverde/formDin/wiki/Usando-o-Docker usando o Docker]
 
