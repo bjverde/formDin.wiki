@@ -46,9 +46,20 @@ Para montar um ambiente utilizando Ubuntu 18.04 + Apache + PHP 7.2 + MySQL, pode
 
 = Ambiente Windows com WAMP =
 
+== Ambiente Win 10 com WAMP ==
+
+# Baixe o [http://wampserver.aviatechno.net/  WampServer 3.2.3]
+# Instale. Caso ocorra o erro: "... está faltando VCRUNTIME140.DLL" baixe o Visual C++ na pagina WampServer. (Dica [https://stackoverflow.com/questions/34215395/wamp-wont-turn-green-and-the-vcruntime140-dll-error Stackoverflow])
+# Alterar a versão do PHP 7.4.X ou 8.0.X ,click esquerdo no wamp > PHP > versão > escolher 7.4.X
+# É altamente recomendável instalar o [[Usando-XDebug | XDebug 3]] e verificar se está ligado
+
+Tutorial em vídeo para instalar o WampServer
+https://www.youtube.com/watch?v=fupmd0W1wtE
+
+=== Drive do Sql Server ===
+
 == Ambiente Win 7 com WAMP ==
 Para montar o um ambiente com Windows 7 com 
-Apache + PHP 7 + MySQL 5.6 + Drive SQL Server
 
 Para Windows os servidores mais famosos são XAMPP e WAMP. Em novembro de 2017 o **WAMP** mostrou ser uma escolha mais interessante por já vir com o xDebug instalado por padrão. 
 
