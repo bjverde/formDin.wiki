@@ -58,8 +58,14 @@ https://www.youtube.com/watch?v=fupmd0W1wtE
 
 === Drive do Sql Server ===
 
-* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar o Drive 5.9]
-* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar ODBC Driver 17+]
+* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar o Drive 5.9] e descompactar o zip
+* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar ODBC Driver 17+] e instalar
+* Para o PHP 7.4.X copiar os arquivo abaixo para wamp\bin\php\php7.4.x\ext. Para o PHP 8.0.X subistituir por 80
+** php_pdo_sqlsrv_74_ts_x64.dll
+** php_sqlsrv_74_ts_x64.dll
+* Alterar o arquivo PHP.INI. Para PHP 7.4.0. Click esquerdo no wamp > php 7.4.X > php.ini e incluindo as 2 linhas abaixo na seção "Dynamic Extensions". ATENÇÃO nao edite o php.ini via D:\wamp\bin\php\php7.4.X, não irá funcionar para php-web somente para php-cli
+** extension=php_pdo_sqlsrv_74_ts_x64.dll
+** extension=php_sqlsrv_74_ts_x64.dll 
 
 == Ambiente Win 7 com WAMP ==
 Para montar o um ambiente com Windows 7 com 
