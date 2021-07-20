@@ -58,6 +58,9 @@ https://www.youtube.com/watch?v=fupmd0W1wtE
 
 === Drive do Sql Server ===
 
+* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar o Drive 5.9]
+* [https://docs.microsoft.com/en-us/sql/connect/php/system-requirements-for-the-php-sql-driver?view=sql-server-2017 Baixar ODBC Driver 17+]
+
 == Ambiente Win 7 com WAMP ==
 Para montar o um ambiente com Windows 7 com 
 
