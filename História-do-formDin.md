@@ -16,7 +16,7 @@ Com ajuda de:
 # Cronologia 
 
 * 2004 Criado o FormDin por Luís Eugênio Barbosa
-* 2010 Criado o FormDin 4 por Luís Eugênio Barbosa com base nas ideias dos Livros do Pablo Dall'Oglio
+* 2010 Criado o FormDin 4.0 por Luís Eugênio Barbosa com base nas ideias dos [Livros PHP Programando com Orientação a Objetos do Pablo Dall'Oglio](https://www.amazon.com.br/Php-Programando-com-Orienta%C3%A7%C3%A3o-Objetos/dp/8575226916)
 * 2011-11-03 FormDin 4 foi para o [Portal do Software Público Brasileiro](https://softwarepublico.gov.br/social/formdin)
 * 2012-06-02 [FormDin quebra recorde de cadastramentos no Portal SPB](https://softwarepublico.gov.br/social/spb/noticias/formdin-quebra-recorde-de-cadastramentos-no-portal-spb)
 * 2012-12 Adianti do Pablo Dall'Oglio é lançado
