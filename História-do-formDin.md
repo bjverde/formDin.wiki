@@ -41,15 +41,12 @@ Criada em 2010/2011 com as ideias dos Livros do Pablo Dall'Oglio e depois com as
 ## A Versão 4.1.x
 Em novembro de 2017 com ajuda do Raphael Rodrigues Cavalcante foi disponibilizada no GitHub e recebeu correções, novidades e melhorias dos exemplos. As grandes novidades são: Arquivos UTF-8, Compatibilidade com PHP 7.2, trabalhar com MS SQL e o SysGen.
  
-## A Versão 4.3.x
-Ainda está incerto se existirá uma versão 4.3.x. O principal motivo foi o lançamento do [Adianti FrameWork 5.5](http://www.adianti.com.br/news_65?adianti-libera-framework-55-mais-completo-restful-e-responsivo) no dia 14/09/2018. Talvez o esforço não de um bom retorno.
-
-## A Versão 4.4.x a 4.9.x
-Várias melhorias foram necessárias adiando a integração com o Adianti
+## A Versão 4.2.x a 4.999.x
+Com as diversas melhorias no [Adianti FrameWork 5.5](http://www.adianti.com.br/news_65?adianti-libera-framework-55-mais-completo-restful-e-responsivo) no dia 14/09/2018. As novas versão do FormDin 4 será apenas pequenas melhorias, pois esforço não compensa é melhor migrar para o Adianti.
 
 # A Versão 5.x
-* 2019 Dezembro, com o lançamento do [Adianti FrameWork 7.0](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado) foi definido que não terá novas grandes versões do FormDin. A próxima grande versão será um meta FrameWork sobre o Adianti, as classes FormDin irão manter as mesmas assinaturas para facilitar a migração porém o resultado final será todo Adianti.
-* 2020 Abril, inicia a integração dom o Adianti
+* 2019 Dezembro, com o lançamento do [Adianti FrameWork 7.0](https://www.adianti.com.br/news_71?adianti-framework-70-e-lancado) foi definido que não terá novas grandes versões do FormDin 4. A próxima grande versão será um meta FrameWork sobre o Adianti, as classes FormDin irão manter as mesmas assinaturas para facilitar a migração, porém o resultado final será todo do Adianti.
+* 2020 Abril, inicia a integração com o Adianti
 
 https://github.com/bjverde/formDin5
 
