@@ -22,3 +22,5 @@ Antes de instalar o Docker é muito recomendavel que instale o [WSL2 no Windows 
 ## Instalação no Linux
 * Debian - https://docs.docker.com/engine/install/debian/
 * Ubuntu - https://docs.docker.com/engine/install/ubuntu/
+### Docker Desktop no Linux
+https://computingforgeeks.com/install-docker-desktop-on-ubuntu/
