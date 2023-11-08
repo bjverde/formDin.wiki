@@ -231,6 +231,13 @@ Um formulário padrão tem a estrutura
 * Grid 
 * JavaScript pequeno
 
+# Campos do Formulário
+Todos os campos e elementos da tela herdam de TElement. 
+![anatomy-of-an-html-element](https://github.com/bjverde/formDin/assets/1070062/86d5fb97-f0b5-4e8a-9a6c-5ff02ef6edfc)
+
+https://github.com/jetphp/jetphp/issues/15
+
+
 # Ações no form
 Por padrão um form irá executar uma ação com um POST pegando cada campo e enviado para o cabeçalho HTTP. No caso do PHP essa informação pode ser resgatada no `$_POST` ou `$_RESQUEST`. É recomendável utilizar sempre o `$_RESQUEST` pois nessa variável vem os valores enviados via GET.
 
